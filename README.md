@@ -69,7 +69,7 @@ not public.
 | [futuremake-jma](https://futuremake.io/jma) | surface | public | The page people use. It renders data/jma.json (mirrored into agentic-portfolio content/jma/jma.json by scripts/sync-jma.mjs there). |
 | [jma-drill](https://futuremake.io/jma-drill) | surface | public | Today's 3-minute walk-home drill. |
 | [agentic-portfolio](https://github.com/wjlgatech/agentic-portfolio) | consumer | public | The website. It holds a read-only mirror of data/jma.json, the page code (app/jma, components/Jma*.tsx, JoyPlayer) and the 13 Hymn of Joy recordings. |
-| [AIW](https://github.com/wjlgatech/all-in-worldmodel) | sibling | private | AIW, the 12-week world-model sprint (repo: all-in-worldmodel). JMA is its body track: data/weeks.yml tracks: carries JMA's three milestones on the same clock. |
+| [AIW](https://github.com/wjlgatech/AIW) | sibling | private | AIW, the 12-week world-model sprint (github.com/wjlgatech/AIW, formerly all-in-worldmodel). JMA is its body track: data/weeks.yml tracks: carries JMA's three milestones on the same clock. |
 | [anyagent](https://github.com/wjlgatech/anyagent) | engine | private | The goal-10x front door that builds and checks Paul's repos (anyagent goal, links check). Its playbooks live in docs/AGENTIC_SOFTWARE_PLAYBOOK.md and docs/playbooks/. |
 | [rsi](https://github.com/wjlgatech/rsi-os) | sibling | public | rsi-os: recursive self-improvement resources. JMA borrows its loop: measure, compare with a baseline, keep only what beats it. |
 | [allin-anything](https://github.com/wjlgatech/allin-anything) | super-repo | public | The super-repo whose playbooks shape this repo: docs/REPO_PLAYBOOK.md (the shape and the disciplines) and docs/META_REPO_PLAYBOOK.md. |
