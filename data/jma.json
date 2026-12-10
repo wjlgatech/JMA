@@ -2026,7 +2026,35 @@
           "en": "choirs, organs and classical ears",
           "zh": "教会诗班、管风琴、爱听古典的人"
         },
-        "audio": "/jma/joy/original.mp3"
+        "audio": "/jma/joy/original.mp3",
+        "recording": {
+          "audio": "/jma/joy/original-usaf-1993.mp3",
+          "full": true,
+          "title": "Ode to Joy",
+          "performer": "United States Air Force Band of the Rockies, Concert Band (with chorus)",
+          "year": 1993,
+          "sung": {
+            "en": "Sung in English, Henry van Dyke's words, verses 1-4.",
+            "zh": "英文演唱，范戴克的歌词，第 1 至 4 段。"
+          },
+          "credit": {
+            "en": "Original: \"Ode to Joy\", United States Air Force Band of the Rockies (1993). Public domain, U.S. Air Force. Words Henry van Dyke, music Beethoven.",
+            "zh": "原版：《欢乐颂》，美国空军落基山乐队（1993 年）。公有领域（美国空军作品）。词：亨利·范戴克；曲：贝多芬。"
+          },
+          "license": {
+            "composition": "Public domain: Ludwig van Beethoven (d. 1827), Symphony No. 9, 1824 (Commons: PD-old)",
+            "lyrics": "Public domain: Henry van Dyke (d. 1933), 1907 (Commons: PD-old)",
+            "performance_and_recording": "Public domain: work of the U.S. Air Force, a U.S. federal government work, 17 U.S.C. §105 (Commons: PD-USGov-Military-Air Force)"
+          },
+          "source": "https://www.music.af.mil/Multimedia/Music/Public-Domain-Music/",
+          "commons": "https://commons.wikimedia.org/wiki/File:Ode_to_Joy_-_Concert_Band_-_United_States_Air_Force_Band_of_the_Rockies.mp3",
+          "source_sha256": "b1c689fc4260b289bda48e14c4af755b7d3e4f331cd3c65091c833d7c274f231",
+          "caveat": {
+            "en": "The performance and recording are U.S. Air Force works in the public domain; the file's tag also names ASCAP/BMI, so the band arrangement may be copyrighted. Fine to play with credit; check before any commercial release.",
+            "zh": "演奏与录音是美国空军作品，属公有领域；文件标签还写着 ASCAP/BMI，乐队编曲本身可能有版权。注明出处播放没问题；商业发行前要先核实。"
+          },
+          "source_sha256_note": "sha256 of the Commons source file; the served copy is re-encoded (96 kbps, tags stripped) to load on a phone."
+        }
       },
       {
         "id": "rock",
