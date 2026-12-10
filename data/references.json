@@ -1,0 +1,23 @@
+{
+  "note": "Satellites, never vendored: each is a pointer. Private repos are named so a reader knows they exist; their source is not exposed here.",
+  "refs": [
+    { "id": "futuremake-jma", "kind": "surface", "url": "https://futuremake.io/jma", "visibility": "public",
+      "role": "The page people use. It renders data/jma.json (mirrored into agentic-portfolio content/jma/jma.json by scripts/sync-jma.mjs there)." },
+    { "id": "jma-drill", "kind": "surface", "url": "https://futuremake.io/jma-drill", "visibility": "public",
+      "role": "Today's 3-minute walk-home drill." },
+    { "id": "agentic-portfolio", "kind": "consumer", "url": "https://github.com/wjlgatech/agentic-portfolio", "visibility": "public",
+      "role": "The website. It holds a read-only mirror of data/jma.json, the page code (app/jma, components/Jma*.tsx, JoyPlayer) and the 13 Hymn of Joy recordings." },
+    { "id": "AIW", "kind": "sibling", "url": "https://github.com/wjlgatech/all-in-worldmodel", "visibility": "private",
+      "role": "AIW, the 12-week world-model sprint (repo: all-in-worldmodel). JMA is its body track: data/weeks.yml tracks: carries JMA's three milestones on the same clock." },
+    { "id": "anyagent", "kind": "engine", "url": "https://github.com/wjlgatech/anyagent", "visibility": "private",
+      "role": "The goal-10x front door that builds and checks Paul's repos (anyagent goal, links check). Its playbooks live in docs/AGENTIC_SOFTWARE_PLAYBOOK.md and docs/playbooks/." },
+    { "id": "rsi", "kind": "sibling", "url": "https://github.com/wjlgatech/rsi-os", "visibility": "public",
+      "role": "rsi-os: recursive self-improvement resources. JMA borrows its loop: measure, compare with a baseline, keep only what beats it." },
+    { "id": "allin-anything", "kind": "super-repo", "url": "https://github.com/wjlgatech/allin-anything", "visibility": "public",
+      "role": "The super-repo whose playbooks shape this repo: docs/REPO_PLAYBOOK.md (the shape and the disciplines) and docs/META_REPO_PLAYBOOK.md." },
+    { "id": "repo-playbook", "kind": "playbook", "url": "https://github.com/wjlgatech/allin-anything/blob/main/docs/REPO_PLAYBOOK.md", "visibility": "public",
+      "role": "How a Paul Wu repo is built: GOAL.md, data as the single source of truth, make check as the finish line." },
+    { "id": "song-of-songs", "kind": "engine", "url": "https://github.com/wjlgatech/song-of-songs", "visibility": "private",
+      "role": "The music engine that recorded the theme song in 13 styles (ACE-Step 1.5 Cover, run locally)." }
+  ]
+}

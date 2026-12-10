@@ -1,0 +1,2848 @@
+{
+  "slug": "jma",
+  "title": {
+    "en": "JMA, Joyful Martial Arts: an open-source, freedom-first martial art for healing, hope and prosperity",
+    "zh": "JMA 欢乐武学：一门开源、自由优先的武学，为了医治、盼望和兴旺"
+  },
+  "name": {
+    "en": "Joyful Martial Arts",
+    "zh": "欢乐武学"
+  },
+  "memorial": {
+    "en": "Offered in memory of Jacky Jiecai Liang (梁杰财), a restaurant cook from Enping who was attacked on a Brooklyn subway platform on 25 November 2026 and died on 4 December.",
+    "zh": "献给梁杰财（Jacky Jiecai Liang）：恩平出来的餐馆厨师，2026 年 11 月 25 日在布鲁克林地铁站台遇袭，12 月 4 日离世。"
+  },
+  "plain": {
+    "en": "Most martial arts train the punch. JMA, a free program, trains what comes before the punch and instead of it, for three aims: healing (reconcile instead of escalate), hope (stand up to depression, destruction, disrespect and disease) and prosperity (stand up to poverty, exploitation, injustice and self-seeking). It takes every martial art apart, keeps the first principles and rebuilds them on the Hebrew Bible, where the strongest fighter is the one who rules his own spirit (Proverbs 16:32).",
+    "zh": "一般的武术练怎么出拳。JMA 是个免费项目，练的是出拳之前的事，最好是用不着出拳，为的是三件事：医治（和好，不升级）、盼望（顶住抑郁、毁坏、轻慢和疾病）、兴旺（顶住贫穷、剥削、不公和自私）。它把各门各派的武术都拆开，留下第一原理，再在希伯来圣经上重新搭起来：圣经里最厉害的武士，是能管住自己心的人（箴言 16:32）。"
+  },
+  "glance": {
+    "what": {
+      "en": "Joyful Martial Arts: an open-source, freedom-first martial art that turns consumers into creators, victims into free thinkers, and the sloppy into strong yet flexible.",
+      "zh": "欢乐武学：一门开源、自由优先的武学，让光会消费的人变成创造者，被洗脑的受害者变成会思考的得胜者，软塌塌的人变得又强又柔。"
+    },
+    "why": {
+      "en": "Fights are usually lost in the first second of anger. Whoever rules his own spirit chooses the outcome; the angry one only reacts.",
+      "zh": "打架往往在动气的第一秒就输了。管得住自己的人能选结果，动了气的人只会接招。"
+    },
+    "action": {
+      "en": "Next time someone snaps at you, breathe out slowly once, name their feeling in five words, then answer.",
+      "zh": "下回有人冲你发火，先慢慢呼一口长气，用五个字说出他的情绪，再回话。"
+    }
+  },
+  "root": {
+    "title": {
+      "en": "The first principle: rule your own spirit, and the calm from above runs through you",
+      "zh": "第一原理：先管住自己的心，从上头来的平安才能借着你流出去"
+    },
+    "text": {
+      "en": "In Hebrew, the patient person is erekh appayim, literally 'long of nose': anger is pictured as a nose that heats up, and patience as a long fuse before it does. Proverbs 16:32 ranks that person above a warrior, and 'the one who rules his spirit' (moshel b'rucho) above one who captures a city. So JMA's control starts on the inside. The 'control from heaven' you want over an opponent is not something you grab; it flows through a person who has first let go (Psalm 46:10, harpu, 'let go, and know that I am God') and who is not acting 'by might nor by power, but by my Spirit' (Zechariah 4:6). The three goals then follow the three gifts given to Bezalel, the first craftsman filled with God's Spirit (Exodus 31:3): understanding (tevunah), knowledge (da'at) and wisdom-as-skill (chokhmah).",
+      "zh": "希伯来文里，忍耐的人叫 erekh appayim，字面意思是“鼻子长”：发怒就像鼻子发烫，忍耐就是这根引线够长，没那么快烧着。箴言 16:32 说这种人胜过勇士，“治服己心的”（moshel b'rucho）胜过攻下一座城。所以 JMA 的“控制”先从里头开始。您想要的那种对对手“从天而降的控制”，不是靠自己去抢；它是从一个先放手的人身上流出去的（诗篇 46:10，harpu，“你们要休息，要知道我是神”），“不是倚靠势力，不是倚靠才能，乃是倚靠我的灵”（撒迦利亚书 4:6）。三个目标正好对上圣经里头一个被神的灵充满的工匠比撒列领受的三样（出埃及记 31:3）：聪明（tevunah）、知识（da'at）、智慧也就是手艺（chokhmah）。"
+    },
+    "verses": [
+      {
+        "ref": "Proverbs 16:32",
+        "he": "טוֹב אֶרֶךְ אַפַּיִם מִגִּבּוֹר וּמֹשֵׁל בְּרוּחוֹ מִלֹּכֵד עִיר",
+        "gloss": {
+          "en": "Better long of nose than a warrior; ruling one's spirit than taking a city.",
+          "zh": "不轻易发怒的，胜过勇士；治服己心的，强如取城。"
+        }
+      },
+      {
+        "ref": "Psalm 46:10",
+        "he": "הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים",
+        "gloss": {
+          "en": "Let go, and know that I am God.",
+          "zh": "你们要休息（放手），要知道我是神。"
+        }
+      },
+      {
+        "ref": "Exodus 31:3",
+        "he": "בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל־מְלָאכָה",
+        "gloss": {
+          "en": "With wisdom, with understanding, with knowledge, and in every craft.",
+          "zh": "有智慧、有聪明、有知识，能做各样的工。"
+        }
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "id": "shalom",
+      "icon": "🕊️",
+      "hebrew": "שָׁלוֹם shalom",
+      "name": {
+        "en": "1 · Shalom: a calm heart in chaos",
+        "zh": "一 · 平安（shalom）：乱中心稳"
+      },
+      "goal": {
+        "en": "In every kind of chaos you stay calm, steady, kind and glad, not pushed around by the other person's words or mood; instead, control comes down on your opponent as if from heaven: empathy, de-escalation, subduing.",
+        "zh": "在形形色色的混乱环境里，您能够保持内心的平静安稳，善良愉悦，不被对方的语言情绪左右，反而对您的对手造成从天而降的控制：共情，降压，降服。"
+      },
+      "line": {
+        "en": "Feel with them, lower the heat, then settle the situation: the order Abigail used to stop David's 400 swords.",
+        "zh": "先共情，再降压，最后把局面降服下来：亚比该就是按这个顺序，拦住了大卫的四百把刀。"
+      },
+      "rootText": {
+        "en": "Shalom is more than quiet. The root sh-l-m means whole, complete, paid in full. A calm heart is a whole one: nothing in it is owed to the other person's mood, so their words have nothing to pull on.",
+        "zh": "shalom 不光是安静。字根 sh-l-m 的意思是完整、齐全、账清了。心里平安，就是心是整的：不欠对方的情绪什么账，所以他的话找不到地方拽你。"
+      },
+      "moves": [
+        {
+          "id": "empathy",
+          "name": {
+            "en": "Empathy (共情)",
+            "zh": "共情"
+          },
+          "he": "רַחֲמִים rachamim",
+          "ref": "1 Samuel 25:23-28",
+          "story": {
+            "en": "Rachamim, compassion, comes from rechem, womb: to feel from the inside of another. Abigail meets David riding to kill her household. She gets off her donkey, bows, and speaks to his hurt before his anger: she takes the blame on herself.",
+            "zh": "rachamim（怜悯）这个词来自 rechem，就是“母腹”：从对方的里头去感受。大卫带人要去杀她一家，亚比该迎上去，下驴、俯伏，先说到他心里受的委屈，再谈他的火气：她把罪揽到了自己身上。"
+          },
+          "evidence": {
+            "en": "FBI crisis negotiators train the same order: active listening, then empathy, then rapport, before any influence (the Behavioral Change Stairway).",
+            "zh": "FBI 的危机谈判员也是这么练的：先认真听，再共情，再建立信任，然后才谈影响对方（“行为改变阶梯”模型）。"
+          },
+          "drill": {
+            "do": {
+              "en": "In your next three tense talks, say the other person's feeling back to them before you give your view.",
+              "zh": "接下来三次谈话一紧张，先把对方的感受说给他听，再说您自己的看法。"
+            },
+            "example": {
+              "en": "'You sound really let down that nobody called you.'",
+              "zh": "“听着您挺窝火的，没人给您打个电话。”"
+            },
+            "done": {
+              "en": "Done = three times, and you wrote down whether their voice got lower.",
+              "zh": "练完 = 做满三次，并且记下对方嗓门有没有降下来。"
+            }
+          }
+        },
+        {
+          "id": "deescalate",
+          "name": {
+            "en": "De-escalation (降压)",
+            "zh": "降压"
+          },
+          "he": "מַעֲנֶה־רַּךְ ma'aneh rakh",
+          "ref": "Proverbs 15:1",
+          "story": {
+            "en": "'A soft answer turns back heat' (ma'aneh rakh yashiv chemah). Chemah is heat, like venom or fever. Soft is not weak: a soft answer is a deliberate choice of tempo, slower and lower than theirs, so their heat has nothing to push against.",
+            "zh": "“回答柔和，使怒消退”（ma'aneh rakh yashiv chemah）。chemah 是热，像毒性发作、像发烧。柔和不是软弱：柔和的回答是故意选的节奏，比对方慢、比对方低，让他的火没有东西可顶。"
+          },
+          "evidence": {
+            "en": "A Stanford trial (Balban et al., 2023) found five minutes a day of cyclic sighing, long slow exhales, lowered breathing rate and improved mood more than mindfulness meditation did.",
+            "zh": "斯坦福的一项试验（Balban 等，2023）发现：每天五分钟的“循环叹气”呼吸，也就是慢慢地长呼气，比正念冥想更能降低呼吸频率、改善情绪。"
+          },
+          "drill": {
+            "do": {
+              "en": "Practise five minutes of slow exhales daily for seven days, so the exhale is there when the shouting starts.",
+              "zh": "连续七天，每天练五分钟慢慢长呼气，这样别人一嚷嚷，这口气自己就出来了。"
+            },
+            "example": {
+              "en": "Two short breaths in through the nose, one long breath out through the mouth, repeat.",
+              "zh": "鼻子吸两小口，嘴巴慢慢呼一长口，反复做。"
+            },
+            "done": {
+              "en": "Done = seven days logged, plus one real moment where you used it.",
+              "zh": "练完 = 记满七天，外加一次真用上了。"
+            }
+          }
+        },
+        {
+          "id": "subdue",
+          "name": {
+            "en": "Subduing (降服)",
+            "zh": "降服"
+          },
+          "he": "כָּבַשׁ kavash · מָשַׁל mashal",
+          "ref": "Genesis 4:7 · 1 Samuel 25:32-33",
+          "story": {
+            "en": "God tells Cain that sin crouches at the door, 'but you must rule over it' (timshol bo). The first thing you subdue is inside you. Then you subdue the situation, not the person: David ends up blessing Abigail for her discernment (ta'am), and nobody dies. The opponent kept his dignity and changed his mind.",
+            "zh": "神对该隐说，罪伏在门口，“你却要制伏它”（timshol bo）。头一个要降服的，是自己里头的东西。然后降服的是局面，不是人：最后大卫反倒称赞亚比该“有见识”（ta'am），一个人都没死。对手保住了体面，自己改了主意。"
+          },
+          "evidence": {
+            "en": "In negotiation research, behavioural change is the last step of the stairway, reached only after listening, empathy and rapport; pushing for it first tends to backfire.",
+            "zh": "谈判研究里，“行为改变”是阶梯的最后一级，前面得先有倾听、共情和信任；一上来就逼对方改，往往适得其反。"
+          },
+          "drill": {
+            "do": {
+              "en": "End your next conflict by offering the other person a face-saving next step, and let them choose it.",
+              "zh": "下回起冲突，收尾时给对方一个有台阶下的下一步，让他自己选。"
+            },
+            "example": {
+              "en": "'Want to sort this out after lunch, when we both have the numbers?'",
+              "zh": "“要不咱吃完午饭，数都拿到手了，再一块儿理一理？”"
+            },
+            "done": {
+              "en": "Done = they chose a step; you write down what it was.",
+              "zh": "练完 = 对方选了一个台阶，您把它记下来。"
+            }
+          }
+        }
+      ],
+      "failure": {
+        "en": "The failure mode is fake calm: a still face over a racing heart, which leaks out later as contempt. The measure is the body (breath rate, voice pitch), not the face.",
+        "zh": "最容易练歪的是“装平静”：脸上不动声色，心里怦怦直跳，事后变成瞧不起人漏出来。所以衡量看的是身体（呼吸快慢、嗓音高低），不是看脸。"
+      }
+    },
+    {
+      "id": "binah",
+      "icon": "🧭",
+      "hebrew": "בִּינָה binah",
+      "name": {
+        "en": "2 · Binah: a clear map, inside and out",
+        "zh": "二 · 聪明（binah）：里外一张清楚的地图"
+      },
+      "goal": {
+        "en": "You have a clear cognitive map of your inner and outer surroundings, and know when to do what with whom: leave, hide, strike.",
+        "zh": "您对内环境和外环境都有清楚的认知地图，知道什么时候对什么人做什么事，例如：离场，躲藏，袭击。"
+      },
+      "line": {
+        "en": "Know the time and the place: leave first, hide second, strike only to stop harm when you cannot leave or hide.",
+        "zh": "看清时候和地方：先走，再躲，实在走不了、躲不了，为了止住伤害才出手。"
+      },
+      "rootText": {
+        "en": "Binah comes from bein, 'between': understanding is the skill of telling things apart. The men of Issachar 'had understanding of the times, to know what Israel ought to do' (1 Chronicles 12:32). Ecclesiastes 3 lists 'a time for war and a time for peace': the map is not only where you are, but when you are.",
+        "zh": "binah 来自 bein，就是“之间”：聪明就是能把东西分辨开。以萨迦人“通达时务，知道以色列人所当行的”（历代志上 12:32）。传道书第 3 章说“争战有时，和好有时”：这张地图不光标着您在哪儿，还标着现在是什么时候。"
+      },
+      "moves": [
+        {
+          "id": "leave",
+          "name": {
+            "en": "Leaving (离场)",
+            "zh": "离场"
+          },
+          "he": "בָּרַח barach",
+          "ref": "1 Samuel 19:10-12",
+          "story": {
+            "en": "David, the best fighter in Israel, ran from Saul's spear twice, and Michal let him down through a window. Leaving is not losing; David chose the ground and the time, and later spared Saul when he could have killed him.",
+            "zh": "大卫是以色列最能打的人，扫罗的枪扎过来，他两次都躲开走了，米甲还从窗户把他缒下去。走不是输；大卫自己挑地方、挑时候，后来有机会杀扫罗，他也饶了扫罗。"
+          },
+          "evidence": {
+            "en": "US public-safety guidance puts it first: 'Getting away from the attacker is the top priority. Leave your belongings behind and get away.'",
+            "zh": "美国公共安全指南也把它摆在第一位：“离开袭击者是头等大事。东西别要了，赶紧走。”"
+          },
+          "drill": {
+            "do": {
+              "en": "In every room you enter this week, find two exits within the first ten seconds.",
+              "zh": "这一周，进每个屋子，头十秒内找到两个出口。"
+            },
+            "example": {
+              "en": "Café: the front door, and the kitchen door behind the counter.",
+              "zh": "咖啡馆：一个是正门，一个是柜台后头的厨房门。"
+            },
+            "done": {
+              "en": "Done = ten rooms, two exits each, said out loud to a friend.",
+              "zh": "练完 = 十个屋子，每个两个出口，跟朋友说出来。"
+            }
+          }
+        },
+        {
+          "id": "hide",
+          "name": {
+            "en": "Hiding (躲藏)",
+            "zh": "躲藏"
+          },
+          "he": "וְנִסְתָּר v'nistar",
+          "ref": "Proverbs 22:3",
+          "story": {
+            "en": "'The prudent sees evil and hides himself, but the simple go on and pay for it' (arum ra'ah ra'ah v'nistar). The same word, arum, describes the serpent in Genesis 3; Jesus later asks his people to be wise as serpents and harmless as doves (Matthew 10:16).",
+            "zh": "“通达人见祸藏躲，愚蒙人前往受害”（arum ra'ah ra'ah v'nistar）。arum 这个词，创世记第 3 章也拿来形容蛇；后来耶稣叫门徒“要灵巧像蛇，驯良像鸽子”（马太福音 10:16）。"
+          },
+          "evidence": {
+            "en": "The same guidance: 'Cover and hide if you can't evacuate', out of view and behind a solid barrier, doors locked, silent.",
+            "zh": "同一份指南：“走不了就找掩护躲起来”，躲到对方看不见、有实心东西挡着的地方，锁门，别出声。"
+          },
+          "drill": {
+            "do": {
+              "en": "At home, school or work, pick the one room you would hide in and check the door locks or can be blocked.",
+              "zh": "在家、学校或单位，各挑一个您会躲进去的屋子，看看门能不能锁上或者堵上。"
+            },
+            "example": {
+              "en": "Office: the supply room with a solid door and a heavy shelf next to it.",
+              "zh": "办公室：储物间，门是实心的，旁边还有个沉柜子能顶门。"
+            },
+            "done": {
+              "en": "Done = three places chosen, and your family knows them.",
+              "zh": "练完 = 选好三个地方，家里人也都知道。"
+            }
+          }
+        },
+        {
+          "id": "strike",
+          "name": {
+            "en": "Striking (袭击)",
+            "zh": "袭击"
+          },
+          "he": "הִלָּחֲמוּ hillachamu",
+          "ref": "Nehemiah 4:14 · Exodus 22:2-3",
+          "story": {
+            "en": "Nehemiah's builders worked with a tool in one hand and a weapon in the other, and he told them: 'Fight for your brothers, your sons, your daughters, your wives and your homes.' Strike to protect, not to win. The Torah also sets a limit: a householder who strikes a thief in the dark is not guilty, but 'if the sun has risen on him', when he can see there is no threat to life, there is bloodguilt. Force is measured against what you can see.",
+            "zh": "尼希米手下的工人，一手干活，一手拿兵器。他对他们说：“要为你们的弟兄、儿女、妻子和家产争战。”出手是为了护人，不是为了赢。摩西律法还划了一条线：黑夜里打死入室的贼，主人没有罪；可要是“太阳出来了”，已经看得清对方没要人命，就有流血的罪。用多大的力，得看您看见的是什么。"
+          },
+          "evidence": {
+            "en": "The same guidance: 'Fight only as a last resort', when you cannot run or cover. Self-defence law in most places also asks whether force was necessary and proportionate.",
+            "zh": "同一份指南：“动手只是最后一招”，跑不了、也躲不了的时候才用。多数地方的正当防卫法律，也要看用力是不是必要、是不是相称。"
+          },
+          "drill": {
+            "do": {
+              "en": "Train SBRO, the body's four whole-body moves, with a qualified coach, and say aloud the rule before each round: leave, hide, then stop harm.",
+              "zh": "跟着合格的教练练 SBRO（抖、弹、转、荡这四个全身发力），每一轮开始前大声说一遍规矩：先走，再躲，最后才止住伤害。"
+            },
+            "example": {
+              "en": "Watch Talk 2 on futuremake.io/videos first: shake, bounce, rotate, swing.",
+              "zh": "先去 futuremake.io/videos 看第 2 讲：抖、弹、转、荡。"
+            },
+            "done": {
+              "en": "Done = four sessions, the rule said before each one.",
+              "zh": "练完 = 练满四次，每次开练前都说了这条规矩。"
+            }
+          }
+        }
+      ],
+      "failure": {
+        "en": "The failure mode is a map with one road: a trained fighter who sees every problem as a fight. Count how often you chose leave or hide; if it is never, the map is broken.",
+        "zh": "最容易练歪的是“地图上只有一条路”：练过的人看什么都像要打架。数一数您选“走”或“躲”的次数；要是一次都没有，地图就坏了。"
+      }
+    },
+    {
+      "id": "chokhmah",
+      "icon": "🛠️",
+      "hebrew": "חָכְמָה chokhmah",
+      "name": {
+        "en": "3 · Chokhmah: the skill to turn the world around",
+        "zh": "三 · 智慧（chokhmah）：扭转局面的手艺"
+      },
+      "goal": {
+        "en": "You have the technique, the ability and the wisdom to transform the world: turn enemies into friends, danger into opportunity, peril into safety.",
+        "zh": "您有转化世界的技术、能力和智慧，例如：化敌为友，转危为机，化险为夷。"
+      },
+      "line": {
+        "en": "Feed the enemy, reread the danger, see the larger army: the craft that turns a fight into a future.",
+        "zh": "给对头摆饭，换个角度看危险，看见更大的军队：这门手艺能把一场架变成一个将来。"
+      },
+      "rootText": {
+        "en": "In the Hebrew Bible chokhmah is first a hand skill: Bezalel's wisdom is in metal, wood and stone (Exodus 31:3-5). Wisdom is something you build with, not only something you know.",
+        "zh": "在希伯来圣经里，chokhmah 先是手上的手艺：比撒列的智慧，用在金银铜、木头和宝石上（出埃及记 31:3-5）。智慧是拿来造东西的，不光是拿来知道的。"
+      },
+      "moves": [
+        {
+          "id": "enemy-to-friend",
+          "name": {
+            "en": "Enemy into friend (化敌为友)",
+            "zh": "化敌为友"
+          },
+          "he": "כֵּרָה גְדוֹלָה kerah gedolah",
+          "ref": "2 Kings 6:21-23 · Proverbs 25:21-22",
+          "story": {
+            "en": "Elisha led a blinded Aramean raiding army into Samaria. The king of Israel asked, 'Shall I strike them?' Elisha said: set bread and water before them. 'He prepared a great feast for them … and the bands of Aram came no more into the land of Israel.' Proverbs: 'If your enemy is hungry, give him bread to eat.'",
+            "zh": "以利沙把一支被弄瞎了眼的亚兰突袭队领进撒玛利亚。以色列王问：“我可以击杀他们吗？”以利沙说：给他们摆上饼和水。“王就为他们预备了许多食物……从此亚兰人的军队不再犯以色列境了。”箴言也说：“你的仇敌若饿了，就给他饭吃。”"
+          },
+          "evidence": {
+            "en": "Open question, not a proven result: we know of no study of feasts ending raids. We test it ourselves in the drill below.",
+            "zh": "这一条是个待检验的问题，还不是已证实的结论：我们没见过“请吃饭能止住袭扰”的研究。下面的练习就是自己去试。"
+          },
+          "drill": {
+            "do": {
+              "en": "Pick one person who is against you and do one concrete good for them this month, without asking anything back.",
+              "zh": "挑一个跟您作对的人，这个月为他做一件实实在在的好事，不图回报。"
+            },
+            "example": {
+              "en": "Bring the colleague who undercut you the report they need, finished early.",
+              "zh": "那个拆过您台的同事要一份报告，您提前做好给他送过去。"
+            },
+            "done": {
+              "en": "Done = done once; write down what changed, or that nothing did.",
+              "zh": "练完 = 做了一次；记下有什么变化，没变化也照实记。"
+            }
+          }
+        },
+        {
+          "id": "danger-to-opportunity",
+          "name": {
+            "en": "Danger into opportunity (转危为机)",
+            "zh": "转危为机"
+          },
+          "he": "חָשַׁב לְטֹבָה chashav l'tovah",
+          "ref": "Genesis 50:20",
+          "story": {
+            "en": "Joseph to the brothers who sold him: 'You planned evil against me; God planned it for good, to keep many people alive.' The same verb, chashav (to plan, to weave), is used twice: the event did not change, the weaving did.",
+            "zh": "约瑟对卖了他的哥哥们说：“从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命。”同一个动词 chashav（筹算、编织）用了两回：事还是那件事，织法变了。"
+          },
+          "evidence": {
+            "en": "Tedeschi and Calhoun (2004) describe post-traumatic growth: many people report real gains in strength, relationships and meaning after a crisis, alongside the pain, not instead of it.",
+            "zh": "Tedeschi 和 Calhoun（2004）提出“创伤后成长”：不少人在危机之后，确实在力量、关系和人生意义上有所长进；痛还在，成长是跟痛一块儿来的，不是替代了痛。"
+          },
+          "drill": {
+            "do": {
+              "en": "Take one setback from this month and write two lines: what they planned, and what it can be woven into now.",
+              "zh": "拿这个月的一次挫折，写两行：别人本来打的什么算盘，现在能把它织成什么。"
+            },
+            "example": {
+              "en": "'They cut my project. Now I have Fridays free to build the demo I kept postponing.'",
+              "zh": "“项目被砍了。现在我周五空出来了，正好把一直拖着的演示做出来。”"
+            },
+            "done": {
+              "en": "Done = two lines written and one step taken toward the second line.",
+              "zh": "练完 = 两行写好，并且朝第二行迈了一步。"
+            }
+          }
+        },
+        {
+          "id": "peril-to-safety",
+          "name": {
+            "en": "Peril into safety (化险为夷)",
+            "zh": "化险为夷"
+          },
+          "he": "רַבִּים אֲשֶׁר אִתָּנוּ rabbim asher ittanu",
+          "ref": "2 Kings 6:15-17",
+          "story": {
+            "en": "Elisha's servant woke to a city surrounded by horses and chariots. Elisha: 'Do not be afraid, for those who are with us are more than those who are with them,' and prayed, 'Open his eyes.' The danger did not shrink first; the servant's map grew.",
+            "zh": "以利沙的仆人一早起来，看见城被车马团团围住。以利沙说：“不要惧怕！与我们同在的比与他们同在的更多。”又祷告说：“求你开他的眼目。”不是危险先变小了，是仆人心里那张地图变大了。"
+          },
+          "evidence": {
+            "en": "Pillar 2's map is what makes this practical: you cannot turn a peril you have not seen. Pairs with the drills above.",
+            "zh": "第二条的地图让这一条落得了地：没看见的危险，没法扭转。跟上面几个练习配着用。"
+          },
+          "drill": {
+            "do": {
+              "en": "Before your next hard meeting or trip, list who is with you: people, skills, exits, and your prayer.",
+              "zh": "下回要开难开的会、出远门之前，列一张单子：谁跟您一起——人、本事、出口，还有您的祷告。"
+            },
+            "example": {
+              "en": "'A friend on call, two exits, I know the route, I prayed with my wife.'",
+              "zh": "“有个朋友随时能接电话，两个出口，路我熟，出门前跟妻子一起祷告过。”"
+            },
+            "done": {
+              "en": "Done = the list written before, and one line after on what you used.",
+              "zh": "练完 = 事前写好单子，事后写一行：用上了哪样。"
+            }
+          }
+        }
+      ],
+      "failure": {
+        "en": "The failure mode is naïve reframing: calling a real danger an opportunity and staying in it. Chokhmah comes after binah; turn danger around only once you are safe enough to think.",
+        "zh": "最容易练歪的是“天真地换个说法”：把真危险说成机会，人还留在险地里。智慧排在聪明后头；先保住安全、能静下来想，再去扭转。"
+      }
+    }
+  ],
+  "eval": {
+    "asked": {
+      "en": "Design JMA so a trained person (1) stays calm and kind in chaos and controls the opponent through empathy, de-escalation and subduing; (2) has a map of inside and outside, and knows when to leave, hide or strike; (3) can turn enemies into friends, danger into opportunity and peril into safety.",
+      "zh": "把 JMA 设计成这样：练过的人（1）乱中心稳、心善，用共情、降压、降服来控制对手；（2）里外都有地图，知道什么时候该走、该躲、该出手；（3）能化敌为友、转危为机、化险为夷。"
+    },
+    "strong": [
+      {
+        "en": "Nine concrete verbs, in an order that is right: inside before outside, outside before transforming.",
+        "zh": "九个具体的动词，顺序也对：先里后外，先看清再扭转。"
+      },
+      {
+        "en": "Leave and hide come before strike, which matches both Proverbs 22:3 and modern public-safety guidance.",
+        "zh": "“走”和“躲”排在“出手”前面，跟箴言 22:3 和现在的公共安全指南都对得上。"
+      },
+      {
+        "en": "The third goal aims past winning, at changing the world; that is rare in martial arts.",
+        "zh": "第三个目标瞄的不是打赢，是改变世界；武术里很少有这么定目标的。"
+      }
+    ],
+    "weak": [
+      {
+        "issue": {
+          "en": "'Control from heaven over the opponent' aims at the wrong target. In Hebrew thought the first thing ruled is your own spirit (Proverbs 16:32, Genesis 4:7); control over others aimed at directly becomes ego, and ego escalates.",
+          "zh": "“对对手造成从天而降的控制”，靶子偏了。按希伯来的想法，头一个要管的是自己的心（箴言 16:32，创世记 4:7）；直接冲着控制别人去，就成了逞强，一逞强局面就升级。"
+        },
+        "fix": {
+          "en": "Reframed as: rule your spirit, and the calm from above runs through you to the other person.",
+          "zh": "改成：管住自己的心，从上头来的平安借着您流到对方身上。"
+        }
+      },
+      {
+        "issue": {
+          "en": "Strike had no limit. Without a rule it trains people to fight.",
+          "zh": "“袭击”原来没有界限。没有规矩，练出来的就是爱打架的人。"
+        },
+        "fix": {
+          "en": "Added the Torah's limit (Exodus 22:2-3: force measured against what you can see) and Nehemiah's purpose (protect others). Strike = stop harm, last resort.",
+          "zh": "加上摩西律法的界限（出埃及记 22:2-3：用多大的力，看您看见了什么）和尼希米的目的（护人）。出手 = 止住伤害，最后一招。"
+        }
+      },
+      {
+        "issue": {
+          "en": "The three goals were states, not tests. Nobody could tell whether they had reached them.",
+          "zh": "三个目标原来都是状态，不是考题。谁也说不清自己到没到。"
+        },
+        "fix": {
+          "en": "Each verb is now a drill with a worked example and a 'done' signal you can count.",
+          "zh": "现在每个动词都是一个练习，有现成的例子，也有能数出来的“练完”标准。"
+        }
+      },
+      {
+        "issue": {
+          "en": "No way to multiply. A martial art that one person learns ends with that person.",
+          "zh": "原来没有倍增的路子。一个人学会的武术，到这个人就断了。"
+        },
+        "fix": {
+          "en": "Added the Hebraic teaching loop (Deuteronomy 6:7, 'teach them … when you walk by the way'): you have passed a pillar only when you have taught it to one person.",
+          "zh": "加上希伯来的教学环（申命记 6:7，“殷勤教训……行在路上……都要谈论”）：一条练到教会了一个人，才算过关。"
+        }
+      },
+      {
+        "issue": {
+          "en": "The body was missing. Calm is first physiological; you cannot think your heart rate down mid-shout.",
+          "zh": "原来漏了身体。平静首先是生理上的事；别人正嚷嚷的时候，光靠想是把心跳想不下来的。"
+        },
+        "fix": {
+          "en": "Tied to the breathing drill and the SBRO body talks that already play on futuremake.io/videos, including in mainland China.",
+          "zh": "跟呼吸练习，还有 futuremake.io/videos 上已经能看的 SBRO 身体讲座连起来（中国大陆也能看）。"
+        }
+      },
+      {
+        "issue": {
+          "en": "Two names for one practice. The 3-minute drill page (live since 2026-12-08) had its own name, which would have split the same families and the same coach between two programs.",
+          "zh": "一件事两个名字。三分钟小练习那一页（2026-12-08 上线）原来另有一个名字，会把同一拨家庭、同一个教练分到两个项目里。"
+        },
+        "fix": {
+          "en": "Decided 2026-12-09: one name, JMA. The drill is now JMA's 3-minute drill at futuremake.io/jma-drill, and the old addresses redirect there.",
+          "zh": "2026-12-09 定了：只用一个名字，JMA。那个小练习现在就是 JMA 的三分钟小练习，地址 futuremake.io/jma-drill，旧地址都会自动跳过去。"
+        }
+      }
+    ]
+  },
+  "twelve": {
+    "title": {
+      "en": "The 12X: from nine skills to a chain that teaches itself",
+      "zh": "12 倍：从九样本事，到一条自己会往下传的链"
+    },
+    "text": {
+      "en": "One person with nine skills is 1X. The 12X is the Hebraic pattern of twelve (twelve tribes, twelve disciples) and of four generations (2 Timothy 2:2): each person who passes all nine drills teaches one more person, walking and talking (Deuteronomy 6:7), and that person teaches the next.",
+      "zh": "一个人会九样本事，是 1 倍。12 倍是希伯来那个“十二”的样式（十二支派、十二门徒），加上四代相传（提摩太后书 2:2）：每个练完全部九个练习的人，再一边走一边谈（申命记 6:7），教会下一个人，下一个人再往下教。"
+    },
+    "metric": {
+      "en": "The number that can fail: by 2027-03-09, 12 people have logged all nine drills' 'done' signals AND each has taught one pillar to someone else.",
+      "zh": "一个可能失败的数字：到 2027-03-09，有 12 个人记下了九个练习的“练完”标准，并且每人都把至少一条教给了另一个人。"
+    },
+    "now": {
+      "en": "Measured today (2026-12-09): 0. Nobody has logged the drills yet; this page is the start, and there is no logging tool yet.",
+      "zh": "今天（2026-12-09）实测：0。还没有人记录过这些练习；这一页就是起点，记录工具也还没做。"
+    },
+    "wrong": {
+      "en": "What would prove this design wrong: people finish the drills but their voice and breath still spike in real conflicts, or nobody chooses leave or hide. Re-check on 2027-03-09.",
+      "zh": "什么能证明这套设计错了：练习做完了，可真遇上冲突，嗓门和呼吸照样往上蹿；或者谁也没选过“走”或“躲”。2027-03-09 复查。"
+    }
+  },
+  "research": [
+    {
+      "claim": {
+        "en": "Cyclic sighing (long exhales) for 5 minutes a day improved mood and lowered breathing rate more than mindfulness meditation.",
+        "zh": "每天 5 分钟的循环叹气（长呼气），比正念冥想更能改善情绪、降低呼吸频率。"
+      },
+      "source": "Balban et al., Cell Reports Medicine, 2023",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+      "tag": "FETCHED"
+    },
+    {
+      "claim": {
+        "en": "Crisis negotiation moves through active listening, empathy and rapport before influence and behavioural change.",
+        "zh": "危机谈判的顺序：先倾听、共情、建立信任，然后才谈影响和行为改变。"
+      },
+      "source": "Vecchi, Van Hasselt & Romano, Aggression and Violent Behavior, 2005",
+      "url": "https://doi.org/10.1016/j.avb.2004.10.001",
+      "tag": "FETCHED"
+    },
+    {
+      "claim": {
+        "en": "In an attack: get away first, hide if you cannot, fight only as a last resort.",
+        "zh": "遇到袭击：先离开，走不了就躲，动手只是最后一招。"
+      },
+      "source": "Ready.gov (US Department of Homeland Security), Mass Gathering Incidents",
+      "url": "https://www.ready.gov/mass-gatherings-incidents",
+      "tag": "FETCHED"
+    },
+    {
+      "claim": {
+        "en": "Many people report growth in strength, relationships and meaning after trauma, alongside distress.",
+        "zh": "不少人在创伤之后，力量、关系和意义上有所成长，同时痛苦也还在。"
+      },
+      "source": "Tedeschi & Calhoun, Psychological Inquiry 15(1), 2004 (metadata checked via Crossref)",
+      "tag": "FETCHED"
+    },
+    {
+      "claim": {
+        "en": "Feeding an enemy ends hostility (2 Kings 6:23). We found no controlled study; JMA tests it in the enemy-into-friend drill.",
+        "zh": "给仇敌摆饭能终止敌意（列王纪下 6:23）。我们没找到对照研究；JMA 用“化敌为友”那个练习自己去试。"
+      },
+      "source": "Open question",
+      "tag": "UNVERIFIED"
+    }
+  ],
+  "safety": {
+    "en": "JMA is a teaching frame, not legal advice and not a replacement for police, medical or counselling help. Its guardrails: safety for everyone, and no group is ever the enemy; no weapons; no sparring for beginners; a certified coach for every hands-on class and a guardian beside every child. In danger, leave and call emergency services first (911 in the US, 110 in mainland China). JMA is not treatment for depression or any illness. If you are thinking of ending your life, call or text 988 in the US, or call your local emergency number.",
+    "zh": "JMA 是一套教学框架，不是法律意见，也代替不了警察、医疗和心理辅导。它守这些边界：护所有人，哪一群人都不是敌人；不碰武器；初学不对打；每堂动手课都有持证教练，孩子身边一定有监护人。遇到危险，先离开，先报警（美国打 911，中国大陆打 110）。JMA 不是抑郁或任何疾病的治疗。如果您有轻生的念头，在美国请拨打或发短信到 988，在其他地方请拨打当地的急救电话。"
+  },
+  "links": [
+    {
+      "url": "/play/jma-drill.html",
+      "label": {
+        "en": "Do JMA's 3-minute walk-home drill today",
+        "zh": "今天就练 JMA 的三分钟回家小练习"
+      },
+      "why": {
+        "en": "Five everyday skills, see, space, leave, rise, heal: pillar 2 in your body.",
+        "zh": "五个天天用得上的本事：看、距、走、起、愈，把第二条练到身上。"
+      }
+    },
+    {
+      "url": "/videos#godplay-2",
+      "label": {
+        "en": "Watch SBRO: the four body moves (plays in China)",
+        "zh": "看 SBRO：四个全身发力（国内能看）"
+      },
+      "why": {
+        "en": "The body half of pillars 1 and 2: shake, bounce, rotate, swing.",
+        "zh": "第一、二条里身体那一半：抖、弹、转、荡。"
+      }
+    },
+    {
+      "url": "/play/shepherd.html",
+      "label": {
+        "en": "Try the protector's first drill",
+        "zh": "试试守护者的第一个练习"
+      },
+      "why": {
+        "en": "Shepherd's World Model: practise the map of pillar 2 in your browser.",
+        "zh": "牧者的世界模型：在浏览器里练第二条说的那张地图。"
+      }
+    },
+    {
+      "url": "/projects/saw",
+      "label": {
+        "en": "Shepherd's Academy of War (SAW)",
+        "zh": "牧者战争学院（SAW）"
+      },
+      "why": {
+        "en": "The family program JMA's drills plug into.",
+        "zh": "JMA 的练习接进去的那个家庭训练项目。"
+      }
+    },
+    {
+      "url": "/hub/saw",
+      "label": {
+        "en": "All SAW articles",
+        "zh": "SAW 全部文章"
+      },
+      "why": {
+        "en": "Courage, rules and risk, in five short pieces.",
+        "zh": "勇气、规矩和风险，五篇短文。"
+      }
+    },
+    {
+      "url": "/hub/ecosystem",
+      "label": {
+        "en": "The FutureMake ecosystem",
+        "zh": "FutureMake 生态"
+      },
+      "why": {
+        "en": "Where JMA sits next to the retreats, FM-SC, Stanford Eden and Alumni Honeycomb.",
+        "zh": "JMA 跟集训营、FM-SC、Stanford Eden、Alumni Honeycomb 摆在一块儿看。"
+      }
+    },
+    {
+      "url": "/articles/media-destiny-watching-becomes-doing.html",
+      "label": {
+        "en": "Read: watching becomes doing",
+        "zh": "读：看着看着就做起来了"
+      },
+      "why": {
+        "en": "Why a clip changes you only when it hands your body a principle.",
+        "zh": "为什么一段视频只有交给身体一个原则，才能改变人。"
+      }
+    }
+  ],
+  "free": {
+    "en": "Open source and freedom first: free of charge, no secret techniques, no master to obey blindly. Every drill, page and video is open to copy, change and teach under CC BY-SA 4.0. Classes run with a certified coach.",
+    "zh": "开源，自由优先：不收钱，没有秘传绝招，也不用盲从哪个师父。每个练习、每页内容、每段视频都按 CC BY-SA 4.0 开放，可以拷、可以改、可以拿去教。线下课请持证教练带。"
+  },
+  "aims": [
+    {
+      "id": "healing",
+      "icon": "🤝",
+      "hebrew": "רְפוּאָה refu'ah",
+      "name": {
+        "en": "Healing: reconcile instead of escalate",
+        "zh": "医治：和好，不升级"
+      },
+      "line": {
+        "en": "Turn anger, hatred and violence back into brotherhood, as Esau ran to embrace the brother he had sworn to kill.",
+        "zh": "把怒气、仇恨和暴力扭回弟兄情分，就像以扫跑过去抱住了他发誓要杀的弟弟。"
+      },
+      "root": {
+        "en": "God names himself 'the LORD who heals you' (YHWH rofekha, Exodus 15:26). In Hebrew thought healing is relational before it is medical: Leviticus 19:17-18 forbids hating your brother in your heart and commands love of your neighbour in the same breath. Cain shows the escalation path: anger, a fallen face, then murder (Genesis 4:5-8). Jacob and Esau show the reverse: twenty years of hatred, four hundred men, and then 'Esau ran to meet him and embraced him' (Genesis 33:4).",
+        "zh": "神称自己是“医治你的耶和华”（YHWH rofekha，出埃及记 15:26）。在希伯来人的想法里，医治先是关系上的事，然后才是身体上的事：利未记 19:17-18 刚说完不可心里恨弟兄，紧接着就说要爱人如己。该隐走的是升级的路：发怒，变了脸色，然后杀人（创世记 4:5-8）。雅各和以扫走的是反过来的路：恨了二十年，带着四百人来，结果“以扫跑来迎接他，将他抱住”（创世记 33:4）。"
+      },
+      "fights": [
+        {
+          "en": "anger",
+          "zh": "怒气"
+        },
+        {
+          "en": "hatred",
+          "zh": "仇恨"
+        },
+        {
+          "en": "violence",
+          "zh": "暴力"
+        },
+        {
+          "en": "revenge",
+          "zh": "报复"
+        }
+      ],
+      "refs": "Exodus 15:26 · Leviticus 19:17-18 · Genesis 4:5-8 · Genesis 33:4"
+    },
+    {
+      "id": "hope",
+      "icon": "🌱",
+      "hebrew": "תִּקְוָה tikvah",
+      "name": {
+        "en": "Hope: stand up to depression, destruction, disrespect and disease",
+        "zh": "盼望：顶住抑郁、毁坏、轻慢和疾病"
+      },
+      "line": {
+        "en": "Tikvah means a cord: something to hold that runs from where you are to where you are going.",
+        "zh": "tikvah 的本义是一根绳子：从您现在站的地方，一直连到您要去的地方，手里能攥住的东西。"
+      },
+      "root": {
+        "en": "Tikvah is first a literal cord: the scarlet cord Rahab hung from her window (Joshua 2:18). Hosea 2:15 turns the Valley of Trouble into 'a door of hope'. When Elijah wanted to die (1 Kings 19:4-8), God did not lecture him: he gave sleep, food twice, a quiet voice, and then a new task and a companion. That order, body first, then presence, then purpose, is JMA's model for hope. Disrespect is answered at the root: every person bears God's image (Genesis 1:27), so worth is not the opponent's to give or take.",
+        "zh": "tikvah 首先是一根真绳子：喇合挂在窗户上的那条朱红线绳（约书亚记 2:18）。何西阿书 2:15 把“亚割谷”（连累谷）变成了“指望的门”。以利亚想死的时候（列王纪上 19:4-8），神没有训他：先让他睡觉，给他吃了两回，再用微小的声音跟他说话，然后交给他新的差事，还给了他一个同伴。先身体，再陪伴，再使命，这个顺序就是 JMA 讲盼望的样子。轻慢从根上回答：每个人都有神的形像（创世记 1:27），所以一个人的价值，不由对手给，也不由对手拿走。"
+      },
+      "fights": [
+        {
+          "en": "depression",
+          "zh": "抑郁"
+        },
+        {
+          "en": "destruction",
+          "zh": "毁坏"
+        },
+        {
+          "en": "disrespect",
+          "zh": "轻慢"
+        },
+        {
+          "en": "disease",
+          "zh": "疾病"
+        },
+        {
+          "en": "despair",
+          "zh": "绝望"
+        },
+        {
+          "en": "isolation",
+          "zh": "孤立"
+        },
+        {
+          "en": "fear",
+          "zh": "惧怕"
+        },
+        {
+          "en": "shame",
+          "zh": "羞耻"
+        }
+      ],
+      "refs": "Joshua 2:18 · Hosea 2:15 · 1 Kings 19:4-8 · Genesis 1:27 · Genesis 2:18"
+    },
+    {
+      "id": "prosperity",
+      "icon": "🌾",
+      "hebrew": "צְדָקָה tzedakah · שָׁלוֹם shalom",
+      "name": {
+        "en": "Prosperity: stand up to poverty, exploitation, injustice and self-seeking",
+        "zh": "兴旺：顶住贫穷、剥削、不公和自私"
+      },
+      "line": {
+        "en": "Seek the shalom of your city, for in its shalom you will have shalom: prosperity in the Bible is shared, never taken.",
+        "zh": "“为那城求平安，因为那城得平安，你们也随着得平安”：圣经里的兴旺是大家一起有，从来不是抢来的。"
+      },
+      "root": {
+        "en": "Torah builds prosperity into the rules: leave the edges of your field for the poor (Leviticus 19:9-10), pay the worker before sunset (Deuteronomy 24:14-15), keep honest weights (Leviticus 19:35-36), and aim at 'no poor among you' (Deuteronomy 15:4). Ezekiel 34 condemns shepherds who feed themselves instead of the flock: self-seeking is a shepherd's failure, which is why this sits inside the Shepherd's Academy of War. Jeremiah 29:7 sends exiles to seek the shalom of a foreign city, the posture of an immigrant cook from Enping as much as of a founder.",
+        "zh": "摩西律法把兴旺写进了规矩里：田角要留给穷人（利未记 19:9-10），工钱当天日落前就得给（申命记 24:14-15），秤要公道（利未记 19:35-36），目标是“你们中间就没有穷人了”（申命记 15:4）。以西结书 34 章责备那些只喂自己、不喂羊群的牧人：自私是牧人的失职，所以这一条放在牧羊人战争学堂里头。耶利米书 29:7 叫被掳的人去为外邦的城求平安：从恩平出来的厨师是这个姿态，创业的人也是。"
+      },
+      "fights": [
+        {
+          "en": "poverty",
+          "zh": "贫穷"
+        },
+        {
+          "en": "exploitation",
+          "zh": "剥削"
+        },
+        {
+          "en": "injustice",
+          "zh": "不公"
+        },
+        {
+          "en": "self-seeking",
+          "zh": "自私"
+        },
+        {
+          "en": "dishonest dealing",
+          "zh": "不老实的买卖"
+        }
+      ],
+      "refs": "Leviticus 19:9-10, 35-36 · Deuteronomy 24:14-15 · Deuteronomy 15:4 · Ezekiel 34:2 · Jeremiah 29:7"
+    }
+  ],
+  "synthesis": {
+    "title": {
+      "en": "Take every martial art apart, rebuild it from first principles",
+      "zh": "把各门各派都拆开，从第一原理重新搭起来"
+    },
+    "text": {
+      "en": "When Israel left Egypt they carried out Egypt's gold (Exodus 12:35-36), and Bezalel later melted it into the tabernacle (Exodus 35:22). The same gold also became the golden calf (Exodus 32:4). That is JMA's rule for every style: take the technique, melt it down to its principle, and recast it in service of healing, hope and prosperity, never into an idol of ego, rank or violence.",
+      "zh": "以色列人出埃及的时候，带走了埃及人的金子（出埃及记 12:35-36），后来比撒列把它熔了，造成会幕（出埃及记 35:22）。可同样的金子也铸成过金牛犊（出埃及记 32:4）。这就是 JMA 对待每一门武术的规矩：把招式拿过来，熔成原理，重新铸造，为医治、盼望、兴旺服务，绝不铸成逞强、排名、暴力的偶像。"
+    },
+    "styles": [
+      {
+        "style": {
+          "en": "Kung fu (Wing Chun)",
+          "zh": "功夫（咏春）"
+        },
+        "best": {
+          "en": "centreline, short power",
+          "zh": "中线、短劲"
+        },
+        "principle": {
+          "en": "The shortest path wins; power is a whole-body chain from the feet.",
+          "zh": "最短的路最快；劲是从脚底一路传上来的全身链条。"
+        },
+        "serves": "strike"
+      },
+      {
+        "style": {
+          "en": "Wushu and tai chi",
+          "zh": "武术与太极"
+        },
+        "best": {
+          "en": "yielding, rooting, redirecting",
+          "zh": "化劲、扎根、引进落空"
+        },
+        "principle": {
+          "en": "Do not meet force with force; stay rooted and redirect it.",
+          "zh": "不硬碰硬；脚下扎稳，把来力引开。"
+        },
+        "serves": "deescalate"
+      },
+      {
+        "style": {
+          "en": "Boxing",
+          "zh": "拳击"
+        },
+        "best": {
+          "en": "footwork, head movement, breathing",
+          "zh": "步法、躲闪、呼吸"
+        },
+        "principle": {
+          "en": "Distance and timing beat strength; exhale under pressure.",
+          "zh": "距离和时机胜过力气；受压时要呼气。"
+        },
+        "serves": "leave"
+      },
+      {
+        "style": {
+          "en": "Taekwondo",
+          "zh": "跆拳道"
+        },
+        "best": {
+          "en": "range, kicking distance",
+          "zh": "距离、腿法的远距"
+        },
+        "principle": {
+          "en": "Control the distance and you control the choices.",
+          "zh": "控制住距离，就控制住了选择。"
+        },
+        "serves": "leave"
+      },
+      {
+        "style": {
+          "en": "Judo",
+          "zh": "柔道"
+        },
+        "best": {
+          "en": "unbalancing, breakfalls",
+          "zh": "破势、受身（倒地保护）"
+        },
+        "principle": {
+          "en": "Break balance before you act; learn to fall without harm.",
+          "zh": "先破对方的平衡再动；学会倒地不受伤。"
+        },
+        "serves": "peril-to-safety"
+      },
+      {
+        "style": {
+          "en": "Brazilian jiu-jitsu",
+          "zh": "巴西柔术"
+        },
+        "best": {
+          "en": "leverage, position before submission",
+          "zh": "杠杆、先占位再制服"
+        },
+        "principle": {
+          "en": "Control without striking; position first, and the smaller person can win.",
+          "zh": "不出拳也能控制住；先占好位置，个子小的也能赢。"
+        },
+        "serves": "subdue"
+      },
+      {
+        "style": {
+          "en": "Aikido",
+          "zh": "合气道"
+        },
+        "best": {
+          "en": "blending, protecting the attacker",
+          "zh": "顺势、连对手也护着"
+        },
+        "principle": {
+          "en": "Join the incoming energy and end the attack with both people safe.",
+          "zh": "顺着来力走，让冲突结束时双方都安全。"
+        },
+        "serves": "enemy-to-friend"
+      },
+      {
+        "style": {
+          "en": "MMA",
+          "zh": "综合格斗（MMA）"
+        },
+        "best": {
+          "en": "all ranges, getting back up",
+          "zh": "全距离、倒地爬起"
+        },
+        "principle": {
+          "en": "Know which range you are in; the ground is a place to leave, not to stay.",
+          "zh": "知道自己在哪个距离；地上是要离开的地方，不是待的地方。"
+        },
+        "serves": "danger-to-opportunity"
+      },
+      {
+        "style": {
+          "en": "Krav Maga",
+          "zh": "以色列马伽术"
+        },
+        "best": {
+          "en": "awareness, escape, defend and counter at once",
+          "zh": "警觉、脱身、防守反击同时进行"
+        },
+        "principle": {
+          "en": "Awareness and escape come first; act decisively only to get away.",
+          "zh": "先警觉、先脱身；果断出手只为了脱身。"
+        },
+        "serves": "hide"
+      }
+    ],
+    "note": {
+      "en": "The list is a starting set, not a ranking; each row is checked with a certified coach of that style before it is taught.",
+      "zh": "这张表只是起点，不是排名；每一行在教之前，都要请那一派的持证教练核对过。"
+    }
+  },
+  "plan": {
+    "title": {
+      "en": "The plan, asked both ways",
+      "zh": "计划：正着问一遍，反着再问一遍"
+    },
+    "rows": [
+      {
+        "q": {
+          "en": "Who",
+          "zh": "给谁"
+        },
+        "a": {
+          "en": "Families in Mountain View, Palo Alto and San Francisco; the Wuyi (五邑) community; late-shift workers walking home; teens 12 and up with a parent; certified coaches as co-builders.",
+          "zh": "山景城、帕洛阿图、旧金山的家庭；五邑乡亲；下了夜班走回家的人；12 岁以上、有家长陪着的孩子；持证教练作为一起搭建的人。"
+        },
+        "nq": {
+          "en": "Who not",
+          "zh": "不给谁"
+        },
+        "na": {
+          "en": "Anyone looking for revenge or a fight club; children without a guardian present; anyone in crisis who needs a doctor or counsellor first.",
+          "zh": "想报复的、想找人打架的；没有监护人在场的孩子；正处在危机里、先得看医生或心理咨询的人。"
+        }
+      },
+      {
+        "q": {
+          "en": "What",
+          "zh": "做什么"
+        },
+        "a": {
+          "en": "A free program: this page, nine drills with done signals, the SBRO videos, a monthly class with a certified coach, and the style teardowns.",
+          "zh": "一个免费项目：这一页、九个有“练完”标准的练习、SBRO 视频、每月一堂持证教练带的课，还有各门武术的拆解。"
+        },
+        "nq": {
+          "en": "What if",
+          "zh": "要是……怎么办"
+        },
+        "na": {
+          "en": "Someone is hurt in class: no beginner sparring, consent, a certified coach, insurance. Nobody comes: change the class, not the advertising. The family declines the full name: it stays JMA.",
+          "zh": "课上有人受伤：初学不对打、双方同意、持证教练、上保险。没人来：改课，不去加广告。家人不同意用全称：就一直叫 JMA。"
+        }
+      },
+      {
+        "q": {
+          "en": "How",
+          "zh": "怎么做"
+        },
+        "a": {
+          "en": "Learn a drill, log it, teach it to one person; rebuild one style per month from its first principle.",
+          "zh": "学一个练习，记下来，再教给一个人；每个月从第一原理重建一门武术。"
+        },
+        "nq": {
+          "en": "How not",
+          "zh": "不怎么做"
+        },
+        "na": {
+          "en": "No weapons, no beginner sparring, no ranking by beating anyone, no humiliation, no group named as the enemy, no fees or upsells, no personal data beyond a first name.",
+          "zh": "不碰武器，初学不对打，不靠打赢谁排名，不羞辱人，不把哪一群人当敌人，不收费不推销，除了名字不收别的个人信息。"
+        }
+      },
+      {
+        "q": {
+          "en": "When",
+          "zh": "什么时候"
+        },
+        "a": {
+          "en": "A 20-minute family drill each week; the pilot class in January 2027 (success = 12 come, 8 return); the 12X check on 2027-03-09.",
+          "zh": "每周一次 20 分钟的家庭练习；2027 年 1 月试点课（成功 = 来 12 人、回来 8 人）；2027-03-09 查 12 倍目标。"
+        },
+        "nq": {
+          "en": "When else",
+          "zh": "别的时候"
+        },
+        "na": {
+          "en": "The same nine moves work in a meeting, an online comment fight, at the dinner table or in a school hallway.",
+          "zh": "这九个动作，开会时、网上吵架时、饭桌上、学校走廊里，一样用得上。"
+        }
+      },
+      {
+        "q": {
+          "en": "Where",
+          "zh": "在哪儿"
+        },
+        "a": {
+          "en": "Online at futuremake.io/jma (reachable from mainland China); in person in parks, church halls and community rooms in the Bay Area.",
+          "zh": "线上在 futuremake.io/jma（中国大陆能打开）；线下在湾区的公园、教会礼堂和社区活动室。"
+        },
+        "nq": {
+          "en": "Where else",
+          "zh": "别的地方"
+        },
+        "na": {
+          "en": "Factory floors and product teams: an escalating incident follows the same loop as an escalating fight.",
+          "zh": "工厂车间和产品团队：一件越闹越大的事故，跟一场越打越凶的架，走的是同一个循环。"
+        }
+      },
+      {
+        "q": {
+          "en": "Why",
+          "zh": "为什么"
+        },
+        "a": {
+          "en": "See the five whys below.",
+          "zh": "见下面的五个为什么。"
+        },
+        "nq": {
+          "en": "Why not",
+          "zh": "凭什么不"
+        },
+        "na": {
+          "en": "'Why not just join a gym?' A gym trains the fight, not the minutes before and after; JMA keeps gyms as a source. 'Why put faith in a martial art?' Training without a source of worth breeds pride.",
+          "zh": "“干嘛不直接去健身房练？”健身房练的是打，不是打之前和之后那几分钟；JMA 把各家武馆当作来源。“武术里干嘛要讲信仰？”练功夫没有价值的根，练出来的是傲气。"
+        }
+      }
+    ],
+    "whys": [
+      {
+        "q": {
+          "en": "Why does a small insult end in violence, despair or loss?",
+          "zh": "为什么一句小小的冒犯，会落到暴力、绝望或者损失上？"
+        },
+        "a": {
+          "en": "Because each reply raises the stakes: insult, anger, retaliation, a bigger insult. It is a loop, not a single event.",
+          "zh": "因为每一回嘴都在加码：冒犯、动气、报复、更大的冒犯。这是个循环，不是一件单独的事。"
+        }
+      },
+      {
+        "q": {
+          "en": "Why do people stay in the loop?",
+          "zh": "人为什么跳不出这个循环？"
+        },
+        "a": {
+          "en": "Because the body answers before the mind: heart rate and breath spike within seconds.",
+          "zh": "因为身体比脑子先接招：几秒钟之内，心跳和呼吸就蹿上去了。"
+        }
+      },
+      {
+        "q": {
+          "en": "Why does the body answer first?",
+          "zh": "身体为什么先接招？"
+        },
+        "a": {
+          "en": "Because it has rehearsed only one answer, the fight or the freeze, and has no map of other moves.",
+          "zh": "因为它只排练过一种反应，要么打、要么僵住，心里没有别的招的地图。"
+        }
+      },
+      {
+        "q": {
+          "en": "Why is there no other answer?",
+          "zh": "为什么没有别的反应？"
+        },
+        "a": {
+          "en": "Because the person feels their worth is on the line, so losing face feels like losing everything.",
+          "zh": "因为他觉得自己的价值押在这儿了，丢了面子就像丢了一切。"
+        }
+      },
+      {
+        "q": {
+          "en": "Why does worth feel at stake?",
+          "zh": "为什么会觉得价值押上了？"
+        },
+        "a": {
+          "en": "Because it was received from people, not from God. Axiom: you can only give the shalom you have; worth that comes from God (Genesis 1:27) cannot be taken in a fight.",
+          "zh": "因为这价值是从人那儿得来的，不是从神那儿得来的。公理：您只能给出您自己有的平安；从神来的价值（创世记 1:27），打一架是拿不走的。"
+        }
+      }
+    ],
+    "lenses": [
+      {
+        "name": {
+          "en": "Critical thinking",
+          "zh": "批判性思考"
+        },
+        "text": {
+          "en": "The riskiest assumption: that families will come to a free, faith-rooted martial-arts class. Cheapest test: the January 2027 pilot (12 come, 8 return). Second assumption: breathing drills carry over into real conflict; test it with the drill logs.",
+          "zh": "风险最大的假设：家庭愿意来上一堂免费的、以信仰为根的武术课。最便宜的检验：2027 年 1 月的试点课（来 12 人、回来 8 人）。第二个假设：呼吸练习在真冲突里用得上；用练习记录去验证。"
+        }
+      },
+      {
+        "name": {
+          "en": "Design thinking",
+          "zh": "设计思维"
+        },
+        "text": {
+          "en": "Three real users: a cook walking home after a late shift, a 13-year-old who is mocked at school, a parent who wants brave and kind kids. Prototype: JMA's 3-minute walk-home drill. Test: watch one of each try it, then change the drill, not the person.",
+          "zh": "三个真实的用户：下夜班走回家的厨师、在学校被人笑话的 13 岁孩子、想让孩子既勇敢又善良的家长。原型：JMA 的三分钟回家小练习。检验：每类找一个人试一试，看完改练习，不去改人。"
+        }
+      },
+      {
+        "name": {
+          "en": "Systems thinking",
+          "zh": "系统思考"
+        },
+        "text": {
+          "en": "Three loops. The escalation loop (insult → anger → retaliation) reinforces itself. The reconciliation loop (insult → exhale → empathy → lower heat → face-saving step) balances it. The teaching loop (learn → teach one) multiplies. The leverage point is the one-second gap before the reply: that is where every drill aims.",
+          "zh": "三个循环。升级循环（冒犯 → 动气 → 报复）会自己越转越快。和好循环（冒犯 → 呼气 → 共情 → 降温 → 给台阶）把它拉回来。教学循环（学会 → 教一个人）会倍增。杠杆点就在回嘴前的那一秒空当：每个练习都瞄着这一秒。"
+        }
+      }
+    ]
+  },
+  "blueprint": {
+    "l1": {
+      "title": {
+        "en": "Sheet 1 · The big picture",
+        "zh": "图纸一 · 全景"
+      },
+      "caption": {
+        "en": "Calm comes from above: rule your own spirit first. Every martial art is taken apart into first principles and rebuilt as three skills, a calm heart, a clear map and hands that turn things around. They serve three aims, healing, hope and prosperity, and each person who learns teaches one more.",
+        "zh": "平安是从上头来的：先管住自己的心。各门武术拆成第一原理，重新搭成三样本事：稳的心、清楚的地图、能扭转局面的手。三样本事为三个目标服务：医治、盼望、兴旺；每个学会的人再教一个人。"
+      },
+      "nodes": [
+        {
+          "id": "root",
+          "label": {
+            "en": "Rule your spirit",
+            "zh": "管住自己的心"
+          },
+          "sub": {
+            "en": "Proverbs 16:32",
+            "zh": "箴言 16:32"
+          }
+        },
+        {
+          "id": "styles",
+          "label": {
+            "en": "Every martial art",
+            "zh": "各门武术"
+          },
+          "sub": {
+            "en": "taken apart",
+            "zh": "拆开重造"
+          }
+        },
+        {
+          "id": "shalom",
+          "label": {
+            "en": "Shalom",
+            "zh": "平安"
+          },
+          "sub": {
+            "en": "a calm heart",
+            "zh": "稳的心"
+          }
+        },
+        {
+          "id": "binah",
+          "label": {
+            "en": "Binah",
+            "zh": "聪明"
+          },
+          "sub": {
+            "en": "a clear map",
+            "zh": "清楚的地图"
+          }
+        },
+        {
+          "id": "chokhmah",
+          "label": {
+            "en": "Chokhmah",
+            "zh": "智慧"
+          },
+          "sub": {
+            "en": "turn it around",
+            "zh": "扭转局面"
+          }
+        },
+        {
+          "id": "healing",
+          "label": {
+            "en": "Healing",
+            "zh": "医治"
+          },
+          "sub": {
+            "en": "reconcile",
+            "zh": "和好"
+          }
+        },
+        {
+          "id": "hope",
+          "label": {
+            "en": "Hope",
+            "zh": "盼望"
+          },
+          "sub": {
+            "en": "hold the cord",
+            "zh": "攥住那根绳"
+          }
+        },
+        {
+          "id": "prosperity",
+          "label": {
+            "en": "Prosperity",
+            "zh": "兴旺"
+          },
+          "sub": {
+            "en": "share, never take",
+            "zh": "大家有，不去抢"
+          }
+        }
+      ],
+      "bus": {
+        "en": "nine moves",
+        "zh": "九个动作"
+      },
+      "teach": {
+        "en": "teach one · ×12",
+        "zh": "教一个人 · ×12"
+      },
+      "free": {
+        "en": "open · freedom first",
+        "zh": "开源 · 自由优先"
+      }
+    },
+    "l2": {
+      "title": {
+        "en": "Sheet 2 · System design: every box of sheet 1, opened",
+        "zh": "图纸二 · 系统设计：把图纸一的每个框都打开"
+      },
+      "caption": {
+        "en": "Same columns, same order as sheet 1. Each pillar opens into its three moves in the order they are tried; each style plugs into the one move its principle serves; each aim lists what it stands up to. Underneath run the three loops the drills act on.",
+        "zh": "列和顺序跟图纸一完全一样。每根柱子打开，是它的三个动作，按先后顺序排；每门武术接到它的原理所服务的那个动作上；每个目标列出它要顶住的东西。最底下是练习要撬动的三个循环。"
+      },
+      "loops": [
+        {
+          "id": "escalation",
+          "kind": "R",
+          "label": {
+            "en": "Escalation",
+            "zh": "升级循环"
+          },
+          "steps": [
+            {
+              "en": "insult",
+              "zh": "冒犯"
+            },
+            {
+              "en": "anger",
+              "zh": "动气"
+            },
+            {
+              "en": "retaliation",
+              "zh": "报复"
+            }
+          ]
+        },
+        {
+          "id": "reconciliation",
+          "kind": "B",
+          "label": {
+            "en": "Reconciliation",
+            "zh": "和好循环"
+          },
+          "steps": [
+            {
+              "en": "exhale",
+              "zh": "呼气"
+            },
+            {
+              "en": "empathy",
+              "zh": "共情"
+            },
+            {
+              "en": "face-saving step",
+              "zh": "给台阶"
+            }
+          ]
+        },
+        {
+          "id": "teaching",
+          "kind": "R",
+          "label": {
+            "en": "Teaching",
+            "zh": "教学循环"
+          },
+          "steps": [
+            {
+              "en": "learn",
+              "zh": "学会"
+            },
+            {
+              "en": "log",
+              "zh": "记下"
+            },
+            {
+              "en": "teach one",
+              "zh": "教一个人"
+            }
+          ]
+        }
+      ],
+      "leverage": {
+        "en": "leverage point: the one-second gap before you reply",
+        "zh": "杠杆点：回嘴前的那一秒"
+      }
+    }
+  },
+  "evidence": [
+    {
+      "img": "/jma/evidence/leningrad-codex-genesis-14.jpg",
+      "w": 760,
+      "h": 840,
+      "title": {
+        "en": "Leningrad Codex, folio 8r (copied 1008 CE)",
+        "zh": "列宁格勒抄本，第 8 页正面（公元 1008 年抄成）"
+      },
+      "shows": {
+        "en": "Genesis 14:12 to 15:13 in the oldest complete Hebrew Bible. Abram arms his 318 trained men (chanikhav, חֲנִיכָיו) to rescue his nephew Lot, and afterwards refuses to keep any of the spoils (Genesis 14:22-23).",
+        "zh": "这是现存最早的完整希伯来文圣经里的创世记 14:12 到 15:13。亚伯兰带着他 318 个“受过训练的人”（chanikhav，חֲנִיכָיו）去救侄子罗得，事后一点战利品都不要（创世记 14:22-23）。"
+      },
+      "why": {
+        "en": "The Bible's first trained fighters strike only to rescue, then walk away from the profit: strike to protect (pillar 2), never for self-seeking (the prosperity aim).",
+        "zh": "圣经里头一批受过训练的人，出手只为救人，事后连好处都不要：出手是为了护人（第二条），绝不为了自己（兴旺这个目标）。"
+      },
+      "credit": "Leningrad Codex, National Library of Russia; photograph via Sefaria Manuscripts.",
+      "source": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_008a.jpg",
+      "license": "Public domain"
+    },
+    {
+      "img": "/jma/evidence/great-isaiah-scroll.jpg",
+      "w": 1400,
+      "h": 442,
+      "title": {
+        "en": "The Great Isaiah Scroll (about the 2nd century BCE)",
+        "zh": "以赛亚大卷（约公元前 2 世纪）"
+      },
+      "shows": {
+        "en": "The oldest complete copy of the book of Isaiah, found at Qumran in 1947. It contains Isaiah 2:4: 'they shall beat their swords into plowshares, and their spears into pruning hooks.'",
+        "zh": "现存最早的完整以赛亚书抄本，1947 年在昆兰发现。里面有以赛亚书 2:4：“他们要将刀打成犁头，把枪打成镰刀。”"
+      },
+      "why": {
+        "en": "Turning a weapon into a tool is pillar 3 in one line: the skill that changes the world is the one that ends the need to fight.",
+        "zh": "把兵器打成农具，一句话就是第三条：能改变世界的本事，是让人不再需要打架的本事。"
+      },
+      "credit": "The Israel Museum, Jerusalem.",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+      "license": "Public domain"
+    },
+    {
+      "img": "/jma/evidence/kano-jigoro.jpg",
+      "w": 378,
+      "h": 469,
+      "title": {
+        "en": "Kanō Jigorō (1860–1938), founder of judo",
+        "zh": "嘉纳治五郎（1860–1938），柔道的创始人"
+      },
+      "shows": {
+        "en": "Kanō studied the older jujutsu schools, kept what worked, founded judo in 1882, and later summed it up in two principles: maximum efficient use of energy (seiryoku zen'yō) and mutual welfare and benefit (jita kyōei).",
+        "zh": "嘉纳治五郎学过好几家老柔术，留下管用的，1882 年创立柔道，后来把它归成两条原则：精力善用（seiryoku zen'yō），自他共荣（jita kyōei）。"
+      },
+      "why": {
+        "en": "The precedent for JMA's teardown: take every style apart, keep the principle, and rebuild it around the good of both people.",
+        "zh": "这就是 JMA 拆解各门武术的先例：把每一家拆开，留下原理，再围着“双方都好”重新搭起来。"
+      },
+      "credit": "Portrait of Kanō Jigorō.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kano_Jigoro.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "stories": [
+    {
+      "id": "enping",
+      "date": "2026-11-12",
+      "place": {
+        "en": "Songbaigen village, Enping, Guangdong",
+        "zh": "广东恩平松柏根村"
+      },
+      "title": {
+        "en": "Home to Enping, two weeks before the attack",
+        "zh": "回到恩平：那场袭击之前两个星期"
+      },
+      "text": {
+        "en": "In mid-November Paul went back to his ancestral village, Songbaigen in Enping, for the first time in years: dinner with relatives, the family genealogy, the old lanes and the ancestral shrine. Enping is also Jacky Liang's home county. Two weeks later, on 25 November, Jacky Liang, a restaurant cook from Enping, was attacked on a Brooklyn subway platform; he died on 4 December.",
+        "zh": "11 月中，Paul 回到了好些年没回去的祖籍村子：恩平松柏根村。跟亲戚吃饭，翻族谱，走老巷子，看祖屋的神龛。恩平也是梁杰财的家乡。两个星期后，11 月 25 日，恩平出来的餐馆厨师梁杰财在布鲁克林地铁站台遇袭，12 月 4 日离世。"
+      },
+      "lesson": {
+        "en": "JMA starts with the people who crossed oceans from the Wuyi villages: pilgrims, not strangers. Hope is a cord that runs from a village lane to a subway platform.",
+        "zh": "JMA 先为那些从五邑漂洋过海的人而练：他们是天路客，不是外人。盼望是一根绳，从村里的小巷一直连到地铁站台。"
+      },
+      "photos": [
+        {
+          "img": "/jma/stories/enping-village-lane-2026-11-12.jpg",
+          "w": 750,
+          "h": 1000,
+          "alt": {
+            "en": "Paul in a red cap in an old brick lane of his ancestral village in Enping",
+            "zh": "Paul 戴着红帽子，站在恩平祖籍村子的老砖巷里"
+          },
+          "caption": {
+            "en": "The old lane, Songbaigen village, 12 November 2026.",
+            "zh": "松柏根村的老巷子，2026 年 11 月 12 日。"
+          }
+        },
+        {
+          "img": "/jma/stories/enping-ancestral-shrine-2026-11-12.jpg",
+          "w": 750,
+          "h": 1000,
+          "alt": {
+            "en": "A carved red and gold ancestral shrine in the village",
+            "zh": "村里一座红金雕花的祖先神龛"
+          },
+          "caption": {
+            "en": "The ancestral shrine, the same afternoon.",
+            "zh": "同一个下午，祖屋里的神龛。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "date": "2026-12-07",
+      "place": {
+        "en": "Palo Alto City Hall",
+        "zh": "帕洛阿图市政厅"
+      },
+      "title": {
+        "en": "A name given on the way to City Hall",
+        "zh": "去市政厅的路上，得了一个名字"
+      },
+      "quote": {
+        "en": "Yesterday, driving to Palo Alto City Hall, I talked with the Lord: name the martial art you have come to understand in this season [a name]. … [JMA] brings you Healing, Hope, and Prosperity.",
+        "zh": "昨天我在开车到Palo Alto 市政厅的路上和主交谈：命名你在这一段时间体悟到的武功[一个名字]。……[JMA] brings you “Healing, Hope, and Prosperity”"
+      },
+      "text": {
+        "en": "The name came in prayer, on the road to the building where a city makes its laws: a reminder that laws matter, and that a person can carry peace into the room before any law changes. The three aims, healing, hope and prosperity, were in the same message. Two days later Paul settled the name: JMA, Joyful Martial Arts, kept in memory of Jacky Jiecai Liang, with the Hymn of Joy as its song.",
+        "zh": "这个名字是在祷告里得的，就在开车去一座城市立法的地方的路上：提醒我们法律很重要，可是在法律改变之前，一个人已经可以把平安带进屋里。医治、盼望、兴旺这三个目标，也在同一条消息里。两天后 Paul 把名字定了下来：JMA，欢乐武学（Joyful Martial Arts），纪念梁杰财，以《欢乐颂》为主题歌。"
+      },
+      "lesson": {
+        "en": "Walk-and-talk with God is where the design started. JMA's first principle is not a technique; it is who you talk to on the way.",
+        "zh": "边走边和神说话，是这套设计开始的地方。JMA 的第一原理不是一招一式，而是您在路上跟谁说话。"
+      },
+      "photos": [
+        {
+          "img": "/jma/stories/palo-alto-council-chambers-2026-12-07.jpg",
+          "w": 750,
+          "h": 1000,
+          "alt": {
+            "en": "Paul smiling under the City of Palo Alto Council Chambers sign",
+            "zh": "Paul 站在帕洛阿图市议会厅的指示牌下微笑"
+          },
+          "caption": {
+            "en": "Palo Alto City Hall, Council Chambers, evening of 7 December 2026.",
+            "zh": "帕洛阿图市政厅议会厅，2026 年 12 月 7 日傍晚。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "laws",
+      "date": "2026-12-08",
+      "place": {
+        "en": "A WeChat group, from the Bay Area",
+        "zh": "湾区，一个微信群里"
+      },
+      "title": {
+        "en": "Laws are slow; your body is with you now",
+        "zh": "法律要慢慢改，身体却时时跟着你"
+      },
+      "quote": {
+        "en": "Changes in law and the courts are necessary, but they are large and slow; they cannot protect you and your family at any time and place right now. I suggest everyone practise mixed martial arts (MMA): not to enter a UFC fight, but the kind that is fun, brings recovery, gives you a deep understanding and mastery of your own body, and makes you keenly aware of and in control of your surroundings.",
+        "zh": "立法和司法的改变是必要的，但这是宏观和延迟的行动，不能马上在任何时间地点保护您和您的家人。我建议大家练习综合格斗MMA——不是鼓励您参加UFC比赛，而是选择一种让您觉得好玩、带来复康、给您对自己的身体有深度的理解和掌握，也对您周围的环境高度敏锐和掌控的那一种MMA。"
+      },
+      "text": {
+        "en": "Paul wrote this to friends on the morning of 8 December. It is the seed of pillars 1 and 2: the body that stays calm and the map that sees early.",
+        "zh": "这是 12 月 8 日早上 Paul 发给朋友们的话。第一条和第二条就是从这儿长出来的：稳得住的身体，早看得见的地图。"
+      },
+      "lesson": {
+        "en": "Not a cage fight: play, recovery, knowing your body, and reading the room. That is the JMA syllabus in one sentence.",
+        "zh": "不是打擂台：好玩、复康、懂自己的身体、看得清周围。这一句话就是 JMA 的教学大纲。"
+      },
+      "photos": []
+    },
+    {
+      "id": "welcome",
+      "date": "2026-12-08",
+      "place": {
+        "en": "WeChat and X, from the Bay Area",
+        "zh": "湾区，微信和 X 上"
+      },
+      "title": {
+        "en": "A welcome, not only a warning",
+        "zh": "不光是提醒，更是欢迎"
+      },
+      "quote": {
+        "en": "Two weeks ago I went back to my long-missed hometown, Songbaigen village in Enping, Guangdong. Now, back in the San Francisco Bay Area, I personally want to help Jacky Liang's family settle here, and on behalf of my community, Stanford Eden, I welcome you.",
+        "zh": "两个星期前，我回到久违的家乡广东恩平松柏根村。现在，回到三藩市湾区，我个人愿意帮助杰财的家人来这边安居。我也代表我所在的社区 StanfordEden.com 欢迎您的到来。"
+      },
+      "text": {
+        "en": "Paul posted this after news that the US government would grant visas to Jacky Liang's family. Reports describe visas for the family to travel to the US, not permanent residency, which a fact-check found was a false viral claim.",
+        "zh": "Paul 是在美国政府要给梁杰财家人发签证的消息出来后发的这段话。报道说的是让家人能来美国的签证，不是永久居民身份；有事实核查指出“给了绿卡”是网上流传的错误说法。"
+      },
+      "lesson": {
+        "en": "The answer to violence is not only self-defence; it is a household that opens its door. Seek the shalom of the city (Jeremiah 29:7).",
+        "zh": "对付暴力，不光是防身；还要有一家人愿意把门打开。为那城求平安（耶利米书 29:7）。"
+      },
+      "sources": [
+        {
+          "label": "FOX 5 New York: Trump grants family visas",
+          "url": "https://www.fox5ny.com/news/murder-charges-expected-fatal-brooklyn-subway-beating-trump-grants-visas-victims-family"
+        },
+        {
+          "label": "Free Press Journal fact-check: visas, not permanent residency",
+          "url": "https://www.freepressjournal.in/world/fact-check-did-trump-really-grant-permanent-us-residency-to-chinese-chef-liang-jie-cais-wife-son"
+        },
+        {
+          "label": "Stanford Eden",
+          "url": "/eden"
+        }
+      ],
+      "photos": []
+    }
+  ],
+  "hymn": {
+    "title": {
+      "en": "The Hymn of Joy: the theme song of JMA",
+      "zh": "《欢乐颂》：JMA 的主题歌"
+    },
+    "line": {
+      "en": "Two fighters, one song: \"Teach us how to love each other.\" Tap a style and the hymn plays while you read.",
+      "zh": "两个对打的人，唱同一首歌：“求你教我们彼此相爱。”点一种风格，边看边听。"
+    },
+    "credit": {
+      "en": "Words: Henry van Dyke, 1907. Melody: Ludwig van Beethoven, Symphony No. 9, 1824. Both public domain.",
+      "zh": "词：亨利·范戴克，1907 年。曲：贝多芬《第九交响曲》，1824 年。两者都是公有领域。"
+    },
+    "why": {
+      "en": "Most martial arts end with a winner and a loser. JMA aims higher: both sides walk away whole, and, if God allows, as brothers. The hymn says it in one line, \"Thou the Father, Christ our Brother, all who live in love are Thine; teach us how to love each other.\" Paul calls this the high calling of a fighter: Christ \"has made the two one and destroyed the dividing wall of hostility\" (Ephesians 2:14). Joy here is not the high of winning; it is a life that is full (John 10:10), which an enemy can share.",
+      "zh": "一般的武术，打完了总有一个赢的、一个输的。JMA 要的更高：两边都完完整整地走开，如果神许可，还成了弟兄。这首歌一句话就说透了：“你是天父，基督是我们的兄长，凡活在爱里的都属于你；求你教我们彼此相爱。”Paul 说，这是一个练武的人最高的呼召：基督“将两下合而为一，拆毁了中间隔断的墙”（以弗所书 2:14）。这里的欢乐，不是打赢了那一下的痛快，是丰盛的生命（约翰福音 10:10），连对手也能一起有份。"
+    },
+    "verse": {
+      "ref": "Ephesians 2:14-16",
+      "text": {
+        "en": "For he himself is our peace, who has made the two groups one and has destroyed the barrier, the dividing wall of hostility … to reconcile both of them to God through the cross, by which he put to death their hostility.",
+        "zh": "因他使我们和睦，将两下合而为一，拆毁了中间隔断的墙……既在十字架上灭了冤仇，便藉这十字架使两下归为一体，与神和好了。"
+      }
+    },
+    "history": {
+      "en": "Henry van Dyke, an American Presbyterian pastor and poet, wrote the words in 1907 while preaching at Williams College in Massachusetts; he said the Berkshire hills inspired them. They were printed in his poems in 1911, written for Beethoven's melody: the \"Ode to Joy\" from the last movement of his Ninth Symphony (1824), which Edward Hodges adapted as the hymn tune HYMN TO JOY. Verse four's \"morning stars\" are from Job 38:7.",
+      "zh": "美国长老会牧师、诗人亨利·范戴克 1907 年在马萨诸塞州威廉姆斯学院讲道时写下这首词，他说灵感来自伯克希尔的群山。1911 年收进他的诗集，配的就是贝多芬的旋律：《第九交响曲》最后一个乐章的《欢乐颂》（1824 年），后来由爱德华·霍奇斯改编成赞美诗曲调 HYMN TO JOY。第四段里的“晨星”出自约伯记 38:7。"
+    },
+    "music": {
+      "en": "No recording is downloaded: your browser plays the public-domain melody live in each style, so it costs nothing, carries no copyright and works in mainland China. Music starts on your first tap and stops with one tap; the page remembers if you turn it off.",
+      "zh": "这里不下载任何录音：每种风格都是你的浏览器现场演奏这段公有领域的旋律，所以不花钱、没有版权问题，在国内也能听。第一次点页面时音乐响起，再点一下就停；你关掉了，页面会记住。"
+    },
+    "source": "https://en.wikipedia.org/wiki/The_Hymn_of_Joy",
+    "zhNote": {
+      "en": "The 中文 lines are a plain re-telling for the meaning, not a translation for singing.",
+      "zh": "中文是意译，帮助明白意思，不是用来唱的译本。"
+    },
+    "stanzas": [
+      [
+        {
+          "en": "Joyful, joyful, we adore Thee,",
+          "zh": "欢乐，欢乐，我们敬拜你，"
+        },
+        {
+          "en": "God of glory, Lord of love;",
+          "zh": "荣耀的神，慈爱的主；"
+        },
+        {
+          "en": "Hearts unfold like flow'rs before Thee,",
+          "zh": "人心在你面前像花开放，"
+        },
+        {
+          "en": "Op'ning to the sun above.",
+          "zh": "朝着天上的太阳。"
+        },
+        {
+          "en": "Melt the clouds of sin and sadness;",
+          "zh": "化开罪和忧愁的云，"
+        },
+        {
+          "en": "Drive the dark of doubt away;",
+          "zh": "赶走疑惑的黑暗；"
+        },
+        {
+          "en": "Giver of immortal gladness,",
+          "zh": "你赐下永不衰残的欢乐，"
+        },
+        {
+          "en": "Fill us with the light of day!",
+          "zh": "用白昼的光充满我们！"
+        }
+      ],
+      [
+        {
+          "en": "All Thy works with joy surround Thee,",
+          "zh": "你造的万物都欢喜围着你，"
+        },
+        {
+          "en": "Earth and heav'n reflect Thy rays,",
+          "zh": "天和地都映着你的光，"
+        },
+        {
+          "en": "Stars and angels sing around Thee,",
+          "zh": "星辰和天使围着你歌唱，"
+        },
+        {
+          "en": "Center of unbroken praise.",
+          "zh": "你是不停赞美的中心。"
+        },
+        {
+          "en": "Field and forest, vale and mountain,",
+          "zh": "田野树林，山谷高山，"
+        },
+        {
+          "en": "Flow'ry meadow, flashing sea,",
+          "zh": "开满花的草地，闪光的海，"
+        },
+        {
+          "en": "Chanting bird and flowing fountain",
+          "zh": "唱歌的鸟，流淌的泉，"
+        },
+        {
+          "en": "Call us to rejoice in Thee.",
+          "zh": "都叫我们因你欢喜。"
+        }
+      ],
+      [
+        {
+          "en": "Thou art giving and forgiving,",
+          "zh": "你一直在给，也一直在饶恕，"
+        },
+        {
+          "en": "Ever blessing, ever blest,",
+          "zh": "永远赐福，永远当受称颂；"
+        },
+        {
+          "en": "Well-spring of the joy of living,",
+          "zh": "你是活着的欢乐的泉源，"
+        },
+        {
+          "en": "Ocean-depth of happy rest!",
+          "zh": "是安息，深如大洋！"
+        },
+        {
+          "en": "Thou the Father, Christ our Brother,",
+          "zh": "你是天父，基督是我们的兄长，"
+        },
+        {
+          "en": "All who live in love are Thine;",
+          "zh": "凡活在爱里的都属于你；"
+        },
+        {
+          "en": "Teach us how to love each other,",
+          "zh": "求你教我们彼此相爱，"
+        },
+        {
+          "en": "Lift us to the joy divine.",
+          "zh": "把我们举进神圣的欢乐。"
+        }
+      ],
+      [
+        {
+          "en": "Mortals, join the mighty chorus",
+          "zh": "世人哪，一起加入这大合唱，"
+        },
+        {
+          "en": "Which the morning stars began;",
+          "zh": "那是晨星最先唱起的歌；"
+        },
+        {
+          "en": "Father-love is reigning o'er us,",
+          "zh": "父的爱在我们头上掌权，"
+        },
+        {
+          "en": "Brother-love binds man to man.",
+          "zh": "弟兄的爱把人和人连在一起。"
+        },
+        {
+          "en": "Ever singing, march we onward,",
+          "zh": "我们一边唱，一边往前走，"
+        },
+        {
+          "en": "Victors in the midst of strife;",
+          "zh": "在争战当中做得胜的人；"
+        },
+        {
+          "en": "Joyful music lifts us sunward",
+          "zh": "欢乐的音乐把我们举向太阳，"
+        },
+        {
+          "en": "In the triumph song of life.",
+          "zh": "唱着生命凯旋的歌。"
+        }
+      ]
+    ],
+    "tune": [
+      [
+        64,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        64,
+        1.5
+      ],
+      [
+        62,
+        0.5
+      ],
+      [
+        62,
+        2
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1.5
+      ],
+      [
+        60,
+        0.5
+      ],
+      [
+        60,
+        2
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        0.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        0.5
+      ],
+      [
+        65,
+        0.5
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        67,
+        1
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        60,
+        1
+      ],
+      [
+        62,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        62,
+        1.5
+      ],
+      [
+        60,
+        0.5
+      ],
+      [
+        60,
+        2
+      ]
+    ],
+    "chords": [
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "C"
+    ],
+    "styles": [
+      {
+        "id": "original",
+        "name": {
+          "en": "Original hymn",
+          "zh": "原版赞美诗"
+        },
+        "who": {
+          "en": "choirs, organs and classical ears",
+          "zh": "教会诗班、管风琴、爱听古典的人"
+        },
+        "audio": "/jma/joy/original.mp3"
+      },
+      {
+        "id": "rock",
+        "name": {
+          "en": "Rock & roll",
+          "zh": "摇滚"
+        },
+        "who": {
+          "en": "teenagers and garage bands",
+          "zh": "年轻人、车库乐队"
+        },
+        "audio": "/jma/joy/rock.mp3"
+      },
+      {
+        "id": "country",
+        "name": {
+          "en": "Country",
+          "zh": "乡村"
+        },
+        "who": {
+          "en": "road trips and small towns",
+          "zh": "公路旅行、小镇"
+        },
+        "audio": "/jma/joy/country.mp3"
+      },
+      {
+        "id": "bluegrass",
+        "name": {
+          "en": "Bluegrass",
+          "zh": "蓝草"
+        },
+        "who": {
+          "en": "banjo porches in the Appalachian hills",
+          "zh": "阿巴拉契亚山区门廊上的班卓琴"
+        },
+        "audio": "/jma/joy/bluegrass.mp3"
+      },
+      {
+        "id": "campusfolk",
+        "name": {
+          "en": "Campus folk",
+          "zh": "校园民谣"
+        },
+        "who": {
+          "en": "a guitar under the dorm window, the 80s and 90s",
+          "zh": "宿舍楼下一把吉他，八九十年代"
+        },
+        "audio": "/jma/joy/campusfolk.mp3"
+      },
+      {
+        "id": "gospel",
+        "name": {
+          "en": "Gospel",
+          "zh": "福音灵歌"
+        },
+        "who": {
+          "en": "Black church, soul and hand claps",
+          "zh": "黑人教会、灵魂乐、拍手"
+        },
+        "audio": "/jma/joy/gospel.mp3"
+      },
+      {
+        "id": "swing",
+        "name": {
+          "en": "Jazz swing",
+          "zh": "爵士摇摆"
+        },
+        "who": {
+          "en": "jazz clubs and walking bass",
+          "zh": "爵士酒吧、行走低音"
+        },
+        "audio": "/jma/joy/swing.mp3"
+      },
+      {
+        "id": "lofi",
+        "name": {
+          "en": "Lo-fi",
+          "zh": "Lo-fi 学习"
+        },
+        "who": {
+          "en": "students who study to music",
+          "zh": "边听边学习的学生"
+        },
+        "audio": "/jma/joy/lofi.mp3"
+      },
+      {
+        "id": "reggae",
+        "name": {
+          "en": "Reggae",
+          "zh": "雷鬼"
+        },
+        "who": {
+          "en": "island beats on the off-beat",
+          "zh": "海岛节奏，重音在反拍"
+        },
+        "audio": "/jma/joy/reggae.mp3"
+      },
+      {
+        "id": "edm",
+        "name": {
+          "en": "Electronic dance",
+          "zh": "电子舞曲"
+        },
+        "who": {
+          "en": "dance floors, four on the floor",
+          "zh": "舞池，四拍底鼓"
+        },
+        "audio": "/jma/joy/edm.mp3"
+      },
+      {
+        "id": "guzheng",
+        "name": {
+          "en": "Guzheng (国风)",
+          "zh": "国风古筝"
+        },
+        "who": {
+          "en": "国风 fans: plucked strings and slides",
+          "zh": "国风爱好者：拨弦和滑音"
+        },
+        "audio": "/jma/joy/guzheng.mp3"
+      },
+      {
+        "id": "musicbox",
+        "name": {
+          "en": "Music box lullaby",
+          "zh": "八音盒摇篮曲"
+        },
+        "who": {
+          "en": "children at bedtime",
+          "zh": "睡前的孩子"
+        },
+        "audio": "/jma/joy/musicbox.mp3"
+      },
+      {
+        "id": "march",
+        "name": {
+          "en": "Brass march",
+          "zh": "铜管进行曲"
+        },
+        "who": {
+          "en": "marching bands and parades",
+          "zh": "军乐队、游行"
+        },
+        "audio": "/jma/joy/march.mp3"
+      }
+    ],
+    "recorded": {
+      "engine": {
+        "en": "Recordings: made by our own Song of Songs engine (ACE-Step 1.5 Cover, MIT), melody kept.",
+        "zh": "录音：由我们自己的 Song of Songs 引擎制作（ACE-Step 1.5 翻唱任务，MIT 许可），旋律不变。"
+      },
+      "bpm": 100,
+      "beats": 64,
+      "at": "2026-12-09"
+    }
+  },
+  "license": {
+    "id": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": {
+      "en": "The JMA curriculum: this page's text, the drills and the drill page. Photos and videos keep their own credits.",
+      "zh": "JMA 的教学内容：本页文字、练习和练习页。照片和视频按各自的署名。"
+    }
+  },
+  "freedom": {
+    "title": {
+      "en": "Open source, freedom first: three changes it makes in you",
+      "zh": "开源，自由优先：它在你身上带来的三个改变"
+    },
+    "shifts": [
+      {
+        "id": "creator",
+        "from": {
+          "en": "Consumer",
+          "zh": "光会消费"
+        },
+        "to": {
+          "en": "Creator",
+          "zh": "创造者"
+        },
+        "how": {
+          "en": "You don't just watch the drills; you remix them, film your own and teach one person. Everything is open to copy and change.",
+          "zh": "不光是看练习：你可以改它、拍你自己的版本、再教一个人。所有内容都开放，可以拷、可以改。"
+        }
+      },
+      {
+        "id": "thinker",
+        "from": {
+          "en": "Brainwashed victim",
+          "zh": "被洗脑的受害者"
+        },
+        "to": {
+          "en": "Thinking victor",
+          "zh": "会思考的得胜者"
+        },
+        "how": {
+          "en": "No secret art and no guru: every claim here shows its source, every move its first principle. Test it yourself, keep what is true.",
+          "zh": "没有秘传，没有大师：这里每个说法都给出处，每个动作都讲第一原理。你自己去试，留下真的。"
+        }
+      },
+      {
+        "id": "flexible",
+        "from": {
+          "en": "Wimpy and sloppy",
+          "zh": "软塌塌、松垮垮"
+        },
+        "to": {
+          "en": "Strong yet flexible",
+          "zh": "又强又柔"
+        },
+        "how": {
+          "en": "Shake, bounce, rotate, oscillate (the SBRO videos above): a few minutes a day for a body that is springy, not stiff.",
+          "zh": "抖、弹、转、荡（上面的 SBRO 视频）：每天几分钟，练出有弹性、不僵硬的身体。"
+        }
+      }
+    ]
+  },
+  "practice": {
+    "talk": 2,
+    "title": {
+      "en": "Practice now: four one-minute videos",
+      "zh": "现在就练：四段一分钟视频"
+    },
+    "line": {
+      "en": "Start with your body. Pick one short, stand up and copy it for a minute; the next level explains why it works.",
+      "zh": "先从身体开始。挑一段短视频，站起来跟着练一分钟；为什么管用，下一层再讲。"
+    },
+    "all": {
+      "en": "All talks and shorts",
+      "zh": "全部讲座和短视频"
+    }
+  },
+  "demo": {
+    "title": {
+      "en": "Try it first: the 20-second insult test",
+      "zh": "先试一下：20 秒挨骂测试"
+    },
+    "line": {
+      "en": "Press the button, get insulted (gently), then pick how you answer. Watch what happens next.",
+      "zh": "点按钮，挨一句（不疼的）骂，再选你怎么回。看看接下来会发生什么。"
+    },
+    "insult": {
+      "en": "Insult me",
+      "zh": "骂我一句"
+    },
+    "again": {
+      "en": "Another one",
+      "zh": "再来一句"
+    },
+    "insults": [
+      {
+        "en": "You parallel park like a shopping cart in a windstorm.",
+        "zh": "你侧方停车，跟大风里的购物车似的。"
+      },
+      {
+        "en": "Your Wi-Fi password is definitely 'password123'.",
+        "zh": "你家 Wi-Fi 密码，八成是 123456。"
+      },
+      {
+        "en": "Your houseplants are plastic and they still look disappointed.",
+        "zh": "你家的花是塑料的，看着都还挺失望。"
+      },
+      {
+        "en": "You clap when the plane lands.",
+        "zh": "飞机落地你还带头鼓掌。"
+      },
+      {
+        "en": "You reply-all to say 'thanks'.",
+        "zh": "你在全员邮件里回复“收到，谢谢”。"
+      },
+      {
+        "en": "You stop the microwave at 0:01 so it won't beep, and feel like a hacker.",
+        "zh": "微波炉还剩一秒你就开门，就为了不让它“叮”，还觉得自己是个黑客。"
+      },
+      {
+        "en": "You still have 2,417 unread emails and call it a system.",
+        "zh": "你邮箱里 2417 封未读，还管这叫“我的系统”。"
+      },
+      {
+        "en": "You put ketchup on rice. On purpose.",
+        "zh": "你往米饭上挤番茄酱。还是故意的。"
+      }
+    ],
+    "snap": {
+      "label": {
+        "en": "🔥 Snap back",
+        "zh": "🔥 怼回去"
+      },
+      "steps": [
+        {
+          "en": "You: \"Oh yeah? At least I don't…\" (you have no ending)",
+          "zh": "你：“你还好意思说我？你自己……”（后半句没想好）"
+        },
+        {
+          "en": "Them: louder. A stranger starts filming.",
+          "zh": "对方：嗓门更大了。旁边有人掏出了手机。"
+        },
+        {
+          "en": "You: louder. Now you're arguing about something from 2019.",
+          "zh": "你：嗓门也更大了。现在吵的是 2019 年的事。"
+        },
+        {
+          "en": "Ten minutes later: two red faces, zero winners, one viral video starring you.",
+          "zh": "十分钟后：两张红脸，零个赢家，外加一条你主演的热门视频。"
+        }
+      ],
+      "result": {
+        "en": "That's the escalation loop: each reply makes the next one louder.",
+        "zh": "这就是“升级回路”：每回一句，下一句就更大声。"
+      }
+    },
+    "calm": {
+      "label": {
+        "en": "😮‍💨 Exhale, name it, answer",
+        "zh": "😮‍💨 呼口气，说出情绪，再回话"
+      },
+      "steps": [
+        {
+          "en": "You breathe out slowly. One second. (They expected a fight; nothing comes.)",
+          "zh": "你慢慢呼一口气。一秒钟。（对方等着你开火，结果没来。）"
+        },
+        {
+          "en": "You: \"Sounds like a rough day. You okay?\"",
+          "zh": "你：“听起来今天挺不顺的，你还好吗？”"
+        },
+        {
+          "en": "Them: \"…Yeah, actually. My car got towed. Sorry, that wasn't about you.\"",
+          "zh": "对方：“……嗯，其实我车刚被拖走了。不好意思，不是冲你。”"
+        },
+        {
+          "en": "Ten minutes later: one conversation, zero bruises, and maybe a ride home you didn't plan.",
+          "zh": "十分钟后：一段聊天，零个淤青，说不定还顺路送了人家一程。"
+        }
+      ],
+      "result": {
+        "en": "That's the reconciliation loop: one second of space, and the fight has nothing to burn.",
+        "zh": "这就是“和好回路”：给一秒钟的空当，架就没东西可烧了。"
+      }
+    },
+    "score": {
+      "en": "Your tally",
+      "zh": "你的记录"
+    },
+    "today": {
+      "en": "Now do it once for real today. That one second is the whole art.",
+      "zh": "今天在真生活里做一次。那一秒钟，就是这门武术的全部。"
+    }
+  },
+  "milestones": {
+    "title": {
+      "en": "JMA × AIW: one question, from a sliding block to a human body",
+      "zh": "JMA × AIW：同一个问题，从一块木头问到一个人"
+    },
+    "line": {
+      "en": "AIW's lab asks \"if I push here, what happens next?\" about a block on a table. JMA asks it about a person. Same world model, a second body, on the same 12-week clock.",
+      "zh": "AIW 的实验问的是：“我从这儿推，接下来会怎样？”对象是桌上的一块木头。JMA 拿同一个问题去问一个人。同一个世界模型，换一个身体，走同一个十二周的钟。"
+    },
+    "first": {
+      "en": "Every move is a bet on where a centre of mass goes next: keep yours over its base, and get there before theirs does. Predict, then act: that is a world model.",
+      "zh": "每个动作都是在赌一个重心下一刻去哪儿：自己的稳在脚上，对方的还没到，你先到。先预测，再出手：这就是世界模型。"
+    },
+    "aiw": "https://futuremake.io/aiw",
+    "aiwLabel": {
+      "en": "Open the AIW 12-week sprint",
+      "zh": "打开 AIW 十二周冲刺"
+    },
+    "tap": {
+      "en": "Tap a principle: the sports that share it light up. 14 sports, 6 principles, 1 first principle.",
+      "zh": "点一条原理，用到它的运动就亮起来。14 门运动，6 条原理，1 个第一原理。"
+    },
+    "principles": [
+      {
+        "id": "centre",
+        "name": {
+          "en": "Centre",
+          "zh": "重心"
+        },
+        "text": {
+          "en": "Keep your centre over your base; move theirs off its own.",
+          "zh": "自己的重心压在脚上，把对方的从脚上挪开。"
+        },
+        "everyday": {
+          "en": "Staying on your feet when the bus brakes.",
+          "zh": "公交车急刹，你还站得住。"
+        }
+      },
+      {
+        "id": "ground",
+        "name": {
+          "en": "Ground",
+          "zh": "借地"
+        },
+        "text": {
+          "en": "Push the floor and the floor pushes you: power starts at the feet.",
+          "zh": "推地，地就推你：劲从脚底起。"
+        },
+        "everyday": {
+          "en": "Pushing a stuck car out of the snow.",
+          "zh": "雪地里推一辆陷住的车。"
+        }
+      },
+      {
+        "id": "chain",
+        "name": {
+          "en": "Chain",
+          "zh": "节节贯穿"
+        },
+        "text": {
+          "en": "Hip → torso → shoulder → hand, each link adding speed like a whip.",
+          "zh": "胯带腰、腰带肩、肩带手，一节一节加速，像甩鞭子。"
+        },
+        "everyday": {
+          "en": "Throwing a ball with your whole body.",
+          "zh": "用全身扔一个球。"
+        }
+      },
+      {
+        "id": "wave",
+        "name": {
+          "en": "Wave",
+          "zh": "波与呼吸"
+        },
+        "text": {
+          "en": "Rhythm, bounce and breath store energy; a slow exhale keeps you calm.",
+          "zh": "节奏、弹性和呼吸能存劲；慢慢呼一口气，人就稳了。"
+        },
+        "everyday": {
+          "en": "Counting to ten before you answer that email.",
+          "zh": "回那封邮件之前，先数到十。"
+        }
+      },
+      {
+        "id": "timing",
+        "name": {
+          "en": "Timing",
+          "zh": "时机"
+        },
+        "text": {
+          "en": "Read the eyes, shoulders and hips, and be one step early.",
+          "zh": "看眼睛、肩膀和胯，早对方一步。"
+        },
+        "everyday": {
+          "en": "Stepping back before a friend sneezes.",
+          "zh": "朋友要打喷嚏，你先退一步。"
+        }
+      },
+      {
+        "id": "yield",
+        "name": {
+          "en": "Yield",
+          "zh": "顺势"
+        },
+        "text": {
+          "en": "Add to their force instead of stopping it; let angles do the work.",
+          "zh": "顺着对方的劲加一把，不去硬顶；让角度替你干活。"
+        },
+        "everyday": {
+          "en": "A revolving door carries you when you push it.",
+          "zh": "旋转门，你一推，它就把你转进去。"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "id": "mma",
+        "name": {
+          "en": "MMA",
+          "zh": "综合格斗"
+        },
+        "uses": [
+          "timing",
+          "centre",
+          "chain",
+          "yield",
+          "ground"
+        ]
+      },
+      {
+        "id": "climbing",
+        "name": {
+          "en": "Rock climbing",
+          "zh": "攀岩"
+        },
+        "uses": [
+          "ground",
+          "centre",
+          "yield",
+          "wave"
+        ]
+      },
+      {
+        "id": "taichi",
+        "name": {
+          "en": "Tai chi",
+          "zh": "太极"
+        },
+        "uses": [
+          "yield",
+          "centre",
+          "wave",
+          "ground"
+        ]
+      },
+      {
+        "id": "wingchun",
+        "name": {
+          "en": "Wing Chun",
+          "zh": "咏春"
+        },
+        "uses": [
+          "timing",
+          "yield",
+          "chain",
+          "centre"
+        ]
+      },
+      {
+        "id": "boxing",
+        "name": {
+          "en": "Boxing",
+          "zh": "拳击"
+        },
+        "uses": [
+          "chain",
+          "timing",
+          "wave",
+          "ground"
+        ]
+      },
+      {
+        "id": "wrestling",
+        "name": {
+          "en": "Wrestling",
+          "zh": "摔跤"
+        },
+        "uses": [
+          "centre",
+          "yield",
+          "ground",
+          "timing"
+        ]
+      },
+      {
+        "id": "bjj",
+        "name": {
+          "en": "Brazilian jiu-jitsu",
+          "zh": "巴西柔术"
+        },
+        "uses": [
+          "yield",
+          "centre",
+          "wave",
+          "timing"
+        ]
+      },
+      {
+        "id": "taekwondo",
+        "name": {
+          "en": "Taekwondo",
+          "zh": "跆拳道"
+        },
+        "uses": [
+          "chain",
+          "timing",
+          "wave",
+          "centre"
+        ]
+      },
+      {
+        "id": "parkour",
+        "name": {
+          "en": "Free running",
+          "zh": "跑酷"
+        },
+        "uses": [
+          "ground",
+          "centre",
+          "wave",
+          "timing"
+        ]
+      },
+      {
+        "id": "capoeira",
+        "name": {
+          "en": "Capoeira (Brazilian war dance)",
+          "zh": "卡波耶拉（巴西战舞）"
+        },
+        "uses": [
+          "wave",
+          "timing",
+          "yield",
+          "centre"
+        ]
+      },
+      {
+        "id": "breaking",
+        "name": {
+          "en": "Breakdancing",
+          "zh": "霹雳舞"
+        },
+        "uses": [
+          "wave",
+          "centre",
+          "chain",
+          "ground"
+        ]
+      },
+      {
+        "id": "soccer",
+        "name": {
+          "en": "Soccer",
+          "zh": "足球"
+        },
+        "uses": [
+          "timing",
+          "centre",
+          "chain",
+          "wave"
+        ]
+      },
+      {
+        "id": "football",
+        "name": {
+          "en": "American football",
+          "zh": "美式橄榄球"
+        },
+        "uses": [
+          "ground",
+          "yield",
+          "centre",
+          "chain"
+        ]
+      },
+      {
+        "id": "swimming",
+        "name": {
+          "en": "Swimming",
+          "zh": "游泳"
+        },
+        "uses": [
+          "wave",
+          "chain",
+          "yield",
+          "centre"
+        ]
+      }
+    ],
+    "list": [
+      {
+        "id": "m1",
+        "weeks": [
+          2,
+          4
+        ],
+        "by": "2026-12-28",
+        "name": {
+          "en": "Compress",
+          "zh": "压缩"
+        },
+        "glance": {
+          "en": "Take 14 sports apart into 6 shared principles and 1 first principle.",
+          "zh": "把 14 门运动拆成 6 条共通原理、1 个第一原理。"
+        },
+        "done": {
+          "en": "2 coaches have checked the matrix, and each of the 6 principles has a one-minute drill video.",
+          "zh": "两位教练审过矩阵；6 条原理各有一段一分钟的练习视频。"
+        },
+        "now": {
+          "en": "Draft v0 is below (written 2026-12-09). No coach has checked it yet, and no drill is filmed.",
+          "zh": "草稿 v0 就在下面（2026-12-09 写成）。还没有教练审，也还没拍。"
+        }
+      },
+      {
+        "id": "m2",
+        "weeks": [
+          5,
+          9
+        ],
+        "by": "2027-02-01",
+        "name": {
+          "en": "Record and train",
+          "zh": "记录与训练"
+        },
+        "glance": {
+          "en": "Record consented practice and train world model v0: where does the centre go in the next second?",
+          "zh": "在知情同意下记录练习，训练世界模型 v0：下一秒重心会去哪儿？"
+        },
+        "done": {
+          "en": "30 consented sessions, and v0 predicts the next second of the centre-of-mass path at least 20% better than \"keeps moving the same way\" on sessions it never saw.",
+          "zh": "30 次知情同意的记录；在没见过的记录上，v0 预测下一秒重心轨迹，误差比“照原样继续走”小至少 20%。"
+        },
+        "now": {
+          "en": "0 sessions. Paul records his own first.",
+          "zh": "0 次。Paul 先录自己。"
+        }
+      },
+      {
+        "id": "m3",
+        "weeks": [
+          10,
+          12
+        ],
+        "by": "2027-02-22",
+        "name": {
+          "en": "Carry it across",
+          "zh": "迁移"
+        },
+        "glance": {
+          "en": "Hold one sport out and see if the principles carry the model there with little data.",
+          "zh": "留一门运动不训练，看这些原理能不能用很少的数据把模型带过去。"
+        },
+        "done": {
+          "en": "With swimming held out, pretraining on the principles cuts its error after 5 sessions by at least 15%, and the JMA lesson ships with the AIW class in week 12.",
+          "zh": "游泳不参与训练：用原理预训练后，只给 5 次记录，误差至少降低 15%；JMA 的课和 AIW 的课在第 12 周一起发布。"
+        },
+        "now": {
+          "en": "Not started.",
+          "zh": "还没开始。"
+        }
+      }
+    ],
+    "data": {
+      "title": {
+        "en": "What one recorded session holds",
+        "zh": "一次记录里有什么"
+      },
+      "fields": [
+        {
+          "id": "movement",
+          "name": {
+            "en": "Movement",
+            "zh": "动作"
+          },
+          "why": {
+            "en": "Phone video turned into 33 body points per frame, plus the sport, the partner and what happened.",
+            "zh": "手机视频转成每帧 33 个身体点，再加上哪门运动、跟谁练、结果如何。"
+          },
+          "tier": "open-with-consent"
+        },
+        {
+          "id": "body",
+          "name": {
+            "en": "Body",
+            "zh": "身体"
+          },
+          "why": {
+            "en": "Heart rate and breath from a watch and the audio: they show the moment calm breaks.",
+            "zh": "手表的心率加上声音里的呼吸：看出平静在哪一刻破了。"
+          },
+          "tier": "private"
+        },
+        {
+          "id": "prediction",
+          "name": {
+            "en": "Prediction",
+            "zh": "预测"
+          },
+          "why": {
+            "en": "Written before you practise, with a probability, then scored after: the same habit as the AIW journal.",
+            "zh": "练之前写下，带一个把握，练完打分：和 AIW 日志是同一个习惯。"
+          },
+          "tier": "private"
+        },
+        {
+          "id": "feeling",
+          "name": {
+            "en": "Feeling",
+            "zh": "感受"
+          },
+          "why": {
+            "en": "A 1–5 rating and one word, before and after.",
+            "zh": "练前练后，各打一个 1 到 5 的分，再写一个词。"
+          },
+          "tier": "private"
+        },
+        {
+          "id": "meaning",
+          "name": {
+            "en": "Meaning",
+            "zh": "意义"
+          },
+          "why": {
+            "en": "Optional: what it taught you, a verse that came to mind. It stays on your device.",
+            "zh": "可选：这次学到了什么，想起哪节经文。只留在你自己的设备上。"
+          },
+          "tier": "device-only"
+        }
+      ],
+      "rules": [
+        {
+          "en": "Opt in field by field, and delete any session at any time.",
+          "zh": "每一栏单独同意，任何一次记录随时能删。"
+        },
+        {
+          "en": "Under 18: a guardian signs, and no video or audio is ever published.",
+          "zh": "未满 18 岁：监护人签字，视频和声音一律不公开。"
+        },
+        {
+          "en": "Only body points are ever open data: no face, no voice, and only with consent.",
+          "zh": "能开放的只有身体点：没有脸，没有声音，而且要本人同意。"
+        }
+      ]
+    },
+    "tripwires": [
+      {
+        "en": "Fewer than 10 sessions by 2027-01-12 (AIW week 7): M2 becomes Paul's solo sessions with a smaller target.",
+        "zh": "到 2027-01-12（AIW 第 7 周）还不到 10 次记录：M2 改成只用 Paul 自己的，目标也调小。"
+      },
+      {
+        "en": "v0 cannot beat the baseline by 2027-01-26 (week 9): ask a yes/no question instead (does balance break within one second?).",
+        "zh": "到 2027-01-26（第 9 周）v0 还赢不了基线：改问是非题（一秒内平衡会不会破？）。"
+      },
+      {
+        "en": "A coach rates a drill unsafe: it comes off the page that day.",
+        "zh": "教练认为哪个练习不安全：当天撤下。"
+      }
+    ]
+  }
+}

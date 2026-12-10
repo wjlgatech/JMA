@@ -1,0 +1,18 @@
+# AGENTS.md — JMA
+
+**Rule 1: `data/jma.json` is JMA's only source of truth.** Every other copy (agentic-portfolio `content/jma/jma.json`)
+is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change JMA here first, then sync.
+
+| Path | What |
+|---|---|
+| `data/jma.json` | Everything JMA says. Every visible string is `{en, zh}`; English is the truth, 中文 a Beijing-style retelling. Shape documented in agentic-portfolio AGENTS.md (the JMA row). |
+| `data/references.json` | Related repos/pages → README `## References` (generated; `make refs`). |
+| `scripts/check.mjs` | The gate (`make check`): bilingual, name rules, memorial rule, 3×3 moves, CC BY-SA, milestone order, 988; `--selftest`; `--write`. |
+| `GOAL.md` · `docs/DECISIONS.md` · `docs/STATUS.md` | The 10X contract, the decision log, and where to resume. |
+
+Hard rules:
+- Name: JMA = Joyful Martial Arts = 欢乐武学; song 《欢乐颂》. Never JLM, 喜乐武术, 快乐武术, 快乐武学, "a free martial art".
+- Jacky Jiecai Liang (梁杰财) is named only in `memorial`, never in title/name/plain, and nothing is sold in his name.
+- Milestones change in two places together: here (`milestones`) and AIW `data/weeks.yml` `tracks:` (with its zh twin).
+- No private data: no names of private people, no family contact details, no session recordings without consent.
+- Branch → PR; never push to main. Doc-sync: a feature change ships with CHANGELOG + README + this file.
