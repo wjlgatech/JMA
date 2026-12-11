@@ -1562,8 +1562,8 @@
       "zh": "《欢乐颂》：JMA 的主题歌"
     },
     "line": {
-      "en": "Two fighters, one song: \"Teach us how to love each other.\" Tap a style and the hymn plays while you read.",
-      "zh": "两个对打的人，唱同一首歌：“求你教我们彼此相爱。”点一种风格，边看边听。"
+      "en": "Two fighters, one song: \"Teach us how to love each other.\" Tap play and the hymn plays while you read.",
+      "zh": "两个对打的人，唱同一首歌：“求你教我们彼此相爱。”点一下播放，边看边听。"
     },
     "credit": {
       "en": "Words: Henry van Dyke, 1907. Melody: Ludwig van Beethoven, Symphony No. 9, 1824. Both public domain.",
@@ -2026,7 +2026,6 @@
           "en": "choirs, organs and classical ears",
           "zh": "教会诗班、管风琴、爱听古典的人"
         },
-        "audio": "/jma/joy/original.mp3",
         "recording": {
           "audio": "/jma/joy/original-usaf-1993.mp3",
           "full": true,
@@ -2055,161 +2054,8 @@
           },
           "source_sha256_note": "sha256 of the Commons source file; the served copy is re-encoded (96 kbps, tags stripped) to load on a phone."
         }
-      },
-      {
-        "id": "rock",
-        "name": {
-          "en": "Rock & roll",
-          "zh": "摇滚"
-        },
-        "who": {
-          "en": "teenagers and garage bands",
-          "zh": "年轻人、车库乐队"
-        },
-        "audio": "/jma/joy/rock.mp3"
-      },
-      {
-        "id": "country",
-        "name": {
-          "en": "Country",
-          "zh": "乡村"
-        },
-        "who": {
-          "en": "road trips and small towns",
-          "zh": "公路旅行、小镇"
-        },
-        "audio": "/jma/joy/country.mp3"
-      },
-      {
-        "id": "bluegrass",
-        "name": {
-          "en": "Bluegrass",
-          "zh": "蓝草"
-        },
-        "who": {
-          "en": "banjo porches in the Appalachian hills",
-          "zh": "阿巴拉契亚山区门廊上的班卓琴"
-        },
-        "audio": "/jma/joy/bluegrass.mp3"
-      },
-      {
-        "id": "campusfolk",
-        "name": {
-          "en": "Campus folk",
-          "zh": "校园民谣"
-        },
-        "who": {
-          "en": "a guitar under the dorm window, the 80s and 90s",
-          "zh": "宿舍楼下一把吉他，八九十年代"
-        },
-        "audio": "/jma/joy/campusfolk.mp3"
-      },
-      {
-        "id": "gospel",
-        "name": {
-          "en": "Gospel",
-          "zh": "福音灵歌"
-        },
-        "who": {
-          "en": "Black church, soul and hand claps",
-          "zh": "黑人教会、灵魂乐、拍手"
-        },
-        "audio": "/jma/joy/gospel.mp3"
-      },
-      {
-        "id": "swing",
-        "name": {
-          "en": "Jazz swing",
-          "zh": "爵士摇摆"
-        },
-        "who": {
-          "en": "jazz clubs and walking bass",
-          "zh": "爵士酒吧、行走低音"
-        },
-        "audio": "/jma/joy/swing.mp3"
-      },
-      {
-        "id": "lofi",
-        "name": {
-          "en": "Lo-fi",
-          "zh": "Lo-fi 学习"
-        },
-        "who": {
-          "en": "students who study to music",
-          "zh": "边听边学习的学生"
-        },
-        "audio": "/jma/joy/lofi.mp3"
-      },
-      {
-        "id": "reggae",
-        "name": {
-          "en": "Reggae",
-          "zh": "雷鬼"
-        },
-        "who": {
-          "en": "island beats on the off-beat",
-          "zh": "海岛节奏，重音在反拍"
-        },
-        "audio": "/jma/joy/reggae.mp3"
-      },
-      {
-        "id": "edm",
-        "name": {
-          "en": "Electronic dance",
-          "zh": "电子舞曲"
-        },
-        "who": {
-          "en": "dance floors, four on the floor",
-          "zh": "舞池，四拍底鼓"
-        },
-        "audio": "/jma/joy/edm.mp3"
-      },
-      {
-        "id": "guzheng",
-        "name": {
-          "en": "Guzheng (国风)",
-          "zh": "国风古筝"
-        },
-        "who": {
-          "en": "国风 fans: plucked strings and slides",
-          "zh": "国风爱好者：拨弦和滑音"
-        },
-        "audio": "/jma/joy/guzheng.mp3"
-      },
-      {
-        "id": "musicbox",
-        "name": {
-          "en": "Music box lullaby",
-          "zh": "八音盒摇篮曲"
-        },
-        "who": {
-          "en": "children at bedtime",
-          "zh": "睡前的孩子"
-        },
-        "audio": "/jma/joy/musicbox.mp3"
-      },
-      {
-        "id": "march",
-        "name": {
-          "en": "Brass march",
-          "zh": "铜管进行曲"
-        },
-        "who": {
-          "en": "marching bands and parades",
-          "zh": "军乐队、游行"
-        },
-        "audio": "/jma/joy/march.mp3"
       }
-    ],
-    "recorded": {
-      "engine": {
-        "en": "Recordings: made by our own Song of Songs engine (ACE-Step 1.5 Cover, MIT), melody kept.",
-        "zh": "录音：由我们自己的 Song of Songs 引擎制作（ACE-Step 1.5 翻唱任务，MIT 许可），旋律不变。"
-      },
-      "bpm": 100,
-      "beats": 64,
-      "at": "2026-12-09"
-    }
+    ]
   },
   "license": {
     "id": "CC BY-SA 4.0",
@@ -2289,8 +2135,8 @@
   },
   "demo": {
     "title": {
-      "en": "Try it first: the 20-second insult test",
-      "zh": "先试一下：20 秒挨骂测试"
+      "en": "Try it: the 20-second insult test",
+      "zh": "试一下：20 秒挨骂测试"
     },
     "line": {
       "en": "Press the button, get insulted (gently), then pick how you answer. Watch what happens next.",

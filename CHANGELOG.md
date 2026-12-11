@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- hymn: only the Original (USAF Band of the Rockies, 1993) remains. Paul (2026-12-10): "fewer is better", the 12 engine-made styles sounded much worse. They passed the melody check (84-100% of beats) but that check measures the tune, not the sound; a style now returns only after Paul has listened and approved it. Demo retitled "Try it:" because it now follows the What / Why / Today glance.
+
 - References: AIW now points at github.com/wjlgatech/AIW (renamed from all-in-worldmodel, 2026-12-10).
 
 - Repo born (2026-12-10): `data/jma.json` moved here from agentic-portfolio `content/jma/jma.json` as JMA's only source of
