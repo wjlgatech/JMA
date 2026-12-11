@@ -2,6 +2,9 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-11
+- Chinese name is now **歡樂武道**, always in Traditional characters (Paul: it sounds like 欢乐舞蹈, a joyful dance); was 欢乐武学. Song stays 《欢乐颂》.
+
 ## [Unreleased]
 
 - hymn: only the Original (USAF Band of the Rockies, 1993) remains. Paul (2026-12-10): "fewer is better", the 12 engine-made styles sounded much worse. They passed the melody check (84-100% of beats) but that check measures the tune, not the sound; a style now returns only after Paul has listened and approved it. Demo retitled "Try it:" because it now follows the What / Why / Today glance.

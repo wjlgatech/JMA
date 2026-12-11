@@ -1,4 +1,4 @@
-# GOAL — JMA (Joyful Martial Arts · 欢乐武学)
+# GOAL — JMA (Joyful Martial Arts · 歡樂武道)
 
 ## Verbatim intent
 Paul, 2026-12-10: "move the context to an independent repo & project folder github.com/wjlgatech/JMA (as only source of
