@@ -1,4 +1,4 @@
-# JMA · Joyful Martial Arts · 欢乐武学
+# JMA · Joyful Martial Arts · 歡樂武道
 
 **Live:** https://futuremake.io/jma · today's 3-minute drill: https://futuremake.io/jma-drill
 
@@ -43,7 +43,7 @@ flowchart LR
   2. *Binah*, a clear map inside and out: leaving 离场 · hiding 躲藏 · striking 袭击 (last resort, proportionate)
   3. *Chokhmah*, the skill to turn the world around: enemy into friend 化敌为友 · danger into opportunity 转危为机 · peril into safety 化险为夷
 - **Theme song:** the Hymn of Joy 《欢乐颂》 (Henry van Dyke 1907, to Beethoven's 1824 melody). The Chinese name
-  欢乐武学 shares its 欢乐 on purpose.
+  歡樂武道 (always in Traditional characters) shares its 歡樂 on purpose, and sounds like 欢乐舞蹈, a joyful dance.
 - **Milestones** (same clock as AIW): M1 *Compress* by 2026-12-28 (2 coaches check the matrix, 6 drill videos) · M2
   *Record and train* by 2027-02-01 · M3 *Carry it across* by 2027-02-22.
 

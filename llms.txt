@@ -1,4 +1,4 @@
-# JMA · Joyful Martial Arts · 欢乐武学
+# JMA · Joyful Martial Arts · 歡樂武道
 > An open-source (CC BY-SA 4.0), freedom-first martial art that trains what comes before the punch. Single source of truth: data/jma.json. Live: https://futuremake.io/jma
 - [README](README.md): what it is, how to change it
 - [data/jma.json](data/jma.json): the curriculum, bilingual

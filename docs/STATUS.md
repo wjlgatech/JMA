@@ -2,7 +2,7 @@
 
 Updated 2026-12-10.
 
-- ✅ done: repo born with `make check` green; 中文 name 欢乐武学 live on futuremake.io/jma (agentic-portfolio #696, AIW #29).
+- ✅ done: repo born with `make check` green; 中文 name 歡樂武道 live on futuremake.io/jma (agentic-portfolio #696, AIW #29).
 - 🔄 doing: agentic-portfolio switches to mirroring this repo (`scripts/sync-jma.mjs`).
 - ⏭ next (agent): move the recording maker (agentic-portfolio `scripts/make-joy.py`) here once M1 is done; re-check
   hints/levels 2026-12-16.

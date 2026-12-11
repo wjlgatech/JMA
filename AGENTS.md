@@ -11,7 +11,7 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | `GOAL.md` · `docs/DECISIONS.md` · `docs/STATUS.md` | The 10X contract, the decision log, and where to resume. |
 
 Hard rules:
-- Name: JMA = Joyful Martial Arts = 欢乐武学; song 《欢乐颂》. Never JLM, 喜乐武术, 快乐武术, 快乐武学, "a free martial art".
+- Name: JMA = Joyful Martial Arts = 歡樂武道; song 《欢乐颂》. Never JLM, 喜乐武术, 快乐武术, 快乐武学, "a free martial art".
 - Jacky Jiecai Liang (梁杰财) is named only in `memorial`, never in title/name/plain, and nothing is sold in his name.
 - Milestones change in two places together: here (`milestones`) and AIW (github.com/wjlgatech/AIW) `data/weeks.yml` `tracks:` (with its zh twin).
 - No private data: no names of private people, no family contact details, no session recordings without consent.

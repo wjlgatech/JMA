@@ -21,9 +21,9 @@ export function checkData(j) {
     }
   };
   walk(j, "jma");
-  // 2. The name (Paul: JMA = Joyful Martial Arts 2026-12-09; 中文 欢乐武学 2026-12-10, in tune with 《欢乐颂》).
+  // 2. The name (Paul: JMA = Joyful Martial Arts 2026-12-09; 中文 歡樂武道 in Traditional characters 2026-12-11, sounding like 欢乐舞蹈; was 欢乐武学 on 2026-12-10).
   if (j.name?.en !== "Joyful Martial Arts") e("name.en must be Joyful Martial Arts");
-  if (j.name?.zh !== "欢乐武学") e("name.zh must be 欢乐武学");
+  if (j.name?.zh !== "歡樂武道") e("name.zh must be 歡樂武道");
   const all = JSON.stringify(j);
   for (const old of ["JLM", "喜乐武术", "快乐武术", "快乐武学", "喜乐颂", "a free martial art"])
     if (all.includes(old)) e(`retired wording is back: ${old}`);
@@ -71,6 +71,7 @@ function main() {
   if (process.argv.includes("--selftest")) {
     const plants = [
       ["old Chinese name", (x) => { x.name.zh = "喜乐武术"; }],
+      ["simplified 2026-12-10 name", (x) => { x.name.zh = "欢乐武学"; }],
       ["JLM is back", (x) => { x.glance.what.en += " JLM"; }],
       ["his name in the title", (x) => { x.title.en += " (Jacky Liang)"; }],
       ["missing zh twin", (x) => { x.glance.what.zh = "Joyful"; }],
@@ -87,6 +88,6 @@ function main() {
   }
   const errs = [...checkData(j), ...checkRefs(r, readme)];
   if (errs.length) { console.error("✗ JMA check:\n  " + errs.join("\n  ")); process.exit(1); }
-  console.log(`✓ JMA check: name 欢乐武学 / Joyful Martial Arts, ${j.pillars.length}×3 moves, every string bilingual, ${r.refs.length} references in sync`);
+  console.log(`✓ JMA check: name 歡樂武道 / Joyful Martial Arts, ${j.pillars.length}×3 moves, every string bilingual, ${r.refs.length} references in sync`);
 }
 main();
