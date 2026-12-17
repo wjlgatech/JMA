@@ -47,6 +47,11 @@ flowchart LR
 - **Milestones** (same clock as AIW): M1 *Compress* by 2026-12-28 (2 coaches check the matrix, 6 drill videos) · M2
   *Record and train* by 2027-02-01 · M3 *Carry it across* by 2027-02-22.
 
+## JMA101 (the first filmed session)
+
+How one session becomes shorts, a 10-minute lesson and the full recording, in English and Chinese, with the
+explanation as cards instead of a voice-over, and what partners pay for: [docs/JMA101.md](docs/JMA101.md).
+
 ## How to change JMA
 
 1. Edit `data/jma.json` (both halves of every pair).
