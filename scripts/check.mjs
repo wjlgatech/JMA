@@ -42,6 +42,8 @@ export function checkData(j) {
   for (const x of items) {
     if (!(x.state in st)) e(`jma101.${x.id}: state "${x.state}" is not one of ${Object.keys(st).join(", ")}`);
     if (x.link && !/^https:\/\//.test(x.link)) e(`jma101.${x.id}: link must be https`);
+    // the board is public: a link into a private repository is a 404 for every reader but Paul (2026-12-17)
+    if (/github\.com\/wjlgatech\/(ContentFactory|anyagent|agentic-glasses)\b/i.test(x.link ?? "")) e(`jma101.${x.id}: links a private repository; link a public record instead (docs/JMA101.md)`);
   }
   if (new Set(items.map((x) => x.id)).size !== items.length) e("jma101.items: ids repeat");
   return errs;
@@ -87,6 +89,7 @@ function main() {
       ["milestones out of order", (x) => { x.milestones.list[0].by = "2099-01-01"; }],
       ["two moves in a pillar", (x) => { x.pillars[0].moves.pop(); }],
       ["a JMA101 item with an unknown state", (x) => { x.jma101.items[0].state = "done-ish"; }],
+      ["a JMA101 link into a private repo", (x) => { x.jma101.items[0].link = "https://github.com/wjlgatech/ContentFactory/pull/27"; }],
     ];
     let ok = 0;
     for (const [name, f] of plants) { const x = structuredClone(j); f(x); if (checkData(x).length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }

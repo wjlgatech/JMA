@@ -2760,7 +2760,7 @@
           "en": "Finds each drill from motion, then builds subtitles, YouTube chapters and a burned-in vertical cut from one set of cards, so words never drift from the picture.",
           "zh": "按动作找出每个练习，再从同一套卡片生成字幕、YouTube 章节和烧录卡片的竖屏版，讲解不会和画面错位。"
         },
-        "link": "https://github.com/wjlgatech/ContentFactory/pull/27"
+        "link": "https://github.com/wjlgatech/JMA/blob/main/docs/JMA101.md#the-idea-in-one-breath"
       },
       {
         "id": "editor",
@@ -2773,7 +2773,7 @@
           "en": "Click a card and the video loops it; fix the words, or press 🎙 and say it while the drill plays. Your voice and its words land on the video's own clock.",
           "zh": "点一张卡，视频循环那一段；改字，或者按 🎙 边看边说。你的声音和转写的字，都落在原视频同一个时间点上。"
         },
-        "link": "https://github.com/wjlgatech/ContentFactory/pull/29"
+        "link": "https://github.com/wjlgatech/JMA/blob/main/docs/JMA101.md#the-card-editor-and-voice-notes-2026-12-17"
       },
       {
         "id": "main",
