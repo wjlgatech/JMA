@@ -8,6 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (2026-12-17)
+- `jma101` board: the card editor now records voice notes (ContentFactory #29); its row says so and links the proof. **Why:** Paul asked to comment by voice, with voice and words aligned to the original video.
 - `data/jma.json` → `jma101`: the JMA101 status board (each deliverable with a state: shipped · draft · next · yours, a bilingual line and an optional https link), shown on futuremake.io/jma; `make check` refuses an unknown state, a non-https link or a repeated id (selftest 10/10). **Why:** Paul asked for the JMA page link "when everything shipped, term by term".
 - `docs/JMA101.md`: one filmed session taught at three depths (glance · explain · everything) for YouTube and RedNote, the handbook, the paid grades (attention, never access), and one channel (`@godplaylab`). **Why:** Paul filmed the first full session on 2026-12-16 and asked how to explain it without a drifting voice-over.
 

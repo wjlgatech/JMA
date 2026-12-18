@@ -4,7 +4,7 @@ Updated 2026-12-17.
 
 - ✅ done (2026-12-17, evening): cards drafted for all three takes (main 15 · cool-down 5 · fun 7) and the 6 L1 shorts
   (one per principle) cut and rendered in 中文 + EN, all in `~/Movies/JMA-2026-12-16-movement-mv/` (`cards/`, `shorts/`);
-  card editor `explain edit --dir` (cf PR #28); the JMA101 board (`data/jma.json` → `jma101`) shows each item's state on
+  card editor `explain edit --dir` (cf PR #28) with 🎙 voice notes, transcribed locally and aligned to the video (cf PR #29); the JMA101 board (`data/jma.json` → `jma101`) shows each item's state on
   futuremake.io/jma.
 - ✅ done (2026-12-17): the 2026-12-16 session (3 takes, 1:41 h) copied off the iPhone to `~/Movies/JMA-2026-12-16-movement-mv/`; ContentFactory gained `explain` (cf PR #27); plan [docs/JMA101.md](JMA101.md).
 - ✅ done: repo born with `make check` green; 中文 name 歡樂武道 live on futuremake.io/jma (agentic-portfolio #696, AIW #29).

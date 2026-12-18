@@ -2766,14 +2766,14 @@
         "id": "editor",
         "state": "shipped",
         "name": {
-          "en": "The card editor",
-          "zh": "卡片编辑页"
+          "en": "The card editor, with voice notes",
+          "zh": "卡片编辑页，可以配音"
         },
         "line": {
-          "en": "Click a card and the video loops it; fix the words, tick “checked”, save, and the gate re-runs.",
-          "zh": "点一张卡，视频循环那一段；改字、勾“已确认”、保存，检查自动重跑。"
+          "en": "Click a card and the video loops it; fix the words, or press 🎙 and say it while the drill plays. Your voice and its words land on the video's own clock.",
+          "zh": "点一张卡，视频循环那一段；改字，或者按 🎙 边看边说。你的声音和转写的字，都落在原视频同一个时间点上。"
         },
-        "link": "https://github.com/wjlgatech/ContentFactory/pull/28"
+        "link": "https://github.com/wjlgatech/ContentFactory/pull/29"
       },
       {
         "id": "main",
