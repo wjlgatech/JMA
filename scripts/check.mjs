@@ -36,6 +36,14 @@ export function checkData(j) {
   const by = (j.milestones?.list ?? []).map((m) => m.by);
   if (by.length !== 3 || by.some((d, i) => i && d <= by[i - 1])) e("milestones: 3, in date order");
   if (!/988/.test(JSON.stringify(j.safety ?? ""))) e("safety must carry 988");
+  // 5. JMA101 status board (2026-12-17): every item has a known state; links are https; Paul's items are only decisions.
+  const st = j.jma101?.states ?? {}, items = j.jma101?.items ?? [];
+  if (!items.length) e("jma101.items: the JMA101 board is empty");
+  for (const x of items) {
+    if (!(x.state in st)) e(`jma101.${x.id}: state "${x.state}" is not one of ${Object.keys(st).join(", ")}`);
+    if (x.link && !/^https:\/\//.test(x.link)) e(`jma101.${x.id}: link must be https`);
+  }
+  if (new Set(items.map((x) => x.id)).size !== items.length) e("jma101.items: ids repeat");
   return errs;
 }
 
@@ -78,6 +86,7 @@ function main() {
       ["licence changed", (x) => { x.license.id = "All rights reserved"; }],
       ["milestones out of order", (x) => { x.milestones.list[0].by = "2099-01-01"; }],
       ["two moves in a pillar", (x) => { x.pillars[0].moves.pop(); }],
+      ["a JMA101 item with an unknown state", (x) => { x.jma101.items[0].state = "done-ish"; }],
     ];
     let ok = 0;
     for (const [name, f] of plants) { const x = structuredClone(j); f(x); if (checkData(x).length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }

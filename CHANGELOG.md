@@ -8,6 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (2026-12-17)
+- `data/jma.json` → `jma101`: the JMA101 status board (each deliverable with a state: shipped · draft · next · yours, a bilingual line and an optional https link), shown on futuremake.io/jma; `make check` refuses an unknown state, a non-https link or a repeated id (selftest 10/10). **Why:** Paul asked for the JMA page link "when everything shipped, term by term".
 - `docs/JMA101.md`: one filmed session taught at three depths (glance · explain · everything) for YouTube and RedNote, the handbook, the paid grades (attention, never access), and one channel (`@godplaylab`). **Why:** Paul filmed the first full session on 2026-12-16 and asked how to explain it without a drifting voice-over.
 
 - hymn: only the Original (USAF Band of the Rockies, 1993) remains. Paul (2026-12-10): "fewer is better", the 12 engine-made styles sounded much worse. They passed the melody check (84-100% of beats) but that check measures the tune, not the sound; a style now returns only after Paul has listened and approved it. Demo retitled "Try it:" because it now follows the What / Why / Today glance.

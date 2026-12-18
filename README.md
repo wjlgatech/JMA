@@ -51,6 +51,8 @@ flowchart LR
 
 How one session becomes shorts, a 10-minute lesson and the full recording, in English and Chinese, with the
 explanation as cards instead of a voice-over, and what partners pay for: [docs/JMA101.md](docs/JMA101.md).
+Where each piece stands (shipped · draft · next · Paul decides) lives in `data/jma.json` → `jma101` and shows on
+[futuremake.io/jma](https://futuremake.io/jma).
 
 ## How to change JMA
 
