@@ -2718,5 +2718,159 @@
         "zh": "教练认为哪个练习不安全：当天撤下。"
       }
     ]
+  },
+  "jma101": {
+    "title": {
+      "en": "JMA101: the first filmed session",
+      "zh": "JMA101：第一次完整录下来的训练"
+    },
+    "line": {
+      "en": "81 minutes of training, a 16-minute cool-down and a 3:53 fun clip, filmed at Movement, Mountain View on 2026-12-16. Each drill gets one card: what · why · how, in English and 中文.",
+      "zh": "2026 年 12 月 16 日在山景城 Movement 攀岩馆录的：81 分钟训练、16 分钟放松、3 分 53 秒趣味片段。每个练习一张卡：是什么 · 为什么 · 怎么做，中英双语。"
+    },
+    "updated": "2026-12-17",
+    "plan": "https://github.com/wjlgatech/JMA/blob/main/docs/JMA101.md",
+    "states": {
+      "shipped": {
+        "en": "shipped",
+        "zh": "已上线"
+      },
+      "draft": {
+        "en": "draft, waits for Paul's review",
+        "zh": "草稿，等 Paul 审"
+      },
+      "next": {
+        "en": "next",
+        "zh": "下一步"
+      },
+      "yours": {
+        "en": "Paul decides",
+        "zh": "Paul 决定"
+      }
+    },
+    "items": [
+      {
+        "id": "tool",
+        "state": "shipped",
+        "name": {
+          "en": "The explain tool",
+          "zh": "讲解工具"
+        },
+        "line": {
+          "en": "Finds each drill from motion, then builds subtitles, YouTube chapters and a burned-in vertical cut from one set of cards, so words never drift from the picture.",
+          "zh": "按动作找出每个练习，再从同一套卡片生成字幕、YouTube 章节和烧录卡片的竖屏版，讲解不会和画面错位。"
+        },
+        "link": "https://github.com/wjlgatech/ContentFactory/pull/27"
+      },
+      {
+        "id": "editor",
+        "state": "shipped",
+        "name": {
+          "en": "The card editor",
+          "zh": "卡片编辑页"
+        },
+        "line": {
+          "en": "Click a card and the video loops it; fix the words, tick “checked”, save, and the gate re-runs.",
+          "zh": "点一张卡，视频循环那一段；改字、勾“已确认”、保存，检查自动重跑。"
+        },
+        "link": "https://github.com/wjlgatech/ContentFactory/pull/28"
+      },
+      {
+        "id": "main",
+        "state": "draft",
+        "name": {
+          "en": "Full session, 81 min: 15 cards",
+          "zh": "完整训练 81 分钟：15 张卡"
+        },
+        "line": {
+          "en": "From the guard warm-up to the last round; chapter lists ready in English and 中文.",
+          "zh": "从立架子热身到最后一回合；中英章节表都已生成。"
+        }
+      },
+      {
+        "id": "cool",
+        "state": "draft",
+        "name": {
+          "en": "Cool-down, 16 min: 5 cards",
+          "zh": "放松 16 分钟：5 张卡"
+        },
+        "line": {
+          "en": "Roller swings, shoulder and upper-back openers, stand tall.",
+          "zh": "甩泡沫轴、开肩、开上背，最后站直伸展。"
+        }
+      },
+      {
+        "id": "fun",
+        "state": "draft",
+        "name": {
+          "en": "Fun clip, 3:53: 7 cards",
+          "zh": "趣味片段 3:53：7 张卡"
+        },
+        "line": {
+          "en": "Rendered with the card burned in, in 中文 and English.",
+          "zh": "中英两版都已渲染，卡片烧在画面里。"
+        }
+      },
+      {
+        "id": "shorts",
+        "state": "draft",
+        "name": {
+          "en": "6 shorts, one per principle",
+          "zh": "6 条短视频，一条一个原理"
+        },
+        "line": {
+          "en": "Timing, centre, wave, chain, yield, ground; 40–50 s each, 中文 and English.",
+          "zh": "时机、重心、波与呼吸、节节贯穿、顺势、借地；每条 40–50 秒，中英各一版。"
+        }
+      },
+      {
+        "id": "lesson",
+        "state": "next",
+        "name": {
+          "en": "The 10-minute lesson",
+          "zh": "10 分钟课"
+        },
+        "line": {
+          "en": "Five 2-minute chapters cut from the full session, after the cards are reviewed.",
+          "zh": "卡片审完后，从完整训练里剪出五个两分钟的章节。"
+        }
+      },
+      {
+        "id": "handbook",
+        "state": "next",
+        "name": {
+          "en": "The handbook",
+          "zh": "练习手册"
+        },
+        "line": {
+          "en": "Six articles, one per principle, each with its short; five languages.",
+          "zh": "六篇文章，一个原理一篇，各配它的短视频；五种语言。"
+        }
+      },
+      {
+        "id": "publish",
+        "state": "yours",
+        "name": {
+          "en": "Post to YouTube and RedNote",
+          "zh": "发到 YouTube 和小红书"
+        },
+        "line": {
+          "en": "After a check of the gym's filming policy and a crop or blur of other members in the frame.",
+          "zh": "先确认攀岩馆的拍摄规定，把画面里的其他会员裁掉或打码，再发。"
+        }
+      },
+      {
+        "id": "partner",
+        "state": "yours",
+        "name": {
+          "en": "Feedback-partner pilot",
+          "zh": "陪练反馈试点"
+        },
+        "line": {
+          "en": "Five people send a video of their own drill and get feedback by hand, before any paid tier is built.",
+          "zh": "先找五个人，发来自己练的视频，人工给反馈；跑通了再做付费档。"
+        }
+      }
+    ]
   }
 }
