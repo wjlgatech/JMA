@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-23)
+- `docs/GROUP.md`: the WeChat group strategy: which practice groups lasted or died and why, the first audience (Bay Area Chinese parents of kids 6–14, reached through church fellowships and Chinese schools), and channels with their platform rules (RedNote bans WeChat QR codes; WeChat bans share-for-reward). **Why:** Paul opened the group and asked who it is for and how it grows.
+
 ### Added (2026-12-17)
 - `jma101` proof links point at the public record (`docs/JMA101.md`, new section "The card editor and voice notes") instead of ContentFactory pull requests: ContentFactory is private, so those links were 404 for every reader of futuremake.io/jma except Paul. `make check` now refuses a board link into a private repo (selftest 11/11).
 - `jma101` board: the card editor now records voice notes (ContentFactory #29); its row says so and links the proof. **Why:** Paul asked to comment by voice, with voice and words aligned to the original video.

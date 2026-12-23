@@ -9,6 +9,7 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | `data/references.json` | Related repos/pages → README `## References` (generated; `make refs`). |
 | `scripts/check.mjs` | The gate (`make check`): bilingual, name rules, memorial rule, 3×3 moves, CC BY-SA, milestone order, 988; `--selftest`; `--write`. |
 | `GOAL.md` · `docs/DECISIONS.md` · `docs/STATUS.md` | The 10X contract, the decision log, and where to resume. |
+| `docs/GROUP.md` | The WeChat group strategy: cases and root causes, the first audience (parents of kids 6–14 via churches and Chinese schools), channels with platform rules, the 30-day targets and the kill line. |
 | `docs/JMA101.md` | The first filmed session: three levels, two audiences, cards built with ContentFactory `explain`, paid grades (attention, never access). Footage stays out of git. Status board: `data/jma.json` → `jma101` (states `shipped · draft · next · yours`, gated by `make check`). |
 
 Hard rules:
