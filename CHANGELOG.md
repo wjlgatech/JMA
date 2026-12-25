@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-25)
+- `docs/SEVEN_DAYS.md`: the SBRO week (12/26 → 1/1). Daily clips Paul records, the number each day measures, and the day-7 film whose test is a rising stacking ratio. **Why:** Paul asked for a 7-day plan with a big end result, first principles, and SBRO as the way to explore.
+
 ### Changed (2026-12-25)
 - MVPHO gains **V for Velocity** (Paul): train core (v0), elbow-knee (v1) and hand-foot (v2) speeds separately, then stack them (v_total = v0 + v1 + v2, relative velocities along the chain). New ladder table, a **stacking ratio** (v_total ÷ sum of stages) as the falsifiable number, and episode EP1b. `social/` post `jma-60s-test` v1 approved by Paul.
 
