@@ -2566,7 +2566,7 @@
           2,
           4
         ],
-        "by": "2026-12-28",
+        "by": "2027-01-24",
         "name": {
           "en": "Compress",
           "zh": "压缩"
@@ -2590,7 +2590,7 @@
           5,
           9
         ],
-        "by": "2027-02-01",
+        "by": "2027-02-28",
         "name": {
           "en": "Record and train",
           "zh": "记录与训练"
@@ -2614,7 +2614,7 @@
           10,
           12
         ],
-        "by": "2027-02-22",
+        "by": "2027-03-21",
         "name": {
           "en": "Carry it across",
           "zh": "迁移"
@@ -2717,12 +2717,12 @@
     },
     "tripwires": [
       {
-        "en": "Fewer than 10 sessions by 2027-01-12 (AIW week 7): M2 becomes Paul's solo sessions with a smaller target.",
-        "zh": "到 2027-01-12（AIW 第 7 周）还不到 10 次记录：M2 改成只用 Paul 自己的，目标也调小。"
+        "en": "Fewer than 10 sessions by 2027-02-08 (AIW week 7): M2 becomes Paul's solo sessions with a smaller target.",
+        "zh": "到 2027-02-08（AIW 第 7 周）还不到 10 次记录：M2 改成只用 Paul 自己的，目标也调小。"
       },
       {
-        "en": "v0 cannot beat the baseline by 2027-01-26 (week 9): ask a yes/no question instead (does balance break within one second?).",
-        "zh": "到 2027-01-26（第 9 周）v0 还赢不了基线：改问是非题（一秒内平衡会不会破？）。"
+        "en": "v0 cannot beat the baseline by 2027-02-22 (week 9): ask a yes/no question instead (does balance break within one second?).",
+        "zh": "到 2027-02-22（第 9 周）v0 还赢不了基线：改问是非题（一秒内平衡会不会破？）。"
       },
       {
         "en": "A coach rates a drill unsafe: it comes off the page that day.",

@@ -7,6 +7,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- Milestone `by` dates and tripwire dates follow AIW's 12-week reset (Day 1 = 2026-12-28): M1 2027-01-24, M2 2027-02-28, M3 2027-03-21 (week numbers unchanged).
+
 ### Added
 - `social/`: the first post (`jma-60s-test`, from the live 60-second-test article, long + short form, EN + 中文), its ledger and
   policy for 12 outlets, driven by ContentFactory `syndicate`. **Why:** Paul wants WeChat to lead and every other outlet
