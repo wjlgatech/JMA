@@ -1,6 +1,12 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-25.
+Updated 2026-12-25 (evening).
+
+- ✅ done (2026-12-25 evening): 7 invitation emails sent (champions, their teams and a foundation); each carries the
+  career-upgrade offer (`CHAMPIONS.md`), clickable credentials and the permanent join page. Follow-up due 2027-01-01.
+  YouTube @JoyfulMartialArts created. MVPHO gained V (Velocity). The SBRO week starts 2026-12-26 (`SEVEN_DAYS.md`).
+- ✋ Paul: buy joyfulmartialarts.org + .com (Vercel requires the owner to confirm a purchase); put the LLC's state
+  formation certificate in the Drive folder (only the IRS EIN letter is there); send the WeChat note to his mother.
 
 - ✅ done (2026-12-25): `social/` + ContentFactory `syndicate` (one post → 12 outlets, ledger, approval gate, WeChat API,
   predict · measure · learn); first post `jma-60s-test` rendered for every outlet and predicted. WeChat research: API
