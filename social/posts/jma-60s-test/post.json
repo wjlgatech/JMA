@@ -1,0 +1,57 @@
+{
+  "id": "jma-60s-test",
+  "version": 1,
+  "source": "wechat",
+  "author": "Paul Wu",
+  "title": {
+    "en": "De-escalation Is a Martial Art: the 60-Second Test Champions Train For",
+    "zh": "化解冲突也是一门武功：冠军都在练的 60 秒测试"
+  },
+  "summary": {
+    "en": "End a hostile minute with nobody hurt. A free, calm-first martial art, the evidence behind short training, and one drill to try today.",
+    "zh": "一分钟的冲突，谁都不受伤地收场。免费、先练稳的武道，短训有效的证据，和今天就能试的一个小练习。"
+  },
+  "body": {
+    "en": "## De-escalation: the fight you never had to win\n\nSomebody shoves a champion in a crowded line for coffee. Everyone tenses, waiting for the highlight reel. The champion steps back, smiles and says, \"Go ahead, you look like you need it more.\" The highlight reel never happens, and the angry guy is now holding the door for them.\n\nThe amateur takes the bait. The champion doesn't need to.\n\nThat calm is not a personality trait. It is a skill, and skills can be trained. JMA (Joyful Martial Arts, 歡樂武道) is a free, open-source martial art built around that one skill. Its entry bar fits on a sticky note.\n\nCan a short, calm-first training teach an ordinary person to end a hostile encounter in 60 seconds, with nobody hurt?\n\nThis piece does not answer: Whether the same art can teach physics, math and character — that is part 2. What a champion gains by teaching it — that is part 3.\n\n## The 60-second test\n\nDESIGN In 30 to 60 seconds, faced with someone hostile, you do three things in order:\n\n- Calm (0–10 s): breathe out, get your feet under you, name their feeling. \"You're furious. I get it.\"\n- Control (10–40 s): keep distance, hands up and open, one clear sentence about what happens next.\n- Hold back (40–60 s): leave, or end it with the least force that works, then stop.\n\nYou pass if nobody is hurt, you stayed in control, and the other person could walk away. Walking away yourself counts as a pass. It is often the best one.\n\nOPEN No study has measured this exact test. We wrote it, and we will publish who passes and who doesn't.\n\n## Does short training actually work?\n\nTwo randomized trials say: yes, when people practise.\n\nEVIDENCE In Canada, 893 first-year university women were split at random ([Senn et al., NEJM 2015](https://doi.org/10.1056/NEJMsa1411131)). Half took four 3-hour units: spotting risk, getting past the freeze, then verbal and physical self-defence. Over the next year, completed rape was 5.2% among the trained women against 9.8% in the comparison group, 46% lower. Attempted rape was 3.4% against 9.3%. Twelve hours. The authors' conclusion: the program \"was successful in decreasing the occurrence of rape, attempted rape, and other forms of victimization\".\n\nEVIDENCE In Louisville, Kentucky, police took a de-escalation course called ICAT, rolled out in a randomized order ([Engel et al., 2022](https://doi.org/10.1111/1745-9133.12574)). Afterwards, use of force fell 28%, injuries to citizens 26% and injuries to officers 36%.\n\nNeither trial taught people to fight harder. Both taught people to stay clear-headed sooner.\n\nPattern: breathe out, then speak. Anti-pattern: answering in the first second.\n\n## The five whys, fast\n\n- Why do ordinary conflicts turn into injuries? Because someone reacts in the first second.\n- Why the first second? Because a hot body acts before a cool head arrives.\n- Why does breathing out help? LENS Because a slow breath out tells your body the emergency is smaller than it feels.\n- Why name their feeling? LENS Because people who feel heard push less.\n- Why train it instead of just knowing it? Because under pressure you do what you have rehearsed, not what you have read.\n\nLENS As a Christian, I'd add the oldest version of the same rule:\n\n> One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city.— Proverbs 16:32 (WEB, World English Bible)\n\n## Do it today\n\n### The five-word breath (操作)\n\nThe next time someone snaps at you, at work, in traffic or in a group chat: breathe out slowly once, name their feeling in five words or fewer, then answer. Then stand up and do the 3-minute drill on the [JMA page](https://futuremake.io/jma).\n\n## How we'll know\n\nDESIGN JMA counts people who pass the 60-second test on camera, with a partner playing the angry one, and people who log all nine drills. Right now nobody has logged all nine drills; the logging tool is still being built. The target is twelve people by 9 March 2027, and if fewer than three people pass the 60-second test by 31 January 2027, we simplify the test before blaming the learners. (反馈)\n\n## Seen coming\n\nThe danger with any self-defence class is false confidence. So beginners never spar, every hands-on class has a certified coach, and a child always trains next to a guardian. In real danger, the first move is always to leave and call for help. (前馈)\n\n## Read next\n\n- How the same calm settles an argument with words: [Verbal Sparring](https://futuremake.io/articles/jma-verbal-sparring.html).\n- Why exams miss the skills that matter most: [What School Exams Miss](https://futuremake.io/articles/human-development-what-school-exams-miss.html), from the Human Development, From First Principles series.\n\n## Sources\n\n- Senn et al., \"Efficacy of a Sexual Assault Resistance Program for University Women,\" New England Journal of Medicine 372 (2015): [https://doi.org/10.1056/NEJMsa1411131](https://doi.org/10.1056/NEJMsa1411131)\n- Engel, Corsaro, Isaza & McManus, \"Assessing the impact of de-escalation training on police behavior,\" Criminology & Public Policy (2022): [https://doi.org/10.1111/1745-9133.12574](https://doi.org/10.1111/1745-9133.12574)\n- JMA source of truth (CC BY-SA 4.0): [https://github.com/wjlgatech/JMA](https://github.com/wjlgatech/JMA)\n\n## Where this part sits in the series\n\n### Related\n\n- Part 2 — Kung Fu Is Physics You Can Feel: Can One Martial Art Honestly Teach Science and Character?\n- Part 3 — Why Champions Should Teach Calm: a One-Hour Invitation to Palo Alto\n\n## Train with us\n\nIn the Bay Area? Join the JMA group: https://futuremake.io/jma-join",
+    "zh": "![60 秒测试](cover.png)\n\n## 冷静应对：这架你本来就不用打\n\n咖啡店排队，人挤人，有人冲冠军来了一把。屋里气氛一紧，都等着看好戏。冠军往后一撤，笑着说：“您先来，您看着比我还急。”结果啥都没发生，刚才那位还给他把门。\n\n新手容易上套，冠军根本不吃这套。\n\n这种冷静不是天生的，是能练出来的技能。JMA（歡樂武道）就是围着这一个本事做的免费开源武道，入门门槛就一张便利贴的事儿。\n\n短训、冷静优先，真能让普通人 60 秒内平息冲突、谁都不受伤吗？\n\n本篇不聊： 这套武道能不能教物理、数学、品格——留到 第 2 部分。冠军教人能收获啥——那是 第 3 部分.\n\n## 60 秒测试\n\nDESIGN（设计） 30 到 60 秒里，遇到对方带情绪，你按顺序做三步：\n\n- 冷静（0–10 秒）：呼气，站稳，说出对方的情绪。“你现在很愤怒，我懂。”\n- 控场（10–40 秒）：拉开距离，双手摊开，清楚说一句接下来怎么走。\n- 收手（40–60 秒）：要么直接走人，要么用最小的有效力量收场，然后立刻停手。\n\n只要没人受伤，你一直掌控局面，对方能全身而退，这就算过关。你自己走开也算，而且往往是最明智的。\n\nOPEN（未验证） 目前还没人专门研究过这个测试。是我们自己写的，后续会公开谁能过、谁没过。\n\n## 短训到底灵不灵？\n\n两项随机对照试验证明：只要真练，确实管用。\n\nEVIDENCE（证据） 加拿大，893 名大一女生随机分组（[Senn 等人，NEJM 2015](https://doi.org/10.1056/NEJMsa1411131))。一半人上了四节三小时的课：先学识别风险，再学怎么别僵住，最后练口头和肢体自卫。接下来一年，受训女性被强奸完成率是 5.2%，对照组是 9.8%，整整低了 46%。未遂强奸是 3.4% 对 9.3%。总共十二小时。作者的结论：这个项目 \"was successful in decreasing the occurrence of rape, attempted rape, and other forms of victimization\"（中译：成功降低了强奸、强奸未遂和其他受害事件的发生率）.\n\nEVIDENCE 在肯塔基州路易斯维尔，警察参加了一个叫 ICAT 的去激化课程，按随机顺序上线（[Engel 等，2022](https://doi.org/10.1111/1745-9133.12574)）。之后，警察使用武力下降了 28%，市民受伤少了 26%，警员受伤也降了 36%。\n\n这俩实验都不是教人怎么更能打，而是教你怎么更快清醒过来。\n\n套路： 先呼气，再说话。 反套路： 第一秒就回嘴。\n\n## 五连问，快答版\n\n- 为啥普通冲突会闹到受伤？ 因为有人第一秒就冲动反应。\n- 为啥偏偏是第一秒？ 因为身体先上头，脑子还没上线就动了。\n- 为啥呼气管用？ LENS 因为慢慢呼气能让身体觉得，这事儿其实没那么大。\n- 为啥要说出对方的情绪？ LENS 因为被听见的人，推搡就没那么狠。\n- 为啥要练，不光是知道？ 因为真到压力上头，你只会做你排练过的，不会做你光看过的。\n\nLENS 换我用基督徒的视角说一句：其实这条规矩，最老的版本早就有了——\n\n> 不轻易发怒的，胜过勇士；治服己心的，强如取城。— 箴言 16:32，和合本（简体）\n\n## 今天就来试一把\n\n### 五字呼吸法（操作）\n\n下回有人冲你发火，不管是在公司、路上还是群聊：先慢慢呼一口气，用五个字以内点明对方的情绪，再开口回应。然后站起来，到[JMA 页面](https://futuremake.io/jma).\n\n## 怎么算练成\n\nDESIGN JMA 会统计那些在镜头前通过 60 秒测试的人（搭档扮演愤怒方），还有把九个演练都打卡记录的人。现在还没人九项全记，记录工具还在开发。目标是 2027 年 3 月 9 日前有 12 个人完成；要是到 2027 年 1 月 31 日前通过 60 秒测试的人还不到仨，我们就先把测试简化，绝不甩锅给学员。（反馈）\n\n## 提前打个招呼\n\n所有自卫课最怕的就是练出假自信。所以新手绝不上场对抗，每节实操课都得有认证教练，孩子练习时旁边必须有家长。真遇到危险，第一步永远是撤离和呼救。（前馈）\n\n## 下集预告\n\n- 怎么用同样的冷静把争吵变成对话：[言语过招](https://futuremake.io/articles/jma-verbal-sparring.html).\n- 为什么考试总漏掉最关键的能力：[学校考试漏掉了什么](https://futuremake.io/articles/human-development-what-school-exams-miss.html)，选自《人类发展，第一性原理》系列。\n\n## 参考文献\n\n- Senn 等，《大学女性性侵防御项目的有效性》《新英格兰医学杂志》 372 (2015): [https://doi.org/10.1056/NEJMsa1411131](https://doi.org/10.1056/NEJMsa1411131)\n- Engel, Corsaro, Isaza & McManus, “Assessing the impact of de-escalation training on police behavior,” 《犯罪学与公共政策》 (2022): [https://doi.org/10.1111/1745-9133.12574](https://doi.org/10.1111/1745-9133.12574)\n- JMA 官方资料库（CC BY-SA 4.0）：[https://github.com/wjlgatech/JMA](https://github.com/wjlgatech/JMA)\n\n## 一起练\n\n湾区 Palo Alto、山景城的朋友，欢迎进歡樂武道微信群：点文末「阅读原文」看全文，进群二维码在 futuremake.io/jma-join（每周更新）。"
+  },
+  "cover": "thumb.jpg",
+  "media": [
+    {
+      "kind": "image",
+      "path": "cover.png",
+      "alt": {
+        "en": "The 60-second test cover",
+        "zh": "60 秒测试封面"
+      }
+    }
+  ],
+  "links": {
+    "site": "https://futuremake.io/articles/jma-de-escalation-is-a-martial-art.html",
+    "site_zh": "https://futuremake.io/articles/jma-de-escalation-is-a-martial-art.zh-CN.html",
+    "join": "https://futuremake.io/jma-join",
+    "repo": "https://github.com/wjlgatech/JMA"
+  },
+  "tags": {
+    "en": [
+      "martialarts",
+      "deescalation",
+      "selfdefense",
+      "PaloAlto"
+    ],
+    "zh": [
+      "武术",
+      "防身",
+      "化解冲突",
+      "湾区"
+    ]
+  },
+  "title_short": {
+    "zh": "60 秒化解冲突，冠军都在练",
+    "en": "The 60-second calm test"
+  },
+  "short": {
+    "zh": "咖啡店排队，有人推了冠军一把。冠军退一步，笑着说：“您先来，您看着比我还急。”啥都没发生。\n\n这份冷静能练出来。JMA 歡樂武道的入门测试只有 60 秒：\n\n- 0–10 秒：呼气，站稳，说出对方的情绪\n- 10–40 秒：拉开距离，双手摊开，说清下一步\n- 40–60 秒：走开，或用最小的力量收场，马上停手\n\n证据：加拿大 893 名女大学生的随机试验，12 小时课程，一年后强奸既遂率 5.2%，对照组 9.8%。\n\n今天就试：下回有人冲你发火，先慢慢吐口气，用五个字以内说出对方的情绪，再开口。",
+    "en": "Someone shoves a champion in a coffee line. The champion steps back and smiles: \"Go ahead, you look like you need it more.\" Nothing happens.\n\nThat calm can be trained. JMA's entry test takes 60 seconds:\n\n- 0–10 s: breathe out, plant your feet, name their feeling\n- 10–40 s: make space, open hands, say what happens next\n- 40–60 s: walk away, or end it with the least force, then stop\n\nEvidence: a randomized trial of 893 Canadian university women; after 12 hours of training, completed rapes a year later were 5.2% vs 9.8% in the comparison group.\n\nTry it today: next time someone snaps at you, breathe out slowly, name their feeling in five words or fewer, then answer."
+  }
+}

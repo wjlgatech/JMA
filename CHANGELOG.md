@@ -8,6 +8,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- `social/`: the first post (`jma-60s-test`, from the live 60-second-test article, long + short form, EN + 中文), its ledger and
+  policy for 12 outlets, driven by ContentFactory `syndicate`. **Why:** Paul wants WeChat to lead and every other outlet
+  to follow one update, with a predict → measure → learn loop on how each channel performs.
+
+### Added
 - The join link futuremake.io/jma-join in `data/jma.json` links and the README. **Why:** the WeChat group QR expires every 7 days; invitations need an address that outlives it.
 - PLAYBOOK §6 (invitations: permanent join page, business channel before DM, no false affiliation) and §7 (one-page click-through across the 3 levels). **Why:** Paul, 2026-12-24: "no need to go back up to click the 3 tags."
 
