@@ -5,8 +5,8 @@ Updated 2026-12-25 (late night).
 - ✅ done (2026-12-25 late): WeChat path B chosen ([DECISIONS.md](DECISIONS.md)); the LLC certificate is no longer
   needed for WeChat. One more champion reached by Facebook message; a teammate of a champion whose team said no is
   skipped. Domains priced on Vercel ($9.99 .org, $11.90 .com, first year).
-- ✋ Paul: register the 订阅号 himself at mp.weixin.qq.com (needs his PRC ID, a +86 phone in his name, and a WeChat
-  real-name-verified with his bank card); buy the two domains on Vercel.
+- 🔄 doing: Paul asked the family member to be the 订阅号 管理员; registration is done together, live (QR expires in minutes).
+- ✋ Paul: buy the two domains on Vercel.
 - ⏭ next (agent): once the family member agrees, start the 订阅号 registration and hand Paul the QR code; point both
   domains at futuremake.io/jma after purchase.
 
