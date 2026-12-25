@@ -1,0 +1,150 @@
+{
+  "_note": "Written by `syndicate`; edit through the command, not by hand.",
+  "posts": {
+    "jma-60s-test": {
+      "approved": [],
+      "outlets": {
+        "wechat": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 27,
+            "low": 8,
+            "high": 98,
+            "basis": "n=0 mu=4.00 sd=1.00 kind=article×0.5",
+            "version": 1,
+            "kind": "article",
+            "at": "2026-12-25T04:48:22.564Z"
+          },
+          "at": "2026-12-25T04:48:22.565Z"
+        },
+        "channels": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 63,
+            "low": 17,
+            "high": 227,
+            "basis": "n=0 mu=4.50 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.566Z"
+          },
+          "at": "2026-12-25T04:48:22.566Z"
+        },
+        "xiaohongshu": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 63,
+            "low": 17,
+            "high": 227,
+            "basis": "n=0 mu=4.50 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.566Z"
+          },
+          "at": "2026-12-25T04:48:22.566Z"
+        },
+        "weibo": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 23,
+            "low": 6,
+            "high": 84,
+            "basis": "n=0 mu=3.50 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.566Z"
+          },
+          "at": "2026-12-25T04:48:22.566Z"
+        },
+        "douyin": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 104,
+            "low": 29,
+            "high": 374,
+            "basis": "n=0 mu=5.00 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.566Z"
+          },
+          "at": "2026-12-25T04:48:22.566Z"
+        },
+        "tiktok": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 104,
+            "low": 29,
+            "high": 374,
+            "basis": "n=0 mu=5.00 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.566Z"
+          },
+          "at": "2026-12-25T04:48:22.566Z"
+        },
+        "facebook": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 23,
+            "low": 6,
+            "high": 84,
+            "basis": "n=0 mu=3.50 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.567Z"
+          },
+          "at": "2026-12-25T04:48:22.567Z"
+        },
+        "instagram": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 38,
+            "low": 11,
+            "high": 138,
+            "basis": "n=0 mu=4.00 sd=1.00 kind=image×0.7",
+            "version": 1,
+            "kind": "image",
+            "at": "2026-12-25T04:48:22.567Z"
+          },
+          "at": "2026-12-25T04:48:22.567Z"
+        },
+        "linkedin": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 27,
+            "low": 7,
+            "high": 97,
+            "basis": "n=0 mu=4.50 sd=1.00 kind=text×0.3",
+            "version": 1,
+            "kind": "text",
+            "at": "2026-12-25T04:48:22.567Z"
+          },
+          "at": "2026-12-25T04:48:22.567Z"
+        },
+        "x": {
+          "prediction": {
+            "metric": "views_72h",
+            "horizon_h": 72,
+            "value": 16,
+            "low": 5,
+            "high": 59,
+            "basis": "n=0 mu=4.00 sd=1.00 kind=text×0.3",
+            "version": 1,
+            "kind": "text",
+            "at": "2026-12-25T04:48:22.567Z"
+          },
+          "at": "2026-12-25T04:48:22.567Z"
+        }
+      }
+    }
+  }
+}

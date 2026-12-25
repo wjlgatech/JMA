@@ -1,0 +1,88 @@
+{
+  "metric": "views_72h",
+  "horizon_h": 72,
+  "k": 2,
+  "kind": {
+    "video": 1,
+    "image": 0.7,
+    "article": 0.5,
+    "text": 0.3,
+    "link": 0.4
+  },
+  "outlets": {
+    "wechat": {
+      "mu": 4,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "channels": {
+      "mu": 4.5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "xiaohongshu": {
+      "mu": 4.5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "bilibili": {
+      "mu": 4,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "weibo": {
+      "mu": 3.5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "douyin": {
+      "mu": 5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "tiktok": {
+      "mu": 5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "youtube": {
+      "mu": 4,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "facebook": {
+      "mu": 3.5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "instagram": {
+      "mu": 4,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "linkedin": {
+      "mu": 4.5,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    },
+    "x": {
+      "mu": 4,
+      "sd": 1,
+      "n": 0,
+      "priority": 1
+    }
+  },
+  "history": [],
+  "feedback": []
+}

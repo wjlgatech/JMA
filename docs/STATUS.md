@@ -1,6 +1,12 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-24.
+Updated 2026-12-25.
+
+- ✅ done (2026-12-25): `social/` + ContentFactory `syndicate` (one post → 12 outlets, ledger, approval gate, WeChat API,
+  predict · measure · learn); first post `jma-60s-test` rendered for every outlet and predicted. WeChat research: API
+  publishing needs a verified organisation 服务号 (US$99 per attempt) since July 2025.
+- ✋ Paul (direction · money): pick the WeChat path (A: US entity + verified 服务号 · B: a mainland friend's 订阅号 with you as
+  operator · C: 视频号 only); create or hand over the outlet accounts; read the first post and say go.
 
 - ✅ done (2026-12-24, late): futuremake.io/jma-join, a permanent WeChat join page (agentic-portfolio #792); /jma is
   one-page click-through, Keep going ends L1 and L2 (#794, hint-kit v1.3 re-copied: honeycomb #41, eden #38, collab #11);
