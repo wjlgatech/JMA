@@ -1,6 +1,13 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-25 (night).
+Updated 2026-12-25 (late night).
+
+- ✅ done (2026-12-25 late): WeChat path B chosen ([DECISIONS.md](DECISIONS.md)); the LLC certificate is no longer
+  needed for WeChat. One more champion reached by Facebook message; a teammate of a champion whose team said no is
+  skipped. Domains priced on Vercel ($9.99 .org, $11.90 .com, first year).
+- ✋ Paul: send the WeChat ask to the family member (text on the owner-only review page); buy the two domains on Vercel.
+- ⏭ next (agent): once the family member agrees, start the 订阅号 registration and hand Paul the QR code; point both
+  domains at futuremake.io/jma after purchase.
 
 - ✅ done (2026-12-25 night): the 7 follow-ups resent with direct links (the first copies carried Google redirects
   that do not open in China); 4 more invitations sent to mission-driven champions and organisations, each tying JMA to

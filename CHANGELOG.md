@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Decided (2026-12-25, late)
+- WeChat path B (family member's personal 订阅号, Paul operates) recorded in `docs/DECISIONS.md`; `docs/STATUS.md` updated. **Why:** Paul chose B; it is free and fast, and removes the LLC paperwork blocker.
+
 ### Changed (2026-12-25, night)
 - `docs/PLAYBOOK.md` §6 gains five outreach lessons (Gmail connector wraps links; compose-link length limit; read the inbox before a follow-up; friendship before fee; inner work by method). `docs/STATUS.md` records the outreach round. **Why:** each cost a resend or a near-miss today.
 
