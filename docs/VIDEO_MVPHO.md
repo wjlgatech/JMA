@@ -1,19 +1,31 @@
 # MVPHO video series: script, shot list and the review cut
 
-*Updated 2026-12-24. The plan for Paul's demo videos. A cut built from the 2026-12-16 footage already exists (see "The review cut").*
+*Updated 2026-12-25 (V for Velocity added: Paul, 2026-12-25). The plan for Paul's demo videos. A cut built from the 2026-12-16 footage already exists (see "The review cut").*
 
 ## In one breath
 
-Think of your body as a whip. The handle is your hips and shoulders, the middle is your elbows and knees, the tip is your hands and feet. **MVPHO** is four letters for how that whip works:
+Think of your body as a whip. The handle is your hips and shoulders, the middle is your elbows and knees, the tip is your hands and feet. **MVPHO** is five letters for how that whip works (V joined on 2026-12-25):
 
 | Letter | Plain picture | Precise claim | What the evidence says |
 |---|---|---|---|
 | **M**: Momentum | The whip cracks because the handle moves first | Fast strikes and throws build speed in order: hips and trunk first, the hand last. Scientists call this proximal-to-distal sequencing. | **Supported.** Putnam 1993 (*J Biomech*, doi:10.1016/0021-9290(93)90084-r). Wing Chun punches show the same order of peak speeds even when every segment starts together (Fuchs 2018, doi:10.1080/14763141.2017.1365928). |
+| **V**: Velocity | Learn each part of the whip alone, then let the speeds stack | **Train each velocity separately, combine them in use.** First the core drives (v0: hips and trunk), then elbows and knees (v1), then hands and feet (v2). In a real strike they accumulate: **v_total = v0 + v1 + v2 + …** Precisely, the tip's speed is the sum of each segment's speed *relative to the one before it* (vectors, so the directions must line up). | **Supported, with one condition.** Relative velocities add along a linked chain (rigid-body kinematics), and throwing studies show tip speed built from trunk, upper arm and forearm contributions (Putnam 1993; Hirashima 2008, doi:10.1016/j.jbiomech.2008.06.014). The condition is **timing** (that is M): each part must peak as the one before it slows. Late or early, part of the sum is lost. |
 | **P**: Precision | Throwing paper into a bin from 10 inches vs 10 feet | A fixed aiming error misses by more the farther the target is. Going faster makes the miss bigger (the speed–accuracy trade-off). | **Partly.** The trade-off is real (Freeston 2015, doi:10.2466/25.30.PMS.121c13x4). **But a short strike hits with less force than a long one, every time** (Bolander 2009, PMC3879635). So say "more accurate, less wind-up: that's the trade", never "the inch punch is stronger". |
 | **H**: Hardness | A stacked tower stands; a bent one folds | "Hard" is mostly **alignment**: force that runs straight through the bones. Bone also gets stronger under small, regular loads. | **Partly.** Bone adapts to a few impacts a day (Umemura 1997, doi:10.1359/jbmr.1997.12.9.1480; Turner 1998). Microfractures are the **injury**, not the training (Hoenig 2022). **Head conditioning is contradicted**: repeated head impacts damage the brain in proportion to how many there are (Lipton 2013, doi:10.1148/radiol.13130545; Mackay 2019 *NEJM*, doi:10.1056/NEJMoa1908483). |
 | **O**: Oscillation | A dancer who never plants both feet | Loose joints (head, shoulders, waist, elbows, knees). **One foot holds, one foot steers** (Tai Chi 虚实: rarely both feet loaded). **One hand guides, one hand strikes** (Wing Chun). Together they turn his push into your next move. | **Partly.** Experts are not faster on raw reaction time. They **read the attack earlier** from the opponent's body (Mori 2002, doi:10.1016/s0167-9457(02)00103-3). So the speed is trained perception plus practised coordination, not "body instead of brain". |
 
-The motto under all four letters: **to maximise impact and calling is to minimise cost and weariness.**
+**How V is trained (the ladder).** One stage at a time, each with its own number, then stacked:
+
+| Stage | Drill (no partner) | Measured |
+|---|---|---|
+| v0 core | hip-and-trunk turn with arms folded, a light stick across the shoulders; the stick's end is the speedometer | stick-end speed (phone slow-mo, 240 fps, tape mark on the stick end) |
+| v1 elbow · knee | trunk still (back against a wall), elbow strike to a hanging towel; knee lift to a held pad | towel or pad speed |
+| v2 hand · foot | elbow fixed on a table, flick the hand; seated snap kick from the knee | fingertip / toe speed |
+| stack | the full strike: v0 → v1 → v2 in one motion | tip speed, plus the **stacking ratio** = v_total ÷ (v0 + v1 + v2) |
+
+The stacking ratio is the new number in the series: below 1 is speed lost to bad timing; training should push it toward 1. It also makes the claim falsifiable: if the ratio does not rise with practice, the ladder is not working.
+
+The motto under all five letters: **to maximise impact and calling is to minimise cost and weariness.**
 
 ## §0 The request, judged
 
@@ -63,6 +75,13 @@ Every episode has the same shape: **demo first (no talk for 10 s) → the number
 - **Music:** about 90 BPM; one layer joins per body level.
 - **Safety:** "Soft ball, open space."
 - **Honesty line:** "Scientists found this in throwing decades ago. JMA just names it for your body."
+
+### EP1b · V · "Add the Speeds" (filmed in the same session as EP1)
+- **Moves:** the three ladder drills above, then the full strike to a hanging towel.
+- **Number:** the three stage speeds on screen as bars that stack, then the real full-strike bar next to the sum; the gap is "speed lost to timing". Same 240 fps phone and tape dots as EP1.
+- **Laugh:** all three stages fired at once with no order: arms and legs everywhere, towel barely moves. Then in order: the towel snaps.
+- **Safety:** "Towel, not a face. Warm up first."
+- **Honesty line:** "Speeds only add when each part fires in turn. That timing is the M."
 
 ### EP2 · P · "10 Inches vs 10 Feet" (**film this one first**)
 - **Moves:** Wing Chun short punch vs a long jab. The bridge is a layup vs a half-court shot.
