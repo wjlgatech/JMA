@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed (2026-12-25, night)
+- `docs/PLAYBOOK.md` §6 gains five outreach lessons (Gmail connector wraps links; compose-link length limit; read the inbox before a follow-up; friendship before fee; inner work by method). `docs/STATUS.md` records the outreach round. **Why:** each cost a resend or a near-miss today.
+
 ### Added (2026-12-25)
 - `docs/CHAMPIONS.md`: the collaboration offer to champions, stage-labelled (measured method, family audience, AI coach, a curriculum chapter), with an ask ladder from taste it to build together. **Why:** Paul wants the invitation to read as a professional upgrade for them.
 

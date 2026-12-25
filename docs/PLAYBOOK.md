@@ -47,6 +47,19 @@
 - **Look for the published business channel before writing a DM.** Chinese public figures put a 商务合作 email or an
   agent's WeChat ID in their verified Weibo bio (most did, 2026-12-24); write there first, organisation routes only.
 - Say where JMA is (Palo Alto, Silicon Valley), never an affiliation it lacks (no "Stanford-based").
+- **An email with a link never goes through the Gmail connector.** It rewrites every link into a `google.com/url?q=…`
+  redirect (plain text, HTML and drafts alike; 4 RAW tests, 2026-12-25), and google.com does not open in mainland China.
+  Send from Gmail's own composer (a prefilled `view=cm` link, Paul presses Send), then read the sent copy and grep for
+  `google.com/url`. *Why:* 7 invitations to Chinese champions went out with dead links and had to be resent.
+- **A prefilled Gmail link breaks past ~8,000 characters** ("Bad Request"). Chinese triples when URL-encoded, so a
+  letter over ~1,400 Chinese characters gets a button that copies the text and opens compose with To + Subject only.
+- **Read the inbox before every follow-up.** A team had already said no when our follow-up went out; a short thank-you,
+  sent the same hour, kept it gracious.
+- **Lead with friendship, not a fee, and honour the answer.** Offer a short call at our cost, state that there is no fee
+  budget (travel "possible, not promised"), leave commercial work for later. When a team says no twice, stop: re-open
+  only with something real to show (a class video), months later.
+- **Inner work is said by method, never by person:** randomised sites, blinded analysis, outcomes fixed in advance,
+  negative results reported, independent labs; hypotheses, not claims. The founding member approved the wording.
 
 ## 7. Page flow (futuremake.io/jma)
 - Three levels, ONE page: a **Keep going** button ends Level 1 and Level 2 and opens the next level right where the reader

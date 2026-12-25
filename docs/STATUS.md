@@ -1,6 +1,13 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-25 (evening).
+Updated 2026-12-25 (night).
+
+- ✅ done (2026-12-25 night): the 7 follow-ups resent with direct links (the first copies carried Google redirects
+  that do not open in China); 4 more invitations sent to mission-driven champions and organisations, each tying JMA to
+  their own mission and adding the inner-work research (method only, member approved). One champion's team declined
+  with warmth; closed, re-open only with a class video. One foundation address bounced; a social DM went instead.
+  Lessons in [PLAYBOOK.md](PLAYBOOK.md) §6.
+- ⏭ next (agent): read replies 2026-12-26 and draft answers for Paul; the follow-up round 2027-01-01.
 
 - ✅ done (2026-12-25 evening): 7 invitation emails sent (champions, their teams and a foundation); each carries the
   career-upgrade offer (`CHAMPIONS.md`), clickable credentials and the permanent join page. Follow-up due 2027-01-01.
