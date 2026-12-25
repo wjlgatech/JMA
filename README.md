@@ -54,6 +54,8 @@ explanation as cards instead of a voice-over, and what partners pay for: [docs/J
 The WeChat group (a kitchen with a fixed dinner time, not a billboard): who it serves first, why practice groups
 live or die, and how people find it: [docs/GROUP.md](docs/GROUP.md).
 The goals as numbers that can fail (the 60-second test, the bridges, the champion invitation): [docs/SMART.md](docs/SMART.md).
+
+The body as a whip, in four letters (Momentum · Precision · Hardness · Oscillation), with five demo episodes and what the evidence says about each: [docs/VIDEO_MVPHO.md](docs/VIDEO_MVPHO.md). How a JMA piece gets made, lesson by lesson: [docs/PLAYBOOK.md](docs/PLAYBOOK.md).
 Where each piece stands (shipped · draft · next · Paul decides) lives in `data/jma.json` → `jma101` and shows on
 [futuremake.io/jma](https://futuremake.io/jma).
 

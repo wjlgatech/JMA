@@ -2,6 +2,9 @@
 
 Updated 2026-12-24.
 
+- ✅ done (2026-12-24, night): MVPHO video plan ([VIDEO_MVPHO.md](VIDEO_MVPHO.md)) and an 88 s review cut in EN and 中文 from the 12-16 footage (`~/Movies/JMA-2026-12-16-movement-mv/mvpho/`); lessons in [PLAYBOOK.md](PLAYBOOK.md); the article series passed two fresh reviews (agentic-portfolio PR #789).
+- ✋ Paul (direction · eval): drop forehead conditioning (recommended); watch the review cut; film EP2 "10 Inches vs 10 Feet" (a pillow, a sticky note, a phone).
+
 - ✅ done (2026-12-24): goals made SMART ([SMART.md](SMART.md)); the 3-part article series *Joyful Martial Arts* written for the portfolio (agentic-portfolio PR, 7 languages); champion dossier kept owner-only.
 - ✋ Paul (direction): pick the first champion route from the dossier and approve the invitation text before anything is sent.
 

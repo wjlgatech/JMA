@@ -11,6 +11,9 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | `GOAL.md` · `docs/DECISIONS.md` · `docs/STATUS.md` | The 10X contract, the decision log, and where to resume. |
 | `docs/GROUP.md` | The WeChat group strategy: cases and root causes, the first audience (parents of kids 6–14 via churches and Chinese schools), channels with platform rules, the 30-day targets and the kill line. |
 | `docs/JMA101.md` | The first filmed session: three levels, two audiences, cards built with ContentFactory `explain`, paid grades (attention, never access). Footage stays out of git. Status board: `data/jma.json` → `jma101` (states `shipped · draft · next · yours`, gated by `make check`). |
+| `docs/SMART.md` | The goals as numbers that can fail, the champion rubric and the ecosystem leverage table. |
+| `docs/VIDEO_MVPHO.md` · `scripts/mvpho_cut.py` | The MVPHO video plan (evidence per letter, 5 episodes, safety red lines) and the review-cut builder (`python3 -I scripts/mvpho_cut.py en` or `zh`; segments are data at the top; reads `~/Movies/JMA-2026-12-16-movement-mv/shorts/src/`, writes `mvpho/`). Footage stays out of git. |
+| `docs/PLAYBOOK.md` | How a JMA piece gets made: read before the next article, video or invitation. |
 
 Hard rules:
 - Name: JMA = Joyful Martial Arts = 歡樂武道; song 《欢乐颂》. Never JLM, 喜乐武术, 快乐武术, 快乐武学, "a free martial art".
