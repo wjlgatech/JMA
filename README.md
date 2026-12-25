@@ -55,7 +55,7 @@ The WeChat group (a kitchen with a fixed dinner time, not a billboard): who it s
 live or die, and how people find it: [docs/GROUP.md](docs/GROUP.md).
 The goals as numbers that can fail (the 60-second test, the bridges, the champion invitation): [docs/SMART.md](docs/SMART.md).
 
-The body as a whip, in five letters (Momentum · Velocity · Precision · Hardness · Oscillation; V = train core, elbow-knee and hand-foot speeds separately, then stack them: v_total = v0 + v1 + v2), with six demo episodes and what the evidence says about each: [docs/VIDEO_MVPHO.md](docs/VIDEO_MVPHO.md). How a JMA piece gets made, lesson by lesson: [docs/PLAYBOOK.md](docs/PLAYBOOK.md).
+The body as a whip, in five letters (Momentum · Velocity · Precision · Hardness · Oscillation; V = train core, elbow-knee and hand-foot speeds separately, then stack them: v_total = v0 + v1 + v2), with six demo episodes and what the evidence says about each: [docs/VIDEO_MVPHO.md](docs/VIDEO_MVPHO.md). The SBRO week (shaking · bouncing · rotating · oscillating), seven days of clips to one film: [docs/SEVEN_DAYS.md](docs/SEVEN_DAYS.md). How a JMA piece gets made, lesson by lesson: [docs/PLAYBOOK.md](docs/PLAYBOOK.md).
 Where each piece stands (shipped · draft · next · Paul decides) lives in `data/jma.json` → `jma101` and shows on
 [futuremake.io/jma](https://futuremake.io/jma).
 
