@@ -2,7 +2,13 @@
   "_note": "Written by `syndicate`; edit through the command, not by hand.",
   "posts": {
     "jma-60s-test": {
-      "approved": [],
+      "approved": [
+        {
+          "version": 1,
+          "by": "Paul",
+          "at": "2026-12-25T05:39:36.854Z"
+        }
+      ],
       "outlets": {
         "wechat": {
           "prediction": {

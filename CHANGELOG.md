@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed (2026-12-25)
+- MVPHO gains **V for Velocity** (Paul): train core (v0), elbow-knee (v1) and hand-foot (v2) speeds separately, then stack them (v_total = v0 + v1 + v2, relative velocities along the chain). New ladder table, a **stacking ratio** (v_total ÷ sum of stages) as the falsifiable number, and episode EP1b. `social/` post `jma-60s-test` v1 approved by Paul.
+
 - Milestone `by` dates and tripwire dates follow AIW's 12-week reset (Day 1 = 2026-12-28): M1 2027-01-24, M2 2027-02-28, M3 2027-03-21 (week numbers unchanged).
 
 ### Added
