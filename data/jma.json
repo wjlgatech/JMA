@@ -594,6 +594,17 @@
       }
     },
     {
+      "url": "/play/jma-join.html",
+      "label": {
+        "en": "Join the JMA WeChat group in Palo Alto",
+        "zh": "加入歡樂武道 Palo Alto 微信群"
+      },
+      "why": {
+        "en": "This week's code, and a 15-minute booking if it has expired.",
+        "zh": "这周的进群二维码；过期了就约 15 分钟，直接拉你进群。"
+      }
+    },
+    {
       "url": "/videos#godplay-2",
       "label": {
         "en": "Watch SBRO: the four body moves (plays in China)",

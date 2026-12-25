@@ -7,6 +7,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- The join link futuremake.io/jma-join in `data/jma.json` links and the README. **Why:** the WeChat group QR expires every 7 days; invitations need an address that outlives it.
+- PLAYBOOK §6 (invitations: permanent join page, business channel before DM, no false affiliation) and §7 (one-page click-through across the 3 levels). **Why:** Paul, 2026-12-24: "no need to go back up to click the 3 tags."
+
 ### Added (2026-12-24)
 - `docs/VIDEO_MVPHO.md` + `scripts/mvpho_cut.py`: the MVPHO video plan. It has an evidence table per letter (M supported; P, H and O partly; head conditioning contradicted), five episodes each with an on-screen number, a laugh beat, a music cue and a safety line, and an 88 s review cut (EN and 中文) built from the 2026-12-16 footage. **Why:** Paul plans demo videos of his MVPHO lens. The research corrected two claims before filming (a short strike is more accurate but less forceful; experts read the attack sooner, they don't react faster), and the physician vetoed forehead conditioning. O follows Paul's definition: loose joints, one foot holds while one steers (Tai Chi 虚实), one hand guides while one strikes (Wing Chun).
 - `docs/PLAYBOOK.md`: how a JMA piece gets made, the lessons from the first article series (evidence before drafting, safe messaging, fresh reviewers, quotes verified, description-style link text, commit identity Vercel knows, review fixes before translation). **Why:** so the next piece starts from these lessons instead of rediscovering them.

@@ -41,3 +41,15 @@
 - Articles first, invitations after, and the invitation carries the live links.
 - Gmail **drafts only**; nothing is sent until Paul has read the exact text and says send.
 - The dossier about named people stays owner-only.
+- **A WeChat group QR code dies after 7 days; an invitation must outlive it.** Send the permanent page futuremake.io/jma-join
+  (agentic-portfolio `public/play/jma-join.{html,json}` + `jma-join-qr.png`), which shows this week's code and, past
+  `valid_until`, a 15-minute booking instead of a dead code. Each week, replace the PNG and `valid_until` together.
+- **Look for the published business channel before writing a DM.** Chinese public figures put a 商务合作 email or an
+  agent's WeChat ID in their verified Weibo bio (most did, 2026-12-24); write there first, organisation routes only.
+- Say where JMA is (Palo Alto, Silicon Valley), never an affiliation it lacks (no "Stanford-based").
+
+## 7. Page flow (futuremake.io/jma)
+- Three levels, ONE page: a **Keep going** button ends Level 1 and Level 2 and opens the next level right where the reader
+  is (hint-kit v1.3: a level button outside the switch opens its level in place; `data-level-max` hides it once used). The
+  1·2·3 switch stays pinned. Paul, 2026-12-24: "no need to go back up to click the 3 tags." Gate: agentic-portfolio
+  `scripts/test-jma.mjs` (`data-jma-more`).

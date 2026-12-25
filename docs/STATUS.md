@@ -2,6 +2,12 @@
 
 Updated 2026-12-24.
 
+- ✅ done (2026-12-24, late): futuremake.io/jma-join, a permanent WeChat join page (agentic-portfolio #792); /jma is
+  one-page click-through, Keep going ends L1 and L2 (#794, hint-kit v1.3 re-copied: honeycomb #41, eden #38, collab #11);
+  invitation drafts in Gmail and the route list live only in the owner-only dossier. Nothing sent.
+- ✋ Paul (direction): approve the first wave of invitations (list in the dossier); rename the WeChat group to 歡樂武道.
+- ⏭ next (agent): every Sunday, swap the group QR (`jma-join-qr.png` + `valid_until`) once Paul hands over the new code.
+
 - ✅ done (2026-12-24, night): MVPHO video plan ([VIDEO_MVPHO.md](VIDEO_MVPHO.md)) and an 88 s review cut in EN and 中文 from the 12-16 footage (`~/Movies/JMA-2026-12-16-movement-mv/mvpho/`); lessons in [PLAYBOOK.md](PLAYBOOK.md); the article series passed two fresh reviews (agentic-portfolio PR #789).
 - ✋ Paul (direction · eval): drop forehead conditioning (recommended); watch the review cut; film EP2 "10 Inches vs 10 Feet" (a pillow, a sticky note, a phone).
 
