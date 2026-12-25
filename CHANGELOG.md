@@ -8,6 +8,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (2026-12-25)
+- `docs/CHAMPIONS.md`: the collaboration offer to champions, stage-labelled (measured method, family audience, AI coach, a curriculum chapter), with an ask ladder from taste it to build together. **Why:** Paul wants the invitation to read as a professional upgrade for them.
+
+### Added (2026-12-25)
 - `docs/SEVEN_DAYS.md`: the SBRO week (12/26 → 1/1). Daily clips Paul records, the number each day measures, and the day-7 film whose test is a rising stacking ratio. **Why:** Paul asked for a 7-day plan with a big end result, first principles, and SBRO as the way to explore.
 
 ### Changed (2026-12-25)

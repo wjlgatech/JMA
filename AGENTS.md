@@ -14,6 +14,7 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | `docs/SMART.md` | The goals as numbers that can fail, the champion rubric and the ecosystem leverage table. |
 | `docs/VIDEO_MVPHO.md` · `scripts/mvpho_cut.py` | The MVPHO video plan (evidence per letter incl. V = stacked velocities, 6 episodes, safety red lines) and the review-cut builder (`python3 -I scripts/mvpho_cut.py en` or `zh`; segments are data at the top; reads `~/Movies/JMA-2026-12-16-movement-mv/shorts/src/`, writes `mvpho/`). Footage stays out of git. |
 | `social/` (posts/<id>/post.json · ledger.json · policy.json) | One post → every outlet via ContentFactory `syndicate` (skill `/syndicate`). Never publish, or record `published`, without `syndicate approve --by Paul`. |
+| `docs/CHAMPIONS.md` | The offer to champions. Keep stage labels honest; no affiliation claims; no named targets here. |
 | `docs/SEVEN_DAYS.md` | The SBRO week: daily clip list, the number per day, the day-7 film. Each night: measure, cut, add to `social/`. |
 | `docs/PLAYBOOK.md` (§7 page flow: one-page click-through; §6 invitations: jma-join, business channel first) | How a JMA piece gets made: read before the next article, video or invitation. |
 
