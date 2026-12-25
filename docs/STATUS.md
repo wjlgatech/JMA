@@ -1,6 +1,9 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-17.
+Updated 2026-12-24.
+
+- ✅ done (2026-12-24): goals made SMART ([SMART.md](SMART.md)); the 3-part article series *Joyful Martial Arts* written for the portfolio (agentic-portfolio PR, 7 languages); champion dossier kept owner-only.
+- ✋ Paul (direction): pick the first champion route from the dossier and approve the invitation text before anything is sent.
 
 - ✅ done (2026-12-17, evening): cards drafted for all three takes (main 15 · cool-down 5 · fun 7) and the 6 L1 shorts
   (one per principle) cut and rendered in 中文 + EN, all in `~/Movies/JMA-2026-12-16-movement-mv/` (`cards/`, `shorts/`);

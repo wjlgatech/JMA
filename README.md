@@ -53,6 +53,7 @@ How one session becomes shorts, a 10-minute lesson and the full recording, in En
 explanation as cards instead of a voice-over, and what partners pay for: [docs/JMA101.md](docs/JMA101.md).
 The WeChat group (a kitchen with a fixed dinner time, not a billboard): who it serves first, why practice groups
 live or die, and how people find it: [docs/GROUP.md](docs/GROUP.md).
+The goals as numbers that can fail (the 60-second test, the bridges, the champion invitation): [docs/SMART.md](docs/SMART.md).
 Where each piece stands (shipped · draft · next · Paul decides) lives in `data/jma.json` → `jma101` and shows on
 [futuremake.io/jma](https://futuremake.io/jma).
 
