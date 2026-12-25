@@ -7,6 +7,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-24)
+- `docs/VIDEO_MVPHO.md` + `scripts/mvpho_cut.py`: the MVPHO video plan. It has an evidence table per letter (M supported; P, H and O partly; head conditioning contradicted), five episodes each with an on-screen number, a laugh beat, a music cue and a safety line, and an 88 s review cut (EN and 中文) built from the 2026-12-16 footage. **Why:** Paul plans demo videos of his MVPHO lens. The research corrected two claims before filming (a short strike is more accurate but less forceful; experts read the attack sooner, they don't react faster), and the physician vetoed forehead conditioning. O follows Paul's definition: loose joints, one foot holds while one steers (Tai Chi 虚实), one hand guides while one strikes (Wing Chun).
+- `docs/PLAYBOOK.md`: how a JMA piece gets made, the lessons from the first article series (evidence before drafting, safe messaging, fresh reviewers, quotes verified, description-style link text, commit identity Vercel knows, review fixes before translation). **Why:** so the next piece starts from these lessons instead of rediscovering them.
+- `docs/SMART.md`: JMA's goals made SMART (the 60-second test, the science and character bridges, the teaching chain, one champion session, the front door), each with a number that can fail and a date, plus the champion-selection rubric and what each FutureMake door gives a partner. **Why:** Paul's WeChat post set the bar and the vision; he asked to make them SMART from evidence and Palo Alto's real pains before inviting champions. The named-person dossier stays owner-only, outside this public repo.
+
 ### Added (2026-12-23)
 - `docs/GROUP.md`: the WeChat group strategy: which practice groups lasted or died and why, the first audience (Bay Area Chinese parents of kids 6–14, reached through church fellowships and Chinese schools), and channels with their platform rules (RedNote bans WeChat QR codes; WeChat bans share-for-reward). **Why:** Paul opened the group and asked who it is for and how it grows.
 
