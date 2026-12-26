@@ -7,6 +7,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-26)
+- `docs/CONSTITUTION.md` (the Articles of JMA, v0 draft, en + 中文) and `docs/CONSTITUTION_RESEARCH.md` (why each line exists). **Why:** Paul asked for a founding charter in the US Constitution's method; a charter written while the group is days old keeps founder power, child safety and change rules explicit before the first dispute.
+
+### Investigated / Rejected (2026-12-26)
+- One long manifesto that is both charter and article: rejected; a charter people sign must fit one page, the "why" goes in a separate article (the Federalist Papers split).
+- A final v1 now: rejected; the 1787 Constitution was the lesson of the failed Articles of Confederation, so v0 now, v1 after the first real dispute or 90 days.
+
 ### Decided (2026-12-25, late)
 - WeChat path B (family member's personal 订阅号, Paul operates) recorded in `docs/DECISIONS.md`; `docs/STATUS.md` updated. **Why:** Paul chose B; it is free and fast, and removes the LLC paperwork blocker.
 

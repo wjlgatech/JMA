@@ -16,6 +16,7 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | `social/` (posts/<id>/post.json · ledger.json · policy.json) | One post → every outlet via ContentFactory `syndicate` (skill `/syndicate`). Never publish, or record `published`, without `syndicate approve --by Paul`. |
 | `docs/CHAMPIONS.md` | The offer to champions. Keep stage labels honest; no affiliation claims; no named targets here. |
 | `docs/SEVEN_DAYS.md` | The SBRO week: daily clip list, the number per day, the day-7 film. Each night: measure, cut, add to `social/`. |
+| `docs/CONSTITUTION.md` · `docs/CONSTITUTION_RESEARCH.md` | The Articles of JMA (v0 DRAFT, not ratified; ≤1,000 words, en + 中文): six ends, Article I safety (strengthen-only), listed powers, founder power ends 2027-07-26, change by 2/3 after 7 days, 10 families ratify. The research file says why each line exists (US method, institutions that lasted, California law ⚖️). Never name an app, place or person in the Articles. |
 | `docs/PLAYBOOK.md` (§7 page flow: one-page click-through; §6 invitations: jma-join, business channel first) | How a JMA piece gets made: read before the next article, video or invitation. |
 
 Hard rules:

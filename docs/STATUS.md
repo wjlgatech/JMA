@@ -1,6 +1,11 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-25 (late night).
+Updated 2026-12-26.
+
+- ✅ done (2026-12-26): the Articles of JMA v0 drafted ([CONSTITUTION.md](CONSTITUTION.md), en + 中文, 837 words / 1,077 字) with research ([CONSTITUTION_RESEARCH.md](CONSTITUTION_RESEARCH.md)). Reply check: no human replies yet; Bruce Lee Foundation auto-reply only.
+- ✋ Paul: three decisions (who is a member; inner work faith-neutral?; founder power ends 2027-07-26?); AirDrop the parents-group screenshots.
+- ⏭ next (agent): fold the parents-group lessons into the article that explains the Articles; then the families ratify (10 signatures).
+- ⏸ parked by Paul: WeChat 订阅号 registration and the admin QR for the family member.
 
 - ✅ done (2026-12-25 late): WeChat path B chosen ([DECISIONS.md](DECISIONS.md)); the LLC certificate is no longer
   needed for WeChat. One more champion reached by Facebook message; a teammate of a champion whose team said no is
