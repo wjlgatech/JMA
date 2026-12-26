@@ -2,7 +2,7 @@
 
 Updated 2026-12-26.
 
-- ✅ done (2026-12-26): the Articles of JMA v0 drafted ([CONSTITUTION.md](CONSTITUTION.md), en + 中文, 837 words / 1,077 字) with research ([CONSTITUTION_RESEARCH.md](CONSTITUTION_RESEARCH.md)). Reply check: no human replies yet; Bruce Lee Foundation auto-reply only.
+- ✅ done (2026-12-26): the Articles of JMA v0 drafted ([CONSTITUTION.md](CONSTITUTION.md), en + 中文, 837 words / 1,077 字) with research ([CONSTITUTION_RESEARCH.md](CONSTITUTION_RESEARCH.md)). Reply check: no human replies yet; Bruce Lee Foundation auto-reply only. The parents-group case (founder removed from a 500-member school group for repeated posting) is folded in as v0's first test: words count for the 60-second bar, guests keep other houses' rules, freedom with its price, no removal by one person (research §5).
 - ✋ Paul: three decisions (who is a member; inner work faith-neutral?; founder power ends 2027-07-26?); AirDrop the parents-group screenshots.
 - ⏭ next (agent): fold the parents-group lessons into the article that explains the Articles; then the families ratify (10 signatures).
 - ⏸ parked by Paul: WeChat 订阅号 registration and the admin QR for the family member.

@@ -8,6 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (2026-12-26)
+- Articles v0 gain four clauses from the first real case (the founder removed from a school parents' group for repeated posting): the 60-second bar covers words (II.1), guests keep other houses' rules (II.4), freedom with its price and the right to leave (III.4), no removal by one person (IV.5); case written up without names in `docs/CONSTITUTION_RESEARCH.md` §5. **Why:** a charter is the lesson of a real failure, and this one came before anyone signed.
 - `docs/CONSTITUTION.md` (the Articles of JMA, v0 draft, en + 中文) and `docs/CONSTITUTION_RESEARCH.md` (why each line exists). **Why:** Paul asked for a founding charter in the US Constitution's method; a charter written while the group is days old keeps founder power, child safety and change rules explicit before the first dispute.
 
 ### Investigated / Rejected (2026-12-26)
