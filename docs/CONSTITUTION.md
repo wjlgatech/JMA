@@ -15,7 +15,7 @@ possible but slow, and get consent before it counts.
 ## Preamble
 
 We, the families of Joyful Martial Arts, in order to **keep every child safe**, **grow calm before force**,
-**train parent and child together**, **keep it free and open to all**, **test what we teach**, and **pass it
+**train parent and child together**, **keep it free and open to all, forced on no one**, **test what we teach**, and **pass it
 on better than we received it**, make these Articles for ourselves and for the families after us.
 
 Every rule we ever add must serve at least one of these six ends. A rule that serves none is void.
@@ -41,12 +41,15 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 ## Article II · The practice
 
 1. **The entry bar:** defuse a hostile attack in 30–60 seconds; able to control a person, and able to
-   hold back. Restraint is graded with the same weight as control.
+   hold back. Restraint is graded with the same weight as control. The bar holds for words as much as
+   for fists, in a chat as much as on the mat.
 2. **Test, don't argue.** Any technique or teaching may be changed, by anyone, by showing on the mat
    that the new way works better. No teacher, style or text is beyond test, this one included.
 3. **What we will not become:** we do not train for medals, we hold no contest that rewards hurting
    someone, and we promise practice and values, not proven results we have not measured.
-4. **Body, mind and spirit.** The practice joins the body, the sciences and the inner life. The inner
+4. **Guests in other houses.** In every group or place that is not JMA's, we keep its rules. We share
+   JMA where it is welcome and with those who ask; we never flood a space, and a "no" ends the matter.
+5. **Body, mind and spirit.** The practice joins the body, the sciences and the inner life. The inner
    work is open to every family and tradition; no one is required to hold any faith.
 
 ## Article III · Members and voice
@@ -56,6 +59,9 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
    and every objection raised by anyone gets an answer in writing.
 3. **Rank is attention, never access.** A higher rank means more duty to serve and teach. It never
    brings more say over children, or any exception to Article I.
+4. **Freedom with its price.** Each member's beliefs, speech and way of life are their own choice and
+   their own responsibility. We may disagree with a choice and still defend the right to make it.
+   Anyone may leave at any time, with no hard feelings.
 
 ## Article IV · Roles (only the powers written here)
 
@@ -67,6 +73,9 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
    itself, and the families elect a **council of three parents** for one-year terms, at most two in a row.
 4. **Money:** JMA is free. It accepts no money until it has a fiscal sponsor or its own nonprofit.
    Anyone who would gain from a decision says so and steps out of it.
+5. **No one is removed by one person alone.** A member first hears the concern privately and gets one
+   chance to change; then two of the three roles decide, never someone who is part of the dispute.
+   A breach of Article I is the exception: safety first, process after.
 
 ## Article V · Change
 
@@ -101,7 +110,7 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 
 ## 序言
 
-我们歡樂武道的各个家庭，为了**让每个孩子安全**、**先练稳再练狠**、**家长孩子一起练**、**永远免费、对所有人开放**、
+我们歡樂武道的各个家庭，为了**让每个孩子安全**、**先练稳再练狠**、**家长孩子一起练**、**永远免费、对所有人开放、不强加于人**、
 **教什么就验什么**、**传下去要比接过来时更好**，为自己、也为后来的家庭，立下这份章程。
 以后加的每一条规矩，至少要服务这六个目的之一；一个都不服务的，作废。
 
@@ -116,16 +125,18 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 
 ## 第二条 · 怎么练
 
-1. **入门及格线：** 30–60 秒化解恶意攻击，制得住人，也收得住手。“收得住”和“制得住”一样计分。
+1. **入门及格线：** 30–60 秒化解恶意攻击，制得住人，也收得住手。“收得住”和“制得住”一样计分。这条线管拳头，也管嘴；管垫子上，也管群里。
 2. **用实练说话，不靠嘴。** 任何招式、任何说法，谁都能改，只要在垫子上证明新办法更好。没有哪位老师、哪个门派、哪段文字不能验，这份章程也一样。
 3. **我们不变成什么：** 不为奖牌练，不办奖励伤人的比赛，只承诺练习和价值观，不吹没测过的效果。
-4. **身、心、灵。** 练习把身体、科学和内心连在一起。内修向所有家庭、所有传统开放，不要求任何人信什么。
+4. **在别人家做客。** 凡不是歡樂武道的群和地方，都守人家的规矩。只在受欢迎的地方、对主动问的人介绍歡樂武道；从不刷屏，人家说“不”，就到此为止。
+5. **身、心、灵。** 练习把身体、科学和内心连在一起。内修向所有家庭、所有传统开放，不要求任何人信什么。
 
 ## 第三条 · 会员和发言权
 
 1. 至少参加过一次练习的家庭就是**会员家庭**，一家一票。
 2. **最小的也要说话。** 孩子们有自己的圈子；改任何东西前先问他们，任何人提的反对意见都要书面回答。
 3. **段位换来的是责任，不是特权。** 段位越高，越要服务和教人；但绝不因此多管孩子，也不能例外于第一条。
+4. **自由，连同它的代价。** 每个会员信什么、说什么、怎么过日子，都是自己的选择，也自己担责任。我们可以不赞同你的选择，但力挺你做选择的权利。任何人随时可以离开，不伤和气。
 
 ## 第四条 · 角色（只有写在这里的权力）
 
@@ -133,6 +144,7 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 2. 这些角色只能决定本条写明的事，其余都归会员家庭。
 3. **发起人**的最终决定权到 **2027-07-26** 自动结束；之后由家庭选出**三位家长组成的理事会**，一年一任，最多连任两届。
 4. **钱：** 歡樂武道免费。在有财务托管方或自己的非营利机构之前，一分钱不收。谁能从某个决定里得利，就先说明，并回避。
+5. **请人离开，不由一个人说了算。** 先私下把问题讲清楚，给一次改的机会；再由三个角色中的两位决定，当事人不参与。违反第一条例外：先保安全，再走程序。
 
 ## 第五条 · 怎么改
 

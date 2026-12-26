@@ -76,11 +76,31 @@ Two honesty notes from the research:
 | 70 years | Founders gone; WeChat gone; today's kids are grandparents | Text names no app, place or person; six ends + Article I + Art. V are all that must carry |
 | 700 years | Languages shift; only re-done practice survives (Ise, Benedict) | Re-founding day: each generation re-derives the Articles in its own words and keeps what it understood |
 
-## 5 · Decisions still open (Paul's)
+## 5 · The first test case (2026-12-26), before anyone signed
+
+What happened, without names. A school parents' group of 500 allows only school news. The founder posted about JMA
+there several times. Parents objected; the founder answered with a dare ("compete with me, in letters, science or
+martial arts"). One parent named the real problem: not the ideas, but repeated posting, provoking people, and no sense
+of the group's boundary. The group owner removed the founder. The same owner is a member of the JMA group, and wrote
+there: people who are interested have already joined the small group; let others be others and yourself be yourself;
+serve those who want it.
+
+| What the case showed | US-method reading | Clause added or changed |
+|---|---|---|
+| A verbal attack came, and the reply was a counter-attack, not a defuse | The founder failed JMA's own entry bar, in words; the bar must say it covers words | II.1: "words as much as fists, in a chat as much as on the mat" |
+| Every group has its own rules, and its owner enforces them | Federalism: each house governs itself; a member of two houses keeps the rules of each | II.4: guests in other houses; share only where welcome; a "no" ends it |
+| "Let others be others" and opt-in (those interested had already joined) | Consent of the governed; liberty includes the liberty to say no | Preamble end 4: "forced on no one"; III.4: freedom with its price, and the right to leave |
+| The founder's own line in the JMA group: JMA puts freedom first; I may disagree with your choice and still defend your freedom | First Amendment; freedom paired with responsibility for the choice | III.4 |
+| Removal came from one person (her right in her group) | Due process: hearing, a chance to change, a decision not made by a party to the dispute | IV.5: no one is removed by one person alone; Article I breaches excepted |
+
+The honest lesson for the article: the charter did not come from theory. Its first case is the founder's own miss,
+and the person who enforced the other house's rules is already inside JMA. That is the story to tell, kindly, with
+no names.
+
+## 6 · Decisions still open (Paul's)
 
 1. Member = a family that has trained at least once (drafted) or everyone in the group?
 2. Inner work: faith-neutral in the Articles, personal in the founder's story (drafted)?
 3. Founder-steward final say until 2027-07-26, then a council of three (drafted)?
 
-The parents-group conversation of 2026-12-25/26 is the next input: its lessons go into the article that explains
-these Articles (our *Federalist Papers*), with no private names in this public repo.
+Next: the article that explains these Articles (our *Federalist Papers*), opening with §5, with no private names.
