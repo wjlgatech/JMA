@@ -14,6 +14,11 @@ possible but slow, and get consent before it counts.
 
 ## Preamble
 
+**Our purpose.** JMA exists to heal, to give hope, and to make body, mind and spirit flourish; to lift each
+person's taste, vision and awareness to a higher level; and to take every martial art and sport apart to its first
+principles, compress them into a few simple, powerful ones, and rebuild rich new expressions from them. We do not
+claim to know the first principles; we search for them together.
+
 We, the families of Joyful Martial Arts, in order to **keep every child safe**, **grow calm before force**,
 **train parent and child together**, **keep it free and open to all, forced on no one**, **test what we teach**, and **pass it
 on better than we received it**, make these Articles for ourselves and for the families after us.
@@ -22,33 +27,31 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 
 ## Article I · Safety (the core: it can be made stronger, never weaker)
 
-1. **Two adults, always in sight.** At least two adults are present at every session. No adult is alone
-   with a child who is not their own: not in a room, not in a car, not in a private message. Every
-   contact can be seen and interrupted.
+1. **Two adults, always in sight.** At least two adults at every session. No adult is alone with another's
+   child: not in a room, a car or a private message. Every contact can be seen and interrupted.
 2. **Children are reached through parents.** Messages to a child go to the parent, or to a group that
    includes the parent.
 3. **Report outward.** Anyone who suspects a child is being harmed reports it to the police or child
-   protective services. JMA never settles such a matter by itself.
-4. **No blows to the head.** No intentional head contact and no full-contact sparring. A child with a
-   possible concussion, fainting or chest symptom stops for the day and returns only with written
-   medical clearance.
-5. **Leaders are checked first.** Anyone who leads sessions, or spends 16+ hours a month or 32+ hours a
-   year with the children, completes child-abuse-reporting training and a background check before
-   doing so, and concussion and cardiac-arrest training before leading.
-6. **Faces are the family's.** No child's face or name is posted publicly without the parent's separate,
-   written consent, which they can withdraw at any time and which is never a condition of joining.
+   protective services. JMA never settles it alone.
+4. **No blows to the head.** No intentional head contact, no full-contact sparring. A possible concussion,
+   fainting or chest symptom ends the child's day; they return only with written medical clearance.
+5. **Leaders are checked first.** Anyone who leads, or spends 16+ hours a month or 32+ a year with the
+   children, first completes abuse-reporting training, a background check, and concussion and
+   cardiac-arrest training.
+6. **Faces are the family's.** No child's face or name goes public without the parent's separate written
+   consent, withdrawable any time and never a condition of joining.
 
 ## Article II · The practice
 
 1. **The entry bar:** defuse a hostile attack in 30–60 seconds; able to control a person, and able to
    hold back. Restraint is graded with the same weight as control. The bar holds for words as much as
    for fists, in a chat as much as on the mat.
-2. **Test, don't argue.** Any technique or teaching may be changed, by anyone, by showing on the mat
-   that the new way works better. No teacher, style or text is beyond test, this one included.
-3. **What we will not become:** we do not train for medals, we hold no contest that rewards hurting
-   someone, and we promise practice and values, not proven results we have not measured.
-4. **Guests in other houses.** In every group or place that is not JMA's, we keep its rules. We share
-   JMA where it is welcome and with those who ask; we never flood a space, and a "no" ends the matter.
+2. **Test, don't argue.** Anyone may change any technique or teaching by showing on the mat that the new
+   way works better. No teacher, style or text is beyond test, this one included.
+3. **What we will not become:** no training for medals, no contest that rewards hurting someone, and no
+   promise of results we have not measured.
+4. **Guests in other houses.** In any group that is not JMA's, we keep its rules, share JMA only where
+   welcome, never flood it, and a "no" ends the matter.
 5. **Body, mind and spirit.** The practice joins the body, the sciences and the inner life. The inner
    work is open to every family and tradition; no one is required to hold any faith.
 
@@ -67,12 +70,11 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 
 1. **Three roles, held by different people:** a *teaching lead* (what is practised), an *admin lead*
    (schedule, group, records), and a *safety contact* (complaints and Article I), who is never the founder.
-2. These roles may decide only what this Article lists for them. Everything else belongs to the member
-   families.
+2. These roles decide only what is listed here; everything else belongs to the member families.
 3. **The founder-steward** holds a final say until **2027-07-26**. On that day this power ends by
    itself, and the families elect a **council of three parents** for one-year terms, at most two in a row.
-4. **Money:** JMA is free. It accepts no money until it has a fiscal sponsor or its own nonprofit.
-   Anyone who would gain from a decision says so and steps out of it.
+4. **Money:** JMA is free and takes no money until it has a fiscal sponsor or its own nonprofit. Anyone
+   who would gain from a decision says so and steps out.
 5. **No one is removed by one person alone.** A member first hears the concern privately and gets one
    chance to change; then two of the three roles decide, never someone who is part of the dispute.
    A breach of Article I is the exception: safety first, process after.
@@ -94,10 +96,10 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 ## Article VII · Ratification and renewal
 
 1. These Articles take effect when 10 member families sign them in the group.
-2. **v1** is written after the first real disagreement or 90 days after taking effect, whichever is first.
-3. **Re-founding day,** once a year: the children re-teach these Articles in their own words, and we
-   keep what they understood.
-4. **Every 7 years** we read them all again and ask whether they still serve the six ends.
+2. **v1** follows the first real disagreement or 90 days, whichever comes first.
+3. **Re-founding day,** yearly: the children re-teach these Articles in their own words; we keep what
+   they understood.
+4. **Every 7 years** we reread them all: do they still serve the six ends?
 
 ---
 
@@ -109,6 +111,8 @@ Every rule we ever add must serve at least one of these six ends. A rule that se
 学美国宪法的方法，不抄它的字：先说目的，写清谁能定什么，改可以但要慢，大家同意了才算数。
 
 ## 序言
+
+**我们的目的。** 歡樂武道要医治人、给人盼望，让身、心、灵都兴盛；要把每个人的品味、眼界和觉察提升到更高的层次；还要把每一门武术、每一项运动拆到第一性原理，压缩成少数几条简单、优雅、有力的原理，再用它们重新创造出丰富的新招式。我们不敢说已经掌握了第一性原理，我们一起去找。
 
 我们歡樂武道的各个家庭，为了**让每个孩子安全**、**先练稳再练狠**、**家长孩子一起练**、**永远免费、对所有人开放、不强加于人**、
 **教什么就验什么**、**传下去要比接过来时更好**，为自己、也为后来的家庭，立下这份章程。
