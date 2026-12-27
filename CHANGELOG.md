@@ -8,6 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added (2026-12-27)
+- `hymn.styles` gains **guitar** (Mark Bodino 2017, CC BY 3.0) and **electronic** (Ondrosik 2026, CC0), each with `recording` (licence per layer, https source) and `ears{by:"Paul", verdict:"keep"}`; the /jma player rotates Original → guitar → electronic. Decisions logged (rotation; yes to JMA-made singing translations). **Why:** Paul kept these two after the listening page, 2026-12-27.
 - The JMA WhatsApp group is live in `data/join.json` (invite https://chat.whatsapp.com/FK9qV21W6YoDFOQcGsT2wK, decoded from Paul's QR and checked: the page names the JMA group). It sits after WeChat and before YouTube, so English readers meet a chat group first. **Why:** Paul made the group 2026-12-27.
 - `data/join.json`: the source of truth for the join hub at the top of futuremake.io/jma (WeChat weekly code + YouTube live; WhatsApp, Facebook, Instagram, Discord, Telegram, LINE, KakaoTalk, 小红书, Bilibili, Douyin as open seats with no url). **Why:** Rule 1, JMA data lives here; agentic-portfolio mirrors it.
 - `.github/ISSUE_TEMPLATE/host-jma.yml`: a bilingual form to host JMA on an app that has no group yet (WhatsApp, Facebook, Discord, LINE, 小红书 …) or in a city; the host agrees to the Articles (faces need parents' consent; never flood other groups). Linked from the join hub at the top of futuremake.io/jma (agentic-portfolio). **Why:** Paul, 2026-12-27: visitors should become hosts and promoters, not watchers; an empty app is an open seat, never a fake link.

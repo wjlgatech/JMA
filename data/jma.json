@@ -2065,6 +2065,74 @@
           },
           "source_sha256_note": "sha256 of the Commons source file; the served copy is re-encoded (96 kbps, tags stripped) to load on a phone."
         }
+      },
+      {
+        "id": "guitar",
+        "name": {
+          "en": "Folk guitar",
+          "zh": "民谣吉他"
+        },
+        "who": {
+          "en": "quiet mornings and campus-folk ears",
+          "zh": "安静的早晨、爱听校园民谣的人"
+        },
+        "recording": {
+          "audio": "/jma/joy/guitar-bodino-2017.mp3",
+          "full": true,
+          "title": "Joyful Joyful (solo nylon guitar)",
+          "performer": "Mark Bodino",
+          "year": 2017,
+          "credit": {
+            "en": "\"Joyful Joyful (solo nylon guitar)\" by Mark Bodino (2017), CC BY 3.0. Music Beethoven (public domain).",
+            "zh": "《Joyful Joyful》（尼龙弦吉他独奏），演奏：Mark Bodino（2017 年），CC BY 3.0 许可。曲：贝多芬（公有领域）。"
+          },
+          "license": {
+            "composition": "Public domain: Ludwig van Beethoven (d. 1827), Symphony No. 9, 1824",
+            "lyrics": "None: instrumental",
+            "performance_and_recording": "CC BY 3.0, Mark Bodino (album License.txt at the source lists track 10 as by/3.0)"
+          },
+          "source": "https://archive.org/details/jamendo-170782",
+          "source_note": "Served copy re-encoded to 96 kbps with tags stripped; CC BY permits the format change with credit."
+        },
+        "ears": {
+          "by": "Paul",
+          "at": "2026-12-27",
+          "verdict": "keep"
+        }
+      },
+      {
+        "id": "electronic",
+        "name": {
+          "en": "Electronic",
+          "zh": "电子"
+        },
+        "who": {
+          "en": "runners, gamers and anyone who trains to a beat",
+          "zh": "跑步的、打游戏的、跟着节拍练的人"
+        },
+        "recording": {
+          "audio": "/jma/joy/electronic-ondrosik-2026.mp3",
+          "full": true,
+          "title": "L. V. Beethoven Symphony No. 9 Ode to Joy (electronic cover)",
+          "performer": "Ondrosik",
+          "year": 2026,
+          "credit": {
+            "en": "\"Ode to Joy (electronic cover)\" by Ondrosik (2026), CC0 (public-domain dedication). Music Beethoven (public domain).",
+            "zh": "《欢乐颂》电子翻奏，作者：Ondrosik（2026 年），CC0（放弃全部权利，等同公有领域）。曲：贝多芬（公有领域）。"
+          },
+          "license": {
+            "composition": "Public domain: Ludwig van Beethoven (d. 1827), Symphony No. 9, 1824",
+            "lyrics": "None: instrumental",
+            "performance_and_recording": "CC0 1.0, Ondrosik (Free Music Archive track page)"
+          },
+          "source": "https://freemusicarchive.org/music/Ondrosik/back-to-the-roots/l-v-beethoven-symphony-no-9-ode-to-joy-electronic-cover/",
+          "source_note": "Served copy re-encoded to 96 kbps with tags stripped."
+        },
+        "ears": {
+          "by": "Paul",
+          "at": "2026-12-27",
+          "verdict": "keep"
+        }
       }
     ]
   },
