@@ -26,6 +26,21 @@
       }
     },
     {
+      "id": "whatsapp",
+      "state": "live",
+      "region": "global",
+      "icon": "🟢",
+      "name": {
+        "en": "WhatsApp group",
+        "zh": "WhatsApp 群"
+      },
+      "url": "https://chat.whatsapp.com/FK9qV21W6YoDFOQcGsT2wK",
+      "why": {
+        "en": "The JMA group for friends outside China. Tap, join, then say hello.",
+        "zh": "给国外朋友的歡樂武道群。点一下进群，再打个招呼。"
+      }
+    },
+    {
       "id": "youtube",
       "state": "live",
       "region": "global",
@@ -38,16 +53,6 @@
       "why": {
         "en": "Subscribe for the one-minute drills, then post your own try in the comments.",
         "zh": "订阅看一分钟练习，再把你自己练的那一下发到评论里。"
-      }
-    },
-    {
-      "id": "whatsapp",
-      "state": "open",
-      "region": "global",
-      "icon": "🟢",
-      "name": {
-        "en": "WhatsApp",
-        "zh": "WhatsApp 群"
       }
     },
     {
