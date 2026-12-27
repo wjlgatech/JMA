@@ -7,6 +7,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-27)
+- `data/join.json`: the source of truth for the join hub at the top of futuremake.io/jma (WeChat weekly code + YouTube live; WhatsApp, Facebook, Instagram, Discord, Telegram, LINE, KakaoTalk, 小红书, Bilibili, Douyin as open seats with no url). **Why:** Rule 1, JMA data lives here; agentic-portfolio mirrors it.
+- `.github/ISSUE_TEMPLATE/host-jma.yml`: a bilingual form to host JMA on an app that has no group yet (WhatsApp, Facebook, Discord, LINE, 小红书 …) or in a city; the host agrees to the Articles (faces need parents' consent; never flood other groups). Linked from the join hub at the top of futuremake.io/jma (agentic-portfolio). **Why:** Paul, 2026-12-27: visitors should become hosts and promoters, not watchers; an empty app is an open seat, never a fake link.
+
 ### Added (2026-12-26)
 - Articles v0 Preamble opens with JMA's purpose in Paul's three parts (heal, give hope, flourish in body, mind and spirit; lift taste, vision and awareness; take every martial art and sport apart to first principles, compress, and re-express); other clauses tightened to stay under 1,000 words. **Why:** Paul, 2026-12-26: JMA is much bigger than a technique or self-defense.
 - Articles v0 gain four clauses from the first real case (the founder removed from a school parents' group for repeated posting): the 60-second bar covers words (II.1), guests keep other houses' rules (II.4), freedom with its price and the right to leave (III.4), no removal by one person (IV.5); case written up without names in `docs/CONSTITUTION_RESEARCH.md` §5. **Why:** a charter is the lesson of a real failure, and this one came before anyone signed.
