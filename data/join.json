@@ -1,0 +1,236 @@
+{
+  "_note": "READ-ONLY MIRROR of github.com/wjlgatech/JMA data/join.json (edit there, then node scripts/sync-jma.mjs). The JMA join hub at the top of futuremake.io/jma (spec: agentic-portfolio docs/plans/2026-12-27-jma-join-hub.md). A channel goes from \"open\" to \"live\" only when a real group exists: its host (or Paul) adds the https url in the JMA repo by PR, the mirror syncs, and agentic-portfolio scripts/test-jma-join.mjs checks it. Never a placeholder link. The QR codes are drawn on the server from the url, so they cannot drift from it.",
+  "updated": "2026-12-27",
+  "head": {
+    "en": "Don't just read about JMA. Join it, then bring a friend.",
+    "zh": "别光看。进群，再拉一个朋友来。"
+  },
+  "sub": {
+    "en": "Four taps take you from visitor to host: join, say hello, bring one friend, start a group.",
+    "zh": "四下就能从路人变主人：进群、打个招呼、拉一个朋友、自己开一个群。"
+  },
+  "channels": [
+    {
+      "id": "wechat",
+      "state": "weekly",
+      "region": "cn",
+      "url": "https://futuremake.io/jma-join",
+      "icon": "💬",
+      "name": {
+        "en": "WeChat group",
+        "zh": "微信群"
+      },
+      "why": {
+        "en": "The main JMA group. The code changes every week; this link always shows the current one.",
+        "zh": "歡樂武道主群。群二维码每周一换，这个链接永远是最新的那张。"
+      }
+    },
+    {
+      "id": "youtube",
+      "state": "live",
+      "region": "global",
+      "url": "https://www.youtube.com/@JoyfulMartialArts",
+      "icon": "▶️",
+      "name": {
+        "en": "YouTube channel",
+        "zh": "YouTube 频道"
+      },
+      "why": {
+        "en": "Subscribe for the one-minute drills, then post your own try in the comments.",
+        "zh": "订阅看一分钟练习，再把你自己练的那一下发到评论里。"
+      }
+    },
+    {
+      "id": "whatsapp",
+      "state": "open",
+      "region": "global",
+      "icon": "🟢",
+      "name": {
+        "en": "WhatsApp",
+        "zh": "WhatsApp 群"
+      }
+    },
+    {
+      "id": "facebook",
+      "state": "open",
+      "region": "global",
+      "icon": "📘",
+      "name": {
+        "en": "Facebook group",
+        "zh": "Facebook 群组"
+      }
+    },
+    {
+      "id": "instagram",
+      "state": "open",
+      "region": "global",
+      "icon": "📸",
+      "name": {
+        "en": "Instagram",
+        "zh": "Instagram 账号"
+      }
+    },
+    {
+      "id": "discord",
+      "state": "open",
+      "region": "global",
+      "icon": "🎮",
+      "name": {
+        "en": "Discord",
+        "zh": "Discord 社区"
+      }
+    },
+    {
+      "id": "telegram",
+      "state": "open",
+      "region": "global",
+      "icon": "✈️",
+      "name": {
+        "en": "Telegram",
+        "zh": "Telegram 群"
+      }
+    },
+    {
+      "id": "line",
+      "state": "open",
+      "region": "global",
+      "icon": "🟩",
+      "name": {
+        "en": "LINE (Japan, Taiwan)",
+        "zh": "LINE（日本、台湾）"
+      }
+    },
+    {
+      "id": "kakaotalk",
+      "state": "open",
+      "region": "global",
+      "icon": "🟨",
+      "name": {
+        "en": "KakaoTalk (Korea)",
+        "zh": "KakaoTalk（韩国）"
+      }
+    },
+    {
+      "id": "xiaohongshu",
+      "state": "open",
+      "region": "cn",
+      "icon": "📕",
+      "name": {
+        "en": "RedNote (小红书)",
+        "zh": "小红书"
+      }
+    },
+    {
+      "id": "bilibili",
+      "state": "open",
+      "region": "cn",
+      "icon": "📺",
+      "name": {
+        "en": "Bilibili",
+        "zh": "哔哩哔哩"
+      }
+    },
+    {
+      "id": "douyin",
+      "state": "open",
+      "region": "cn",
+      "icon": "🎵",
+      "name": {
+        "en": "Douyin",
+        "zh": "抖音"
+      }
+    }
+  ],
+  "hello": {
+    "label": {
+      "en": "Say hello",
+      "zh": "打个招呼"
+    },
+    "line": {
+      "en": "Copy this, fill the blanks, and paste it in the group.",
+      "zh": "复制这句，填上空，贴到群里。"
+    },
+    "text": {
+      "en": "Hi, I'm ___ from ___. I want to train ___ (body / mind / spirit). One thing I hope JMA helps me with: ___.",
+      "zh": "大家好，我是___，在___。我想练___（身体／脑子／心）。希望歡樂武道帮我：___。"
+    }
+  },
+  "share": {
+    "label": {
+      "en": "Bring one friend",
+      "zh": "拉一个朋友"
+    },
+    "line": {
+      "en": "One tap opens the app with the message ready. WeChat has no web share, so copy and paste there.",
+      "zh": "点一下，App 打开，话已经写好。微信不支持网页分享，复制后粘贴就行。"
+    },
+    "text": {
+      "en": "I just found JMA, Joyful Martial Arts: free, open source, body · mind · spirit. Want to train with me?",
+      "zh": "我发现了歡樂武道（JMA）：免费、开源，练身、练脑、练心。一起练吗？"
+    },
+    "url": "https://futuremake.io/jma"
+  },
+  "host": {
+    "label": {
+      "en": "Start a group",
+      "zh": "自己开一个群"
+    },
+    "line": {
+      "en": "No JMA group on your app or in your city yet? You can be its first host.",
+      "zh": "你常用的 App 或你的城市还没有歡樂武道的群？你就可以当第一个群主。"
+    },
+    "seats": {
+      "en": "Open seats: apps that still need a host",
+      "zh": "空位：还缺群主的 App"
+    },
+    "steps": {
+      "en": "Make the group, run it by the Articles of JMA (no child's face without the parent's consent; never flood other groups), then send the invite link. Paul adds it here and the seat turns live.",
+      "zh": "建好群，按《歡樂武道章程》办（孩子的脸没有家长同意不公开；不去别人的群刷屏），再把邀请链接发过来。Paul 加到这里，这个空位就亮了。"
+    },
+    "zhHow": {
+      "en": "In the WeChat group, just say: \"I'd like to host.\"",
+      "zh": "在微信群里说一句「我想当群主」就行。"
+    },
+    "book": "https://calendar.app.google/fptk8ty8GsYmbecJ8",
+    "issue": "https://github.com/wjlgatech/JMA/issues/new?template=host-jma.yml",
+    "rules": "https://github.com/wjlgatech/JMA/blob/main/docs/CONSTITUTION.md"
+  },
+  "poster": {
+    "label": {
+      "en": "One code for posters",
+      "zh": "海报用这一个码"
+    },
+    "line": {
+      "en": "This code never expires: it always leads to the current way in. Print it, project it, put it on a T-shirt.",
+      "zh": "这个码永不过期，扫进去永远是当前的进群方式。印海报、投屏、印 T 恤都行。"
+    },
+    "url": "https://futuremake.io/jma-join"
+  },
+  "metric": {
+    "due": "2027-01-26",
+    "join": {
+      "target": 120,
+      "en": "taps on a join button from /jma",
+      "zh": "从 /jma 点进群按钮的次数"
+    },
+    "hello": {
+      "target": 30,
+      "en": "copies of the hello line",
+      "zh": "复制招呼语的次数"
+    },
+    "share": {
+      "target": 30,
+      "en": "share taps",
+      "zh": "分享次数"
+    },
+    "host": {
+      "target": 2,
+      "en": "open seats turned live by someone outside Paul's household",
+      "zh": "由 Paul 家以外的人点亮的空位"
+    },
+    "tripwire": {
+      "en": "If join taps are under 40 on 2027-01-10, change one thing (position or the headline) and measure again.",
+      "zh": "如果 2027-01-10 进群点击不到 40 次，只改一样（位置或标题），再量一次。"
+    }
+  }
+}

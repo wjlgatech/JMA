@@ -1,0 +1,36 @@
+name: Host JMA on an app or in your city · 当歡樂武道的群主
+description: Start a JMA group on an app that has none yet (WhatsApp, Facebook, Discord, LINE, 小红书 …) or in your city. 在还没有歡樂武道群的 App 或城市，开一个群。
+title: "Host JMA on <app or city> · 我想当群主"
+labels: ["host"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for raising your hand. Make the group first, then fill this in; Paul adds your invite link to
+        futuremake.io/jma and your seat turns live.
+        谢谢你举手！先把群建好，再填下面几项；Paul 会把你的邀请链接加到 futuremake.io/jma，这个空位就亮了。
+        Do not put a phone number or home address here: this page is public. 这一页是公开的，别填手机号和住址。
+  - type: dropdown
+    id: app
+    attributes:
+      label: App · 平台
+      options: [WhatsApp, Facebook group, Instagram, Discord, Telegram, LINE, KakaoTalk, 小红书 RedNote, Bilibili, 抖音 Douyin, A city group (in person) · 城市线下群, Other · 其他]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: City or language (optional) · 城市或语言（可选）
+      placeholder: "e.g. Palo Alto · 中文 / English"
+  - type: input
+    id: link
+    attributes:
+      label: Group invite link · 群邀请链接
+      description: A link anyone can open (for example https://chat.whatsapp.com/…). 任何人都能打开的链接。
+    validations: { required: true }
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The Articles of JMA · 歡樂武道章程
+      options:
+        - label: "My group runs by the Articles of JMA (docs/CONSTITUTION.md): no child's face or name without the parent's written consent, and we never flood other people's groups. 我的群按《歡樂武道章程》办：孩子的脸和名字没有家长书面同意不公开；不去别人的群刷屏。"
+          required: true

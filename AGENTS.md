@@ -6,6 +6,7 @@ is a read-only mirror made by `node scripts/sync-jma.mjs` in that repo. Change J
 | Path | What |
 |---|---|
 | `data/jma.json` | Everything JMA says. Every visible string is `{en, zh}`; English is the truth, 中文 a Beijing-style retelling. Shape documented in agentic-portfolio AGENTS.md (the JMA row). |
+| `data/join.json` · `.github/ISSUE_TEMPLATE/host-jma.yml` | The join hub at the top of futuremake.io/jma (mirrored by agentic-portfolio `scripts/sync-jma.mjs`, gated there by `scripts/test-jma-join.mjs`): live channels with an https url, open seats with NONE (never a placeholder), the hello line, share text, host steps, poster code, the 30-day metric. A seat turns live only when a real group exists: add its url here by PR. The issue form is how a stranger raises a hand to host. |
 | `data/references.json` | Related repos/pages → README `## References` (generated; `make refs`). |
 | `scripts/check.mjs` | The gate (`make check`): bilingual, name rules, memorial rule, 3×3 moves, CC BY-SA, milestone order, 988; `--selftest`; `--write`. |
 | `GOAL.md` · `docs/DECISIONS.md` · `docs/STATUS.md` | The 10X contract, the decision log, and where to resume. |

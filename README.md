@@ -1,6 +1,6 @@
 # JMA · Joyful Martial Arts · 歡樂武道
 
-**Social (one post → every outlet):** [`social/`](social/README.md) · **Live:** https://futuremake.io/jma · today's 3-minute drill: https://futuremake.io/jma-drill · join the WeChat group: https://futuremake.io/jma-join
+**Social (one post → every outlet):** [`social/`](social/README.md) · **Live:** https://futuremake.io/jma · today's 3-minute drill: https://futuremake.io/jma-drill · join the WeChat group: https://futuremake.io/jma-join · **host JMA on another app or in your city:** [open a host form](https://github.com/wjlgatech/JMA/issues/new?template=host-jma.yml)
 
 > Most martial arts teach you how to throw a punch. JMA trains what comes **before** the punch, and ideally makes it
 > unnecessary. Fights are usually lost in the first second of anger: whoever rules their own spirit picks the outcome,
