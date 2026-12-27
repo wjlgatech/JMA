@@ -2101,6 +2101,40 @@
         }
       },
       {
+        "id": "rockpiper",
+        "name": {
+          "en": "Bagpipe rock",
+          "zh": "风笛摇滚"
+        },
+        "who": {
+          "en": "anyone who wants a drumbeat and a bit of swagger",
+          "zh": "想要鼓点、想来点霸气的人"
+        },
+        "recording": {
+          "audio": "/jma/joy/rock-piper-2014.mp3",
+          "full": true,
+          "title": "Ode To Joy",
+          "performer": "The Rock Piper (bagpipe, organ and drums)",
+          "year": 2014,
+          "credit": {
+            "en": "\"Ode To Joy\" by The Rock Piper (2014), CC BY-SA 3.0. Music Beethoven (public domain).",
+            "zh": "《欢乐颂》，演奏：The Rock Piper（2014 年，风笛、管风琴加鼓），CC BY-SA 3.0 许可。曲：贝多芬（公有领域）。"
+          },
+          "license": {
+            "composition": "Public domain: Ludwig van Beethoven (d. 1827), Symphony No. 9, 1824",
+            "lyrics": "None: instrumental",
+            "performance_and_recording": "CC BY-SA 3.0, The Rock Piper (Internet Archive item licence)"
+          },
+          "source": "https://archive.org/details/OdeToJoy_201410",
+          "source_note": "Served copy re-encoded to 96 kbps with tags stripped; shared under the same CC BY-SA 3.0."
+        },
+        "ears": {
+          "by": "Paul",
+          "at": "2026-12-27",
+          "verdict": "keep"
+        }
+      },
+      {
         "id": "electronic",
         "name": {
           "en": "Electronic",
@@ -2126,6 +2160,40 @@
             "performance_and_recording": "CC0 1.0, Ondrosik (Free Music Archive track page)"
           },
           "source": "https://freemusicarchive.org/music/Ondrosik/back-to-the-roots/l-v-beethoven-symphony-no-9-ode-to-joy-electronic-cover/",
+          "source_note": "Served copy re-encoded to 96 kbps with tags stripped."
+        },
+        "ears": {
+          "by": "Paul",
+          "at": "2026-12-27",
+          "verdict": "keep"
+        }
+      },
+      {
+        "id": "fusion",
+        "name": {
+          "en": "Classical fusion",
+          "zh": "古典混搭"
+        },
+        "who": {
+          "en": "classical ears who like a surprise: Beethoven meets Brahms",
+          "zh": "爱古典又爱惊喜的人：贝多芬遇上勃拉姆斯"
+        },
+        "recording": {
+          "audio": "/jma/joy/fusion-zwart-2025.mp3",
+          "full": true,
+          "title": "Classical Fusion – Beethoven and Brahms",
+          "performer": "Steve Zwart",
+          "year": 2025,
+          "credit": {
+            "en": "\"Classical Fusion – Beethoven and Brahms\" by Steve Zwart (2025), CC BY 3.0. Music Beethoven and Brahms (public domain).",
+            "zh": "《古典混搭：贝多芬与勃拉姆斯》，作者：Steve Zwart（2025 年），CC BY 3.0 许可。曲：贝多芬、勃拉姆斯（公有领域）。"
+          },
+          "license": {
+            "composition": "Public domain: Ludwig van Beethoven (d. 1827), Symphony No. 9, 1824; Johannes Brahms (d. 1897), Symphony No. 1 finale",
+            "lyrics": "None: instrumental",
+            "performance_and_recording": "CC BY 3.0, Steve Zwart (album License.txt at the source)"
+          },
+          "source": "https://archive.org/details/jamendo-621687",
           "source_note": "Served copy re-encoded to 96 kbps with tags stripped."
         },
         "ears": {
