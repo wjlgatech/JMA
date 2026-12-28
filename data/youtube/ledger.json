@@ -42,5 +42,27 @@
   "id": "nLbIOq7_wzw",
   "step": "done",
   "at": "2026-12-28T04:26:57.129Z"
+ },
+ {
+  "meta": "jma-ep1-guard-range-slip.json",
+  "file": "~/Movies/JMA-youtube/jma-ep1-guard-range-slip.en.mp4",
+  "title": "Guard, Range and Slips: a 10-Minute Follow-Along Session | JMA 歡樂武道",
+  "visibility": "PRIVATE",
+  "ok": true,
+  "url": "https://youtu.be/TSCZnQJeaXQ",
+  "id": "TSCZnQJeaXQ",
+  "step": "done",
+  "at": "2026-12-28T05:10:30.253Z"
+ },
+ {
+  "meta": "jma-ep2-mobility.json",
+  "file": "~/Movies/JMA-youtube/jma-ep2-mobility.en.mp4",
+  "title": "Mobility for Fighters: Spine, Shoulders and Long Holds (Follow Along) | JMA 歡樂武道",
+  "visibility": "PRIVATE",
+  "ok": true,
+  "url": "https://youtu.be/8kwpF197QD4",
+  "id": "8kwpF197QD4",
+  "step": "done",
+  "at": "2026-12-28T05:17:32.009Z"
  }
 ]
