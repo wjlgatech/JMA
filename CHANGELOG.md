@@ -7,6 +7,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed (2026-12-28, YouTube privacy)
+- Gym episodes 1–4 re-cut with everyone but Paul blurred (`data/youtube/jma-ep*-blurred.json`, Public), the talk re-cut without the gym hosts' names (`jma-talks-sbro-max-impact-v2.json`, Unlisted; v1 set Private), and Shorts kept Private. **Why:** Paul: "blur and go", "cut it", "keep them private". Method in `docs/YOUTUBE.md` §2 Privacy.
+
+### Investigated / Rejected (2026-12-28, blur)
+- Face-only blur (Vision found too few faces), a padded box around Paul (a close-up box is the whole frame), the largest segmentation blob (members touching Paul merged in), the largest person box (empty in most frames; a standing member beat a crouching Paul). Each failed on a contact sheet. Kept: instance masks + white-top identity + flagged frames checked by eye + hand boxes.
+
 ### Added (2026-12-28, constitution PDF)
 - `docs/CONSTITUTION.pdf` (6 pages, 中文 first, then English on a new page, logo on the cover) and `scripts/make_constitution_pdf.py` (markdown → HTML → headless Chrome; `uv run --with markdown python scripts/make_constitution_pdf.py`). **Why:** Paul wants a downloadable copy for the JMA WeChat group. The markdown stays the source; only the two "below/before" pointers flip with the order. A China-reachable copy is served at futuremake.io/jma/jma-constitution.pdf.
 

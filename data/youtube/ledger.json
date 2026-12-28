@@ -3,12 +3,14 @@
   "meta": "jma-talks-sbro-max-impact.json",
   "file": "~/Movies/JMA-youtube/jma-talks-sbro-max-impact.en.mp4",
   "title": "Why Untrained Fighters Throw Haymakers: SBRO + Max Impact, Min Cost | JMA 歡樂武道",
-  "visibility": "UNLISTED",
+  "visibility": "PRIVATE",
   "ok": true,
   "url": "https://youtu.be/5S5olWgFLHM",
   "id": "5S5olWgFLHM",
   "step": "done",
-  "at": "2026-12-28T04:10:45.947Z"
+  "at": "2026-12-28T04:10:45.947Z",
+  "note": "superseded by jma-talks-sbro-max-impact-v2 (gym hosts named; cut 2026-12-28)",
+  "changed": "2026-12-28"
  },
  {
   "meta": "jma101-short-1-timing.json",
@@ -64,5 +66,38 @@
   "id": "8kwpF197QD4",
   "step": "done",
   "at": "2026-12-28T05:17:32.009Z"
+ },
+ {
+  "meta": "jma-talks-sbro-max-impact-v2.json",
+  "file": "~/Movies/JMA-youtube/jma-talks-sbro-max-impact-v2.en.mp4",
+  "title": "Why Untrained Fighters Throw Haymakers: SBRO + Max Impact, Min Cost | JMA 歡樂武道",
+  "visibility": "UNLISTED",
+  "ok": true,
+  "url": "https://youtu.be/I0T2WQKXuUA",
+  "id": "I0T2WQKXuUA",
+  "step": "done",
+  "at": "2026-12-28T05:56:01.492Z"
+ },
+ {
+  "meta": "jma-ep1-guard-range-slip-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep1-guard-range-slip.blurred.en.mp4",
+  "title": "Guard, Range and Slips: a 10-Minute Follow-Along Session | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/H_m3iEwa_HI",
+  "id": "H_m3iEwa_HI",
+  "step": "done",
+  "at": "2026-12-28T08:55:36.894Z"
+ },
+ {
+  "meta": "jma-ep2-mobility-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep2-mobility.blurred.en.mp4",
+  "title": "Mobility for Fighters: Spine, Shoulders and Long Holds (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/XUuFM4Q4vqA",
+  "id": "XUuFM4Q4vqA",
+  "step": "done",
+  "at": "2026-12-28T08:58:56.621Z"
  }
 ]
