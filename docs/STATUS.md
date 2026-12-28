@@ -4,7 +4,9 @@ Updated 2026-12-27.
 
 - ✅ done (2026-12-27): the JMA01 logo is on the repo page (README + GitHub social preview), futuremake.io/jma (header, tab icon, link preview) and YouTube @JoyfulMartialArts (picture, banner, watermark, bilingual description, two links). Files: `brand/` (`scripts/make_brand.py`). The theme song rotates 5 cleared versions on /jma.
 - ✋ Paul: set the WhatsApp group icon from the phone (`brand/jma01-avatar-800.png`); say whether the Chinese name is 歡樂武道 or 追馬 (the logo reads 追馬).
-- 🔄 doing: the YouTube upload pipeline (`docs/YOUTUBE.md`).
+- ✅ done (2026-12-27, YouTube): ContentFactory `youtube` add-on (metadata gate + Studio upload + ledger; CF #32–36). The three gym talks → one 13-min episode, Mandarin with English burned in, uploaded **Unlisted**: https://youtu.be/5S5olWgFLHM. `make check` gates every `data/youtube/*.json`.
+- 🔄 doing: 4 long session episodes (~10 min each, vertical, gym sound replaced by the cleared theme recordings), uploading **Private**.
+- ✋ Paul: (1) the 12-16 footage is from Movement (climbing gym), which publishes no filming policy and has other members in frame: ask the front desk, or say "blur and go"; until then those episodes stay Private (JMA101 `publish` rule); (2) watch the talk episode and say public or not; it thanks the gym boss by name at about 4:15 (keep or cut?); (3) delete the 3 Private Shorts uploaded before your stop? (4) spelling 吴嘉亮; name 歡樂武道 vs 追馬; WhatsApp group icon.
 
 - ✅ done (2026-12-26): the Articles of JMA v0 drafted ([CONSTITUTION.md](CONSTITUTION.md), en + 中文, under 1,000 words) with research ([CONSTITUTION_RESEARCH.md](CONSTITUTION_RESEARCH.md)). Reply check: no human replies yet; Bruce Lee Foundation auto-reply only. The parents-group case (founder removed from a 500-member school group for repeated posting) is folded in as v0's first test: words count for the 60-second bar, guests keep other houses' rules, freedom with its price, no removal by one person (research §5).
 - ✋ Paul: three decisions (who is a member; inner work faith-neutral?; founder power ends 2027-07-26?); AirDrop the parents-group screenshots.

@@ -7,6 +7,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-27, YouTube channel pipeline)
+- `docs/YOUTUBE.md` (the spec: request judged and 12X bars, inventory, pipeline, metadata standard, gates, OEC, expert-panel audit) and `data/youtube/<slug>.json` (one file per video, the ContentFactory `youtube` add-on's format) + `data/youtube/ledger.json` (what went up). **Why:** Paul asked to upload all his martial-arts videos to @JoyfulMartialArts, cut to ~10-minute sections, Mandarin with English, full metadata. `make check` now gates every video file: title ends `| JMA 歡樂武道`, `~/` file paths, the start-here link with `src=yt`, ≥ 3 chapters from 0:00, safety line, no private name, no machine path (selftest 14/14).
+- First upload (Unlisted): the three gym talks joined into one 13-minute episode, pauses cut, English burned in.
+- Investigated / Rejected: keeping the gym's own sound on the silent sessions (its speakers play commercial songs; Whisper heard lyrics in 4 of 4 samples; Content ID would claim them) → replaced by the cleared theme-song recordings. A landscape render of the vertical phone video (black bars on both sides; rejected on sight). The YouTube Data API (unaudited projects upload private-only). gpt-4o for translation (panel suggestion; gpt-4.1 is the route).
+
 ### Added (2026-12-27)
 - `brand/`: the JMA01 logo (master) plus avatars and banners for YouTube, X, the Facebook group, GitHub's social preview and link previews, all made by `scripts/make_brand.py` from the one master; the README opens with the logo. **Why:** Paul: put the JMA01 logo on every social outlet, futuremake.io/jma and the repo page.
 - `hymn.styles` adds **rockpiper** (The Rock Piper 2014, CC BY-SA 3.0) and **fusion** (Steve Zwart 2025, CC BY 3.0) with `ears` keep: all five cleared versions rotate on /jma. **Why:** Paul, 2026-12-27: "rotate playing all five musics you found".
