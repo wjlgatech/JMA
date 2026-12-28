@@ -8,6 +8,7 @@ reach, and it learns from the real numbers.
 
 | File | What it holds |
 |---|---|
+| `intro.md` | the intro every outlet uses (Paul's words, verbatim, 中文 + English); the repo README carries it under a gate |
 | `posts/<id>/post.json` | the single source: `version` (bump on every change), `title`/`title_short`, `summary`, `body` (long), `short` (feeds), `media`, `links`, `tags` |
 | `ledger.json` | per post and outlet: version, state, url, the named approval, the prediction, the measures |
 | `policy.json` | per outlet: expected 72-hour reach (log scale) and its 80 % band; scored history; reader feedback tags |

@@ -1,6 +1,9 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-27.
+Updated 2026-12-28.
+
+- ✅ done (2026-12-28): one intro for every outlet, `social/intro.md` (Paul's words). Live on the YouTube channel (English; 1,000-character limit), GitHub About, README.
+- ✋ Paul: paste the intro into the WeChat 群公告 and the WhatsApp group description (phone only); the Chinese channel translation on YouTube did not save, so YouTube shows English.
 
 - ✅ done (2026-12-27): the JMA01 logo is on the repo page (README + GitHub social preview), futuremake.io/jma (header, tab icon, link preview) and YouTube @JoyfulMartialArts (picture, banner, watermark, bilingual description, two links). Files: `brand/` (`scripts/make_brand.py`). The theme song rotates 5 cleared versions on /jma.
 - ✋ Paul: set the WhatsApp group icon from the phone (`brand/jma01-avatar-800.png`); say whether the Chinese name is 歡樂武道 or 追馬 (the logo reads 追馬).

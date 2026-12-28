@@ -95,6 +95,17 @@ function youtubeAll() {
   return { errs, n: files.length, up: ledger.filter((l) => l.ok).length };
 }
 
+// social/intro.md is Paul's intro for every outlet (2026-12-28, verbatim). The README carries it between markers.
+const IS = "<!-- intro:start (generated from social/intro.md; edit there) -->", IE = "<!-- intro:end -->";
+export const introBlock = (intro) => `${IS}\n\n${intro.trim().split("\n").join("  \n")}\n\n${IE}`;
+export function checkIntro(intro, readme) {
+  const errs = [], i = readme.indexOf(IS), k = readme.indexOf(IE);
+  if (!/追马 JMA｜歡樂武道/.test(intro) || !/Joyful Martial Arts/.test(intro) || !/FutureMake\.io\/jma/.test(intro)) errs.push("social/intro.md: lost its name line or its link");
+  if (i < 0 || k < 0) errs.push("README: intro block markers missing");
+  else if (readme.slice(i, k + IE.length) !== introBlock(intro)) errs.push("README: intro block drifted from social/intro.md — copy it again");
+  return errs;
+}
+
 function main() {
   const j = JSON.parse(read("data/jma.json"));
   const r = JSON.parse(read("data/references.json"));
@@ -126,12 +137,16 @@ function main() {
     const ytPlants = [["a private name in a video", { ...yt, summary: "thanks 华哥" }], ["a machine path in a video", { ...yt, file: "/Users/x/a.mp4" }], ["a video without the JMA title", { ...yt, title: "x" }]];
     if (checkYoutube("ok", yt).length) console.error("✗ a good video meta was refused");
     for (const [name, m] of ytPlants) { if (checkYoutube("p", m).length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }
-    const n = plants.length + 1 + ytPlants.length;
+    const intro = read("social/intro.md");
+    if (checkIntro(intro, readme).length) console.error("✗ the real intro was refused");
+    const introPlants = [["README intro edited by hand", () => checkIntro(intro, readme.replace("Softer hearts.", "Soft hearts."))], ["intro lost its link", () => checkIntro(intro.replace("FutureMake.io/jma", ""), readme)]];
+    for (const [name, f] of introPlants) { if (f().length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }
+    const n = plants.length + 1 + ytPlants.length + introPlants.length;
     console.log(`${ok === n ? "✓" : "✗"} selftest: ${ok}/${n} planted defects caught`);
     process.exit(ok === n ? 0 : 1);
   }
   const yt = youtubeAll();
-  const errs = [...checkData(j), ...checkRefs(r, readme), ...yt.errs];
+  const errs = [...checkData(j), ...checkRefs(r, readme), ...yt.errs, ...checkIntro(read("social/intro.md"), readme)];
   if (errs.length) { console.error("✗ JMA check:\n  " + errs.join("\n  ")); process.exit(1); }
   console.log(`✓ JMA check: name 歡樂武道 / Joyful Martial Arts, ${j.pillars.length}×3 moves, every string bilingual, ${r.refs.length} references in sync, ${yt.n} YouTube metas (${yt.up} uploaded)`);
 }

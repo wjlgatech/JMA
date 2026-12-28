@@ -7,6 +7,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-28, one intro for every outlet)
+- `social/intro.md`: Paul's intro, verbatim (中文 + English), the one text every outlet copies; the README now opens with it, and `make check` refuses drift (selftest 16/16). **Why:** Paul: "use this as the intro in all social outlets". Carried: YouTube channel description (full English: the 1,000-character limit cannot hold both), GitHub About (it still said the retired name 欢乐武学), README. WeChat and WhatsApp group descriptions need Paul's phone.
+- Investigated / Rejected: YouTube's per-language channel translation for the Chinese text (the dialog accepts it, but it did not survive Publish in 3 tries over CDP); trimming the intro to fit 1,000 characters (rewrites Paul's words).
+
 ### Added (2026-12-27, YouTube channel pipeline)
 - `docs/YOUTUBE.md` (the spec: request judged and 12X bars, inventory, pipeline, metadata standard, gates, OEC, expert-panel audit) and `data/youtube/<slug>.json` (one file per video, the ContentFactory `youtube` add-on's format) + `data/youtube/ledger.json` (what went up). **Why:** Paul asked to upload all his martial-arts videos to @JoyfulMartialArts, cut to ~10-minute sections, Mandarin with English, full metadata. `make check` now gates every video file: title ends `| JMA 歡樂武道`, `~/` file paths, the start-here link with `src=yt`, ≥ 3 chapters from 0:00, safety line, no private name, no machine path (selftest 14/14).
 - First upload (Unlisted): the three gym talks joined into one 13-minute episode, pauses cut, English burned in.
