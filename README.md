@@ -1,6 +1,8 @@
+<p align="center"><img src="brand/jma01-logo-transparent.png" alt="JMA logo: a big orange horse running with a small purple horse inside it" width="220"></p>
+
 # JMA · Joyful Martial Arts · 歡樂武道
 
-**Social (one post → every outlet):** [`social/`](social/README.md) · **Live:** https://futuremake.io/jma · today's 3-minute drill: https://futuremake.io/jma-drill · join the WeChat group: https://futuremake.io/jma-join · **host JMA on another app or in your city:** [open a host form](https://github.com/wjlgatech/JMA/issues/new?template=host-jma.yml)
+**Social (one post → every outlet):** [`social/`](social/README.md) · **Logo and banners:** [`brand/`](brand/README.md) · **Live:** https://futuremake.io/jma · today's 3-minute drill: https://futuremake.io/jma-drill · join the WeChat group: https://futuremake.io/jma-join · **host JMA on another app or in your city:** [open a host form](https://github.com/wjlgatech/JMA/issues/new?template=host-jma.yml)
 
 > Most martial arts teach you how to throw a punch. JMA trains what comes **before** the punch, and ideally makes it
 > unnecessary. Fights are usually lost in the first second of anger: whoever rules their own spirit picks the outcome,
