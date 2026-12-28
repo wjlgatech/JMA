@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-28, constitution PDF)
+- `docs/CONSTITUTION.pdf` (6 pages, 中文 first, then English on a new page, logo on the cover) and `scripts/make_constitution_pdf.py` (markdown → HTML → headless Chrome; `uv run --with markdown python scripts/make_constitution_pdf.py`). **Why:** Paul wants a downloadable copy for the JMA WeChat group. The markdown stays the source; only the two "below/before" pointers flip with the order. A China-reachable copy is served at futuremake.io/jma/jma-constitution.pdf.
+
 ### Added (2026-12-28, one intro for every outlet)
 - `social/intro.md`: Paul's intro, verbatim (中文 + English), the one text every outlet copies; the README now opens with it, and `make check` refuses drift (selftest 16/16). **Why:** Paul: "use this as the intro in all social outlets". Carried: YouTube channel description (full English: the 1,000-character limit cannot hold both), GitHub About (it still said the retired name 欢乐武学), README. WeChat and WhatsApp group descriptions need Paul's phone.
 - Investigated / Rejected: YouTube's per-language channel translation for the Chinese text (the dialog accepts it, but it did not survive Publish in 3 tries over CDP); trimming the intro to fit 1,000 characters (rewrites Paul's words).
