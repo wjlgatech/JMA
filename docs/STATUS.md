@@ -1,6 +1,10 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-26.
+Updated 2026-12-27.
+
+- ✅ done (2026-12-27): the JMA01 logo is on the repo page (README + GitHub social preview), futuremake.io/jma (header, tab icon, link preview) and YouTube @JoyfulMartialArts (picture, banner, watermark, bilingual description, two links). Files: `brand/` (`scripts/make_brand.py`). The theme song rotates 5 cleared versions on /jma.
+- ✋ Paul: set the WhatsApp group icon from the phone (`brand/jma01-avatar-800.png`); say whether the Chinese name is 歡樂武道 or 追馬 (the logo reads 追馬).
+- 🔄 doing: the YouTube upload pipeline (`docs/YOUTUBE.md`).
 
 - ✅ done (2026-12-26): the Articles of JMA v0 drafted ([CONSTITUTION.md](CONSTITUTION.md), en + 中文, under 1,000 words) with research ([CONSTITUTION_RESEARCH.md](CONSTITUTION_RESEARCH.md)). Reply check: no human replies yet; Bruce Lee Foundation auto-reply only. The parents-group case (founder removed from a 500-member school group for repeated posting) is folded in as v0's first test: words count for the 60-second bar, guests keep other houses' rules, freedom with its price, no removal by one person (research §5).
 - ✋ Paul: three decisions (who is a member; inner work faith-neutral?; founder power ends 2027-07-26?); AirDrop the parents-group screenshots.
