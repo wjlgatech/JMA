@@ -68,6 +68,7 @@ metadata is one file `data/youtube/<slug>.json` (the ContentFactory `youtube` ad
 | Sections of ~10 min | by topic (transcript) | by drill card boundaries (`cards/jma-*.cards.json`) |
 | Words on screen | Whisper zh (local, mlx large-v3-turbo) → English by gpt-4.1 → EN burned, zh + en `.srt` uploaded | the what · why · how cards: EN burned, zh `.srt` uploaded |
 | Sound | speech kept, −14 LUFS | **gym sound dropped**: the gym's speakers play commercial songs (Whisper heard lyrics in 4 of 4 samples), which YouTube's Content ID would claim; replaced by 2–3 of the five cleared theme-song recordings (`data/jma.json` `hymn.styles`), crossfaded, −16 LUFS, credited in the description |
+| Privacy | the gym hosts' names are cut from the talk (gate: `PRIVATE_NAMES`) | **only Paul stays sharp; everyone else is blurred** (Paul's call 2026-12-28: "blur and go"). ContentFactory `privacy_blur`: Apple Vision draws one mask per person per frame; Paul is the person wearing white (his top all session) or the one overlapping his last mask, and every face that is not his is boxed out. The automatic pass misses a member who walks close to the camera or merges into Paul's mask, so a second pass flags every frame where the kept person is large but not white, a human checks each flag on a contact sheet, and real leaks get hand boxes (`blur/epN.override.json`, kept beside the footage, not in git; the whole frame blurs while a member passes near the lens) |
 | Frame | vertical 1080×1920 as shot | vertical 1080×1920 as shot (a first landscape render put the phone video in black bars; rejected on sight) |
 | Upload | ContentFactory `youtube upload` (Studio's own dialog over CDP in the signed-in debug Chrome, port 9222), Unlisted first | same |
 
@@ -122,7 +123,7 @@ Hand audit of the fixes:
 |---|---|
 | Unlisted first, Paul spot-checks, then public | adopted (default visibility) |
 | Soft zh + en caption tracks; burn-in only on Shorts | half: the talk burns EN for phone viewers with sound off; `.srt` tracks kept for upload once the tool drives Studio's subtitle dialog |
-| Blur recognisable background faces | adopted as a rule; the 12-16 session shows only small, far figures (checked on contact sheets) |
+| Blur recognisable background faces | adopted, then widened: the dense check on 2026-12-28 found members close and sharp in every episode, so everyone but Paul is blurred (Pipeline · Privacy) |
 | Reading speed ≤ 17 CPS | adopted as the target, measured honestly (row 2) |
 | Verify after upload, retry on failure | adopted (read-back; the ledger skips what is already up) |
 | First 15 s hook check | adopted: the description's first line and the first chapter carry the promise |

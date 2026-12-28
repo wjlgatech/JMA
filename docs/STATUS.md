@@ -2,6 +2,9 @@
 
 Updated 2026-12-28.
 
+- ✅ done (2026-12-28, YouTube privacy): everyone but Paul blurred in the gym episodes (ContentFactory `privacy_blur`, CF #38–39; every flagged frame checked by eye, hand boxes for members near the lens). **Public:** ep1 https://youtu.be/H_m3iEwa_HI · ep2 https://youtu.be/XUuFM4Q4vqA. Talk re-cut without the gym hosts' names, Unlisted: https://youtu.be/I0T2WQKXuUA (v1 set Private). 3 Shorts stay Private.
+- ⏭ next (mine, 2026-12-29 after 24 h): upload ep3 + ep4 blurred, Public. YouTube refused today: "Daily upload limit reached" (new channel; lifts after 24 h or a one-time phone verification).
+- ✋ Paul: (1) talk v2 Public or keep Unlisted? (2) delete the unblurred Private ep1/ep2 (TSCZnQJeaXQ, 8kwpF197QD4) and talk v1 (5S5olWgFLHM)? (3) optional: verify the channel by phone at https://www.youtube.com/verify to lift the daily limit.
 - ✅ done (2026-12-28): one intro for every outlet, `social/intro.md` (Paul's words). Live on the YouTube channel (English; 1,000-character limit), GitHub About, README.
 - ✋ Paul: paste the intro into the WeChat 群公告 and the WhatsApp group description (phone only); the Chinese channel translation on YouTube did not save, so YouTube shows English.
 

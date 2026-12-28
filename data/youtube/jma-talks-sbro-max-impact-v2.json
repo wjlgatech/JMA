@@ -1,0 +1,100 @@
+{
+ "file": "~/Movies/JMA-youtube/jma-talks-sbro-max-impact-v2.en.mp4",
+ "title": "Why Untrained Fighters Throw Haymakers: SBRO + Max Impact, Min Cost | JMA 歡樂武道",
+ "visibility": "UNLISTED",
+ "hook": "Three short talks from a fight gym: loosen up with SBRO, then see why untrained people swing haymakers and how to get more impact for less effort.",
+ "link": "https://futuremake.io/jma?src=yt",
+ "summary": "Paul Wu teaches in Mandarin (English subtitles on screen; Chinese and English captions under CC). Part 1: the first two letters of SBRO, Shaking and Bouncing, a warm-up that breaks the habits your body is stuck in. Part 2: Max Impact, Min Cost, the one principle behind good punches, throws and swings, told through the physics of the haymaker. Part 3: the recap and a demo, turning the straight punch from the forms into one that works.\n\n用中文讲解（屏幕上是英文字幕，CC 里有中英文字幕）。第一段：SBRO 的前两个字母，抖动和弹性；第二段：极大化效果、极小化花费，从王八拳的物理讲起；第三段：回顾加演示，把套路里的直拳变成能用的拳。",
+ "chapterHeading": "Chapters · 章节",
+ "chapters": [
+  {
+   "t": 0,
+   "title": "SBRO: Shaking",
+   "point": "irregular shaking breaks the patterns your body is stuck in"
+  },
+  {
+   "t": 155,
+   "title": "Bouncing",
+   "point": "stay elastic, like a ball"
+  },
+  {
+   "t": 249,
+   "title": "Max Impact, Min Cost",
+   "point": "one principle behind every good technique"
+  },
+  {
+   "t": 354,
+   "title": "Why people throw haymakers",
+   "point": "untrained bodies still obey physics"
+  },
+  {
+   "t": 448,
+   "title": "The momentum math",
+   "point": "mass × speed, and the distance it costs to get there"
+  },
+  {
+   "t": 508,
+   "title": "Recap: SBRO and Max Impact",
+   "point": "your body is a foundation model"
+  },
+  {
+   "t": 682,
+   "title": "Demo: the straight punch",
+   "point": "from a pretty form to a useful punch"
+  }
+ ],
+ "links": [
+  {
+   "label": "Start here · JMA",
+   "url": "https://futuremake.io/jma?src=yt"
+  },
+  {
+   "label": "Join the community · 加入群 (WeChat · WhatsApp)",
+   "url": "https://futuremake.io/jma-join"
+  },
+  {
+   "label": "Article: Kung Fu Is Physics You Can Feel",
+   "url": "https://futuremake.io/articles/jma-kung-fu-is-physics.html"
+  },
+  {
+   "label": "The open playbook (CC BY-SA)",
+   "url": "https://github.com/wjlgatech/JMA"
+  }
+ ],
+ "safety": "Train within your range and stop on pain. This is martial-arts education, not medical advice. 量力而行，疼就停。",
+ "credits": [
+  "Recorded at a fight gym that hosted the talks; thank you for the space."
+ ],
+ "license": "This video: CC BY-SA 4.0, Joyful Martial Arts (JMA).",
+ "hashtags": [
+  "#JMA",
+  "#MartialArts",
+  "#SelfDefense"
+ ],
+ "tags": [
+  "martial arts",
+  "self defense",
+  "haymaker",
+  "how to punch",
+  "boxing for beginners",
+  "first principles",
+  "SBRO",
+  "kung fu physics",
+  "武术",
+  "防身",
+  "王八拳",
+  "直拳",
+  "JMA",
+  "歡樂武道"
+ ],
+ "captions": [
+  {
+   "lang": "zh",
+   "file": "~/Movies/JMA-youtube/jma-talks-sbro-max-impact.zh.srt"
+  },
+  {
+   "lang": "en",
+   "file": "~/Movies/JMA-youtube/jma-talks-sbro-max-impact.en.srt"
+  }
+ ]
+}
