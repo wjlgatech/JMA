@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-29, public channel)
+- Episodes 5–7 (blurred follow-along rounds from the 12-16 session) and the GodPlay MMA4Fun&Fit talks 02 (SBRO) and 03 (body foundation model), each in two parts with English subtitles, uploaded Public. Every flagged frame of ep5/ep6 checked by eye; the private line naming the gym in talk 03 was cut before upload. **Why:** Paul: enrich the public JMA channel with edited, blurred videos; GodPlay itself untouched.
+
 ### Added (2026-12-29, raw archive)
 - A private YouTube channel **JMA Raw 原片** for unedited originals, `data/youtube/raw/<slug>.json` (ContentFactory `raw: true`), its own ledger, and gate rules: a raw meta must be PRIVATE, target that channel only, and live in `raw/`; an edited episode may only target the public channel (2 planted defects added, selftest 18/18). **Why:** Paul: originals go to a private channel, edited versions to the public one.
 - Episodes 3 and 4 (blurred) uploaded Public after YouTube's daily limit lifted.
