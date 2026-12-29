@@ -70,23 +70,38 @@ export function checkRefs(r, readme) {
 // data/youtube/<slug>.json: one video's metadata (ContentFactory `youtube` add-on format). The add-on checks YouTube's
 // rules; this keeps the JMA shape and keeps private names and this machine's paths out of a public repo.
 const PRIVATE_NAMES = /华哥|洪飞|熊飞|Brother Hua|Hong ?Fei|SAW\b/i;
+// Unedited originals live on the private archive channel "JMA Raw 原片" (data/youtube/raw/), never on the public one.
+export const RAW_CHANNEL = "UCqLFG0-ujOD4Fp0nZe2Tz2A", PUBLIC_CHANNEL = "UCrHlwlFtMfzZ2nJqEFJN--A";
 export function checkYoutube(slug, m) {
   const errs = [], e = (s) => errs.push(`youtube/${slug}: ${s}`);
   if (!m.title?.endsWith("| JMA 歡樂武道")) e('title ends with "| JMA 歡樂武道"');
   if (!["PRIVATE", "UNLISTED", "PUBLIC"].includes(m.visibility)) e("visibility is PRIVATE, UNLISTED or PUBLIC");
   if (!m.file?.startsWith("~/")) e("file is written ~/… (no machine path in a public repo)");
   if (m.link !== "https://futuremake.io/jma?src=yt") e("link is the start-here page with src=yt");
-  if (!m.short && (!(m.chapters?.length >= 3) || m.chapters[0].t !== 0)) e("chapters: ≥ 3, the first at 0:00");
-  if (!m.short && !m.safety) e("a training video carries the safety line");
+  if (m.raw) {
+    if (m.visibility !== "PRIVATE") e("a raw original stays PRIVATE");
+    if (m.channel !== RAW_CHANNEL) e("a raw original goes to the JMA Raw channel only");
+  } else {
+    if (m.channel && m.channel !== PUBLIC_CHANNEL) e("an edited episode goes to the public JMA channel");
+    if (!m.short && (!(m.chapters?.length >= 3) || m.chapters[0].t !== 0)) e("chapters: ≥ 3, the first at 0:00");
+    if (!m.short && !m.safety) e("a training video carries the safety line");
+  }
   if (PRIVATE_NAMES.test(JSON.stringify(m))) e("a private name is in the metadata");
   if (/\/Users\//.test(JSON.stringify(m))) e("a machine path is in the metadata");
   return errs;
 }
 function youtubeAll() {
-  const dir = new URL("../data/youtube/", import.meta.url);
-  if (!fs.existsSync(dir)) return { errs: [], n: 0 };
+  const a = youtubeDir("../data/youtube/", false), b = youtubeDir("../data/youtube/raw/", true);
+  return { errs: [...a.errs, ...b.errs], n: a.n, up: a.up, raw: b.n, rawUp: b.up };
+}
+function youtubeDir(rel, raw) {
+  const dir = new URL(rel, import.meta.url);
+  if (!fs.existsSync(dir)) return { errs: [], n: 0, up: 0 };
   const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "ledger.json");
-  const errs = files.flatMap((f) => checkYoutube(f.replace(/\.json$/, ""), JSON.parse(fs.readFileSync(new URL(f, dir), "utf8"))));
+  const errs = files.flatMap((f) => {
+    const m = JSON.parse(fs.readFileSync(new URL(f, dir), "utf8")), slug = f.replace(/\.json$/, "");
+    return [...checkYoutube(slug, m), ...(!!m.raw === raw ? [] : [`youtube/${slug}: ${raw ? "data/youtube/raw/ holds raw originals only" : "a raw original belongs in data/youtube/raw/"}`])];
+  });
   const ledger = fs.existsSync(new URL("ledger.json", dir)) ? JSON.parse(fs.readFileSync(new URL("ledger.json", dir), "utf8")) : [];
   for (const l of ledger) {
     if (/\/Users\//.test(l.file || "")) errs.push(`youtube/ledger: ${l.meta} stores a machine path`);
@@ -134,7 +149,7 @@ function main() {
     for (const [name, f] of plants) { const x = structuredClone(j); f(x); if (checkData(x).length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }
     if (checkRefs(r, readme.replace("| public |", "| publik |")).length) ok++; else console.error("✗ planted README drift was NOT caught");
     const yt = { file: "~/a.mp4", title: "x | JMA 歡樂武道", visibility: "UNLISTED", link: "https://futuremake.io/jma?src=yt", safety: "s", chapters: [{ t: 0 }, { t: 20 }, { t: 40 }] };
-    const ytPlants = [["a private name in a video", { ...yt, summary: "thanks 华哥" }], ["a machine path in a video", { ...yt, file: "/Users/x/a.mp4" }], ["a video without the JMA title", { ...yt, title: "x" }]];
+    const ytPlants = [["a private name in a video", { ...yt, summary: "thanks 华哥" }], ["a machine path in a video", { ...yt, file: "/Users/x/a.mp4" }], ["a video without the JMA title", { ...yt, title: "x" }], ["a raw original made public", { ...yt, raw: true, visibility: "PUBLIC", channel: RAW_CHANNEL }], ["a raw original on the public channel", { ...yt, raw: true, visibility: "PRIVATE", channel: PUBLIC_CHANNEL }]];
     if (checkYoutube("ok", yt).length) console.error("✗ a good video meta was refused");
     for (const [name, m] of ytPlants) { if (checkYoutube("p", m).length) ok++; else console.error(`✗ planted "${name}" was NOT caught`); }
     const intro = read("social/intro.md");
@@ -148,6 +163,6 @@ function main() {
   const yt = youtubeAll();
   const errs = [...checkData(j), ...checkRefs(r, readme), ...yt.errs, ...checkIntro(read("social/intro.md"), readme)];
   if (errs.length) { console.error("✗ JMA check:\n  " + errs.join("\n  ")); process.exit(1); }
-  console.log(`✓ JMA check: name 歡樂武道 / Joyful Martial Arts, ${j.pillars.length}×3 moves, every string bilingual, ${r.refs.length} references in sync, ${yt.n} YouTube metas (${yt.up} uploaded)`);
+  console.log(`✓ JMA check: name 歡樂武道 / Joyful Martial Arts, ${j.pillars.length}×3 moves, every string bilingual, ${r.refs.length} references in sync, ${yt.n} YouTube metas (${yt.up} uploaded), ${yt.raw} raw originals (${yt.rawUp} uploaded)`);
 }
 main();

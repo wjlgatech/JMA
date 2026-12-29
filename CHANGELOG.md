@@ -7,6 +7,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-29, raw archive)
+- A private YouTube channel **JMA Raw 原片** for unedited originals, `data/youtube/raw/<slug>.json` (ContentFactory `raw: true`), its own ledger, and gate rules: a raw meta must be PRIVATE, target that channel only, and live in `raw/`; an edited episode may only target the public channel (2 planted defects added, selftest 18/18). **Why:** Paul: originals go to a private channel, edited versions to the public one.
+- Episodes 3 and 4 (blurred) uploaded Public after YouTube's daily limit lifted.
+
 ### Changed (2026-12-28, YouTube privacy)
 - Gym episodes 1–4 re-cut with everyone but Paul blurred (`data/youtube/jma-ep*-blurred.json`, Public), the talk re-cut without the gym hosts' names (`jma-talks-sbro-max-impact-v2.json`, Unlisted; v1 set Private), and Shorts kept Private. **Why:** Paul: "blur and go", "cut it", "keep them private". Method in `docs/YOUTUBE.md` §2 Privacy.
 

@@ -1,10 +1,13 @@
 # STATUS (resume here, not from memory)
 
-Updated 2026-12-28.
+Updated 2026-12-29.
 
 - ✅ done (2026-12-28, YouTube privacy): everyone but Paul blurred in the gym episodes (ContentFactory `privacy_blur`, CF #38–39; every flagged frame checked by eye, hand boxes for members near the lens). **Public:** ep1 https://youtu.be/H_m3iEwa_HI · ep2 https://youtu.be/XUuFM4Q4vqA. Talk re-cut without the gym hosts' names, Unlisted: https://youtu.be/I0T2WQKXuUA (v1 set Private). 3 Shorts stay Private.
-- ⏭ next (mine, 2026-12-29 after 24 h): upload ep3 + ep4 blurred, Public. YouTube refused today: "Daily upload limit reached" (new channel; lifts after 24 h or a one-time phone verification).
-- ✋ Paul: (1) talk v2 Public or keep Unlisted? (2) delete the unblurred Private ep1/ep2 (TSCZnQJeaXQ, 8kwpF197QD4) and talk v1 (5S5olWgFLHM)? (3) optional: verify the channel by phone at https://www.youtube.com/verify to lift the daily limit.
+- ✅ done (2026-12-29): ep3 https://youtu.be/3_-Q07-_oqg and ep4 https://youtu.be/-R_IzRqCEQo Public (blurred); all 4 session episodes live.
+- ✅ done (2026-12-29, raw archive): private channel **JMA Raw 原片** (`UCqLFG0-ujOD4Fp0nZe2Tz2A`, handle @jmarawfootage) for unedited originals; `data/youtube/raw/` (10 metas, gate: PRIVATE + that channel only). 5 originals up Private (12-16 part C, hotel shadowboxing, 3 gym talks).
+- 🔄 doing: episodes 5–7 from the 28 unused active minutes of the 12-16 session (blur pass next); the three GodPlay MMA4Fun&Fit talks cut + English subtitles (01 split into 2 parts; 02, 03 rendering) for the public channel. GodPlay itself untouched.
+- ⏭ next (mine): the 5 raw originals longer than 15 min (12-16 parts A, B; MMA4Fun&Fit 01–03) once JMA Raw is phone-verified.
+- ✋ Paul: (1) phone-verify **JMA Raw 原片** at https://www.youtube.com/verify while it is the active channel (YouTube blocks videos over 15 min until then; one SMS code; a number verifies at most 2 accounts a year); (2) talk v2 Public or keep Unlisted? (3) delete the unblurred Private ep1/ep2 (TSCZnQJeaXQ, 8kwpF197QD4) and talk v1 (5S5olWgFLHM)?
 - ✅ done (2026-12-28): one intro for every outlet, `social/intro.md` (Paul's words). Live on the YouTube channel (English; 1,000-character limit), GitHub About, README.
 - ✋ Paul: paste the intro into the WeChat 群公告 and the WhatsApp group description (phone only); the Chinese channel translation on YouTube did not save, so YouTube shows English.
 

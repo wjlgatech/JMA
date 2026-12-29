@@ -99,5 +99,27 @@
   "id": "XUuFM4Q4vqA",
   "step": "done",
   "at": "2026-12-28T08:58:56.621Z"
+ },
+ {
+  "meta": "jma-ep3-bag-rounds-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep3-bag-rounds.blurred.en.mp4",
+  "title": "Heavy Bag Rounds: Timing, Kinetic Chain and Rest (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/3_-Q07-_oqg",
+  "id": "3_-Q07-_oqg",
+  "step": "done",
+  "at": "2026-12-29T13:18:51.188Z"
+ },
+ {
+  "meta": "jma-ep4-pillar-knees-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep4-pillar-knees.blurred.en.mp4",
+  "title": "Angles, Knees and Kicks: Pillar and Box-Stack Drills (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/-R_IzRqCEQo",
+  "id": "-R_IzRqCEQo",
+  "step": "done",
+  "at": "2026-12-29T13:22:26.178Z"
  }
 ]
