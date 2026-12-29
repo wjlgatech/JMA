@@ -121,5 +121,104 @@
   "id": "-R_IzRqCEQo",
   "step": "done",
   "at": "2026-12-29T13:22:26.178Z"
+ },
+ {
+  "meta": "jma-gp01-haymaker-vs-inch-punch-p1.json",
+  "file": "~/Movies/JMA-youtube/jma-gp01-haymaker-vs-inch-punch-p1.en.mp4",
+  "title": "Haymaker vs Inch Punch, Part 1: Why the Wild Swing Feels Strong | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/CPOZrzOi9oE",
+  "id": "CPOZrzOi9oE",
+  "step": "done",
+  "at": "2026-12-29T15:46:37.138Z"
+ },
+ {
+  "meta": "jma-gp01-haymaker-vs-inch-punch-p2.json",
+  "file": "~/Movies/JMA-youtube/jma-gp01-haymaker-vs-inch-punch-p2.en.mp4",
+  "title": "Haymaker vs Inch Punch, Part 2: 5× the Impact for a Tenth of the Effort | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/_ifM6HPfw0o",
+  "id": "_ifM6HPfw0o",
+  "step": "done",
+  "at": "2026-12-29T15:50:31.820Z"
+ },
+ {
+  "meta": "jma-ep5-shadow-rounds-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep5-shadow-rounds.blurred.en.mp4",
+  "title": "Shadowboxing Rounds: Guard, Range and Low Stance, Part 2 (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/YeNIFLfLaD0",
+  "id": "YeNIFLfLaD0",
+  "step": "done",
+  "at": "2026-12-29T17:35:37.875Z"
+ },
+ {
+  "meta": "jma-ep6-long-holds-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep6-long-holds.blurred.en.mp4",
+  "title": "Long Holds and Foam Roller: 11 Minutes of Mobility for Fighters (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/mDt4I8HGIrI",
+  "id": "mDt4I8HGIrI",
+  "step": "done",
+  "at": "2026-12-29T17:38:57.946Z"
+ },
+ {
+  "meta": "jma-ep7-bag-and-knees-blurred.json",
+  "file": "~/Movies/JMA-youtube/jma-ep7-bag-and-knees.blurred.en.mp4",
+  "title": "Bag Rounds, Knees and Close-Up Strikes, Part 2 (Follow Along) | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/JgKcVO3V8NQ",
+  "id": "JgKcVO3V8NQ",
+  "step": "done",
+  "at": "2026-12-29T17:42:10.614Z"
+ },
+ {
+  "meta": "jma-gp02-sbro-whole-body-power-p1.json",
+  "file": "~/Movies/JMA-youtube/jma-gp02-sbro-whole-body-power-p1.en.mp4",
+  "title": "SBRO, Part 1: Shake, Bounce and Rotate for Whole-Body Power | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/zbiXn4ZuUik",
+  "id": "zbiXn4ZuUik",
+  "step": "done",
+  "at": "2026-12-29T17:50:55.614Z"
+ },
+ {
+  "meta": "jma-gp02-sbro-whole-body-power-p2.json",
+  "file": "~/Movies/JMA-youtube/jma-gp02-sbro-whole-body-power-p2.en.mp4",
+  "title": "SBRO, Part 2: Circles Within Circles, and a Few Simple Combos | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/m-LZ4Gl-ui0",
+  "id": "m-LZ4Gl-ui0",
+  "step": "done",
+  "at": "2026-12-29T17:54:38.123Z"
+ },
+ {
+  "meta": "jma-gp03-body-foundation-model-p1.json",
+  "file": "~/Movies/JMA-youtube/jma-gp03-body-foundation-model-p1.en.mp4",
+  "title": "Your Body's Foundation Model, Part 1: Turn From the Center Axis | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/iP4gE8o6X0E",
+  "id": "iP4gE8o6X0E",
+  "step": "done",
+  "at": "2026-12-29T17:57:38.961Z"
+ },
+ {
+  "meta": "jma-gp03-body-foundation-model-p2.json",
+  "file": "~/Movies/JMA-youtube/jma-gp03-body-foundation-model-p2.en.mp4",
+  "title": "Your Body's Foundation Model, Part 2: Pivots, Three Crosses and Max Impact | JMA 歡樂武道",
+  "visibility": "PUBLIC",
+  "ok": true,
+  "url": "https://youtu.be/X1Yqb7-Bq0Y",
+  "id": "X1Yqb7-Bq0Y",
+  "step": "done",
+  "at": "2026-12-29T18:00:24.403Z"
  }
 ]
