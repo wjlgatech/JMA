@@ -59,6 +59,16 @@ Footage stays out of git (as in `docs/JMA101.md`). Finished files live in `~/Mov
 metadata is one file `data/youtube/<slug>.json` (the ContentFactory `youtube` add-on's format, file path written
 `~/…`), and `data/youtube/ledger.json` records what went up (url, id, visibility, time). `make check` gates both.
 
+## 1b · Two channels: edited in public, originals in private
+
+Every source goes two places (Paul, 2026-12-29): the **unedited original** to the private channel **JMA Raw 原片**
+(`UCqLFG0-ujOD4Fp0nZe2Tz2A`, every video PRIVATE, metadata in `data/youtube/raw/`, `raw: true`), and the **edited**
+version (cut, subtitled, blurred where others appear) to the public @JoyfulMartialArts. GodPlay's own uploads are
+left as they are; their originals and JMA edits are added here. The gate refuses a raw video that is not PRIVATE or
+points at the public channel. Studio acts as the browser's active identity: switch to the target channel
+(youtube.com/channel_switcher) before uploading, or Studio answers "you don't have permission". Videos over 15 min
+need the channel phone-verified.
+
 ## 2 · Pipeline (ContentFactory tools first; one new piece per gap)
 
 | Step | Talk (speech) | Silent session (motion) |
