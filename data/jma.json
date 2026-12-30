@@ -605,6 +605,17 @@
       }
     },
     {
+      "url": "/articles/jma-founding-before-agi.html",
+      "label": {
+        "en": "Read: founding JMA on three clocks",
+        "zh": "读：三只钟上办欢乐武道"
+      },
+      "why": {
+        "en": "Before AGI, after AGI, after superintelligence: what is still worth training.",
+        "zh": "AGI 之前、之后、超级智能之后：哪些本事还值得练。"
+      }
+    },
+    {
       "url": "/videos#godplay-2",
       "label": {
         "en": "Watch SBRO: the four body moves (plays in China)",
@@ -613,61 +624,6 @@
       "why": {
         "en": "The body half of pillars 1 and 2: shake, bounce, rotate, swing.",
         "zh": "第一、二条里身体那一半：抖、弹、转、荡。"
-      }
-    },
-    {
-      "url": "/play/shepherd.html",
-      "label": {
-        "en": "Try the protector's first drill",
-        "zh": "试试守护者的第一个练习"
-      },
-      "why": {
-        "en": "Shepherd's World Model: practise the map of pillar 2 in your browser.",
-        "zh": "牧者的世界模型：在浏览器里练第二条说的那张地图。"
-      }
-    },
-    {
-      "url": "/projects/saw",
-      "label": {
-        "en": "Shepherd's Academy of War (SAW)",
-        "zh": "牧者战争学院（SAW）"
-      },
-      "why": {
-        "en": "The family program JMA's drills plug into.",
-        "zh": "JMA 的练习接进去的那个家庭训练项目。"
-      }
-    },
-    {
-      "url": "/hub/saw",
-      "label": {
-        "en": "All SAW articles",
-        "zh": "SAW 全部文章"
-      },
-      "why": {
-        "en": "Courage, rules and risk, in five short pieces.",
-        "zh": "勇气、规矩和风险，五篇短文。"
-      }
-    },
-    {
-      "url": "/hub/ecosystem",
-      "label": {
-        "en": "The FutureMake ecosystem",
-        "zh": "FutureMake 生态"
-      },
-      "why": {
-        "en": "Where JMA sits next to the retreats, FM-SC, Stanford Eden and Alumni Honeycomb.",
-        "zh": "JMA 跟集训营、FM-SC、Stanford Eden、Alumni Honeycomb 摆在一块儿看。"
-      }
-    },
-    {
-      "url": "/articles/media-destiny-watching-becomes-doing.html",
-      "label": {
-        "en": "Read: watching becomes doing",
-        "zh": "读：看着看着就做起来了"
-      },
-      "why": {
-        "en": "Why a clip changes you only when it hands your body a principle.",
-        "zh": "为什么一段视频只有交给身体一个原则，才能改变人。"
       }
     }
   ],

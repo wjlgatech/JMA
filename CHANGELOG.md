@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed (2026-12-29, landing)
+- Level 1 of futuremake.io/jma keeps four jump-starts: the drill, the join page, the new three-clocks series, the SBRO video. SAW and ecosystem links removed. **Why:** Paul: keep the landing short, sharp, a no-brainer to join; SAW stays out of public JMA material.
+
 ### Added (2026-12-29, public channel)
 - Episodes 5–7 (blurred follow-along rounds from the 12-16 session) and the GodPlay MMA4Fun&Fit talks 02 (SBRO) and 03 (body foundation model), each in two parts with English subtitles, uploaded Public. Every flagged frame of ep5/ep6 checked by eye; the private line naming the gym in talk 03 was cut before upload. **Why:** Paul: enrich the public JMA channel with edited, blurred videos; GodPlay itself untouched.
 
