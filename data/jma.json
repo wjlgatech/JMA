@@ -2357,6 +2357,24 @@
       "en": "JMA × AIW: one question, from a sliding block to a human body",
       "zh": "JMA × AIW：同一个问题，从一块木头问到一个人"
     },
+    "intro": {
+      "what": {
+        "en": "AIW (ALL-IN World Model): a 12-week sprint training a world model, the guesser that asks \"if I do this, what happens next?\" before acting.",
+        "zh": "AIW（ALL-IN 世界模型）是一个十二周的冲刺，专练世界模型：动手之前先问「我这么干，接下来会咋样？」的那个猜测器。"
+      },
+      "why": {
+        "en": "You only learn where your guess was wrong, and only if you wrote it down first; afterwards, hindsight says \"I knew it\".",
+        "zh": "只有猜错的地方才长本事，而且得先写下来；事后一回想，人人都说「我早知道」。"
+      },
+      "how": {
+        "en": "Before acting, write one guess and how sure you are; after, mark it hit or miss. In JMA, the thing you push is a person.",
+        "zh": "动手前写一条猜测、有几成把握；动完标上中没中。到了 JMA，你推的不是木头，是一个人。"
+      },
+      "more": {
+        "en": "The full what, why and how, with today's experiment, live at futuremake.io/aiw",
+        "zh": "完整的是什么、为什么、怎么做，还有今天的实验，都在 futuremake.io/aiw"
+      }
+    },
     "line": {
       "en": "AIW's lab asks \"if I push here, what happens next?\" about a block on a table. JMA asks it about a person. Same world model, a second body, on the same 12-week clock.",
       "zh": "AIW 的实验问的是：“我从这儿推，接下来会怎样？”对象是桌上的一块木头。JMA 拿同一个问题去问一个人。同一个世界模型，换一个身体，走同一个十二周的钟。"
