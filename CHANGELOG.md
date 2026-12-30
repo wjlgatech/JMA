@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added (2026-12-29, JMA × AIW)
+- `milestones.intro{what, why, how, more}`: the JMA × AIW section opens with AIW's own what · why · how (≤ 25 words each, 中文 twin) and one link to futuremake.io/aiw, where AIW's levels 2 and 3 live. Gated in `scripts/check.mjs` (planted defect: a missing why). **Why:** Paul: the section lacked AIW basic context; a Level-1 intro is enough here.
+
 ### Changed (2026-12-29, landing)
 - Level 1 of futuremake.io/jma keeps four jump-starts: the drill, the join page, the new three-clocks series, the SBRO video. SAW and ecosystem links removed. **Why:** Paul: keep the landing short, sharp, a no-brainer to join; SAW stays out of public JMA material.
 

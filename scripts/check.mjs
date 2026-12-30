@@ -36,6 +36,13 @@ export function checkData(j) {
   const by = (j.milestones?.list ?? []).map((m) => m.by);
   if (by.length !== 3 || by.some((d, i) => i && d <= by[i - 1])) e("milestones: 3, in date order");
   if (!/988/.test(JSON.stringify(j.safety ?? ""))) e("safety must carry 988");
+  // 4b. JMA × AIW opens with AIW's own what · why · how at Level 1 (Paul, 2026-12-29); the depth lives at futuremake.io/aiw.
+  for (const k of ["what", "why", "how"]) {
+    const x = j.milestones?.intro?.[k];
+    if (!x?.en || !/[\u4e00-\u9fff]/.test(x.zh ?? "")) e(`milestones.intro.${k}: needs an en line and a 中文 line`);
+    else if (x.en.split(/\s+/).length > 25) e(`milestones.intro.${k}: ${x.en.split(/\s+/).length} words (a glance line is ≤ 25)`);
+  }
+  if (j.milestones?.aiw !== "https://futuremake.io/aiw") e("milestones.aiw must point to https://futuremake.io/aiw (where AIW's levels 2 and 3 live)");
   // 5. JMA101 status board (2026-12-17): every item has a known state; links are https; Paul's items are only decisions.
   const st = j.jma101?.states ?? {}, items = j.jma101?.items ?? [];
   if (!items.length) e("jma101.items: the JMA101 board is empty");
@@ -134,6 +141,7 @@ function main() {
   }
   if (process.argv.includes("--selftest")) {
     const plants = [
+      ["AIW intro missing its why", (x) => { delete x.milestones.intro.why; }],
       ["old Chinese name", (x) => { x.name.zh = "喜乐武术"; }],
       ["simplified 2026-12-10 name", (x) => { x.name.zh = "欢乐武学"; }],
       ["JLM is back", (x) => { x.glance.what.en += " JLM"; }],
