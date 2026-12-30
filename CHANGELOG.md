@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed (2026-12-29)
+- JMA × AIW section title → "JMA x AIW: When Martial Arts meets AI World Models" (中文「JMA x AIW：当武术遇上 AI 世界模型」). **Why:** Paul's wording; the subject first, not the woodblock metaphor.
+
 ### Added (2026-12-29, JMA × AIW)
 - `milestones.intro{what, why, how, more}`: the JMA × AIW section opens with AIW's own what · why · how (≤ 25 words each, 中文 twin) and one link to futuremake.io/aiw, where AIW's levels 2 and 3 live. Gated in `scripts/check.mjs` (planted defect: a missing why). **Why:** Paul: the section lacked AIW basic context; a Level-1 intro is enough here.
 
